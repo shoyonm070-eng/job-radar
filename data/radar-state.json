@@ -411,7 +411,10 @@
     40884523,
     40884643,
     40884649,
-    40884655
+    40884655,
+    40884688,
+    40884687,
+    40884692
   ],
   "sentTruelancerIds": [
     655222,
@@ -541,6 +544,54 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "ada010cd-d252-46e1-a736-995c1ace1f3c",
+      "jobId": 40884692,
+      "source": "freelancer",
+      "sourceKey": "40884692",
+      "jobTitle": "Incentive-Based Share Market Client Acquisition",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Incentive-Based-Share-Market-Client",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798313873,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7eb52008-27e8-4868-b5db-762b0a717f44",
+      "jobId": 40884687,
+      "source": "freelancer",
+      "sourceKey": "40884687",
+      "jobTitle": "Data entry work",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Data-entry-work-40884687",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798313872,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d4737dbe-f688-4279-ae66-50f9ae8dc763",
+      "jobId": 40884688,
+      "source": "freelancer",
+      "sourceKey": "40884688",
+      "jobTitle": "Generate Leads for My Service",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-Leads-for-Service",
+      "budgetLabel": "₹500,000–₹1,000,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798313871,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5ecde5e0-a3a8-4680-a26b-44bde95a48af",
       "jobId": 40884655,
@@ -3768,53 +3819,19 @@
       "sentAt": 1798037620,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "12cba408-7181-4417-adb0-7e74d54ec843",
-      "jobId": 40880806,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copy",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40880806",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798036514,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0b3a20a9-893b-42a9-8616-b335a5bfcd7d",
-      "jobId": 670213,
-      "source": "truelancer",
-      "jobTitle": "Outbound Appointment Setter for Lead Generation",
-      "jobUrl": "https://www.truelancer.com/freelance-project/outbound-appointment-setter-for-lead-generation-670213",
-      "budgetLabel": "₹10,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798036394,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "21596a01-0040-4619-901a-fc3827d96e67",
-      "jobId": 40880783,
-      "source": "freelancer",
-      "jobTitle": "Entrepreneurial Wisdom of a 78-Year-Old",
-      "jobUrl": "https://www.freelancer.com/projects/interviewing/Entrepreneurial-Wisdom-Year-Old",
-      "budgetLabel": "$10,000–$20,000 USD",
-      "matchedSkills": [
-        "extract"
-      ],
-      "sentAt": 1798035489,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d39d800b-fefd-4e65-9e23-5a5d6699c6f8",
+      "timestamp": 1798313874,
+      "source": "auto",
+      "fetchedCount": 2240,
+      "matchedCount": 230,
+      "newMatchesCount": 3,
+      "sentCount": 3,
+      "status": "ok"
+    },
     {
       "id": "64a68041-b4dc-439c-8365-0206585cacd4",
       "timestamp": 1798311849,
@@ -4798,16 +4815,6 @@
     {
       "id": "ff470080-67b2-463e-9641-ae4bb7ede273",
       "timestamp": 1798061445,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0fce3caa-4f4c-47f1-a766-50bde5e2977b",
-      "timestamp": 1798061318,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 102,
