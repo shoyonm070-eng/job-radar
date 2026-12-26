@@ -92,7 +92,9 @@ function expandKeywordVariants(rawKw: string): string[] {
   } else if (norm === 'leads generation') {
     variants.add('lead generation');
   } else if (norm === 'scraping') {
+    variants.add('scrape');
     variants.add('scraper');
+    variants.add('scraped');
   } else if (norm === 'web scraping') {
     variants.add('website scraping');
     variants.add('web scraper');
@@ -147,6 +149,23 @@ export function matchSkillInTitle(rawTitle: string, skillName: string): boolean 
 export function isCoreSpecificSkill(skillName: string): boolean {
   const norm = normalizeForMatch(skillName);
   return norm !== 'python' && norm !== 'automation';
+}
+
+/** হাই-প্রিসিশন স্কিল — এগুলো ট্যাগ থাকলে কাজটি আসলেই স্ক্র্যাপিং/এক্সট্র্যাকশন/মাইনিং/QuickBooks হওয়ার সম্ভাবনা অনেক বেশি */
+export function isHighPrecisionSkill(skillName: string): boolean {
+  const norm = normalizeForMatch(skillName);
+  return (
+    norm === 'web scraping' ||
+    norm === 'data scraping' ||
+    norm === 'data extraction' ||
+    norm === 'web crawling' ||
+    norm === 'scrapy' ||
+    norm === 'beautifulsoup' ||
+    norm === 'selenium' ||
+    norm === 'data mining' ||
+    norm === 'intuit quickbooks' ||
+    norm === 'quickbooks'
+  );
 }
 
 /** বাদ দেওয়ার কিওয়ার্ড (excludeKeywords) আছে কিনা যাচাই করে */
