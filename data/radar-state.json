@@ -1,0 +1,4703 @@
+{
+  "filters": {
+    "skills": [
+      {
+        "id": 95,
+        "name": "Web Scraping",
+        "seoUrl": "web_scraping",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1075,
+        "name": "Data Scraping",
+        "seoUrl": "data_scraping",
+        "category": "Data Entry & Admin"
+      },
+      {
+        "id": 1077,
+        "name": "Data Extraction",
+        "seoUrl": "data_extraction",
+        "category": "Data Entry & Admin"
+      },
+      {
+        "id": 13,
+        "name": "Python",
+        "seoUrl": "python",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1977,
+        "name": "Automation",
+        "seoUrl": "automation",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1040,
+        "name": "Web Crawling",
+        "seoUrl": "web_crawling",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1051,
+        "name": "Scrapy",
+        "seoUrl": "scrapy",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1097,
+        "name": "BeautifulSoup",
+        "seoUrl": "beautifulsoup",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 1679,
+        "name": "Selenium",
+        "seoUrl": "selenium",
+        "category": "Websites, IT & Software"
+      },
+      {
+        "id": 334,
+        "name": "Data Mining",
+        "seoUrl": "data_mining",
+        "category": "Engineering & Science"
+      },
+      {
+        "id": 39,
+        "name": "Data Entry",
+        "seoUrl": "data_entry",
+        "category": "Data Entry & Admin"
+      },
+      {
+        "id": 180,
+        "name": "Intuit QuickBooks",
+        "seoUrl": "intuit_quickbooks",
+        "category": "Business, Accounting, Human Resources & Legal"
+      },
+      {
+        "id": 1683,
+        "name": "Lead Generation",
+        "seoUrl": "lead_generation",
+        "category": "Sales & Marketing"
+      }
+    ],
+    "includeKeywords": [
+      "web scraping",
+      "data scraping",
+      "data extraction",
+      "scraping",
+      "python web scraping",
+      "python automation",
+      "data entry",
+      "data mining",
+      "quickbooks",
+      "lead generation",
+      "extract"
+    ],
+    "excludeKeywords": [
+      "unpaid",
+      "homework",
+      "assignment"
+    ],
+    "projectType": "all",
+    "minBudgetUsd": 0,
+    "maxBudgetUsd": 0,
+    "maxBids": 0,
+    "minMatchedSkills": 1,
+    "language": "en",
+    "excludeLocal": true,
+    "urgentOrFeaturedOnly": false
+  },
+  "telegramChatId": "",
+  "pollIntervalMinutes": 2,
+  "autoSendNewMatches": true,
+  "template": {
+    "language": "bn",
+    "headerText": "নতুন ম্যাচিং জব — Freelancer.com",
+    "includeDescription": true,
+    "descriptionLength": 240,
+    "includeSkills": true,
+    "includeBids": true,
+    "includeBudgetUsd": true
+  },
+  "monitorEnabled": false,
+  "sentJobIds": [
+    40875356,
+    40875398,
+    40875409,
+    40875444,
+    40875494,
+    40875506,
+    40875644,
+    40875708,
+    40875776,
+    40875778,
+    40875786,
+    40875907,
+    40875950,
+    37181902,
+    40876159,
+    40876167,
+    40876180,
+    40876272,
+    40876267,
+    40876358,
+    40873387,
+    40873734,
+    40873845,
+    40873898,
+    40874110,
+    40874615,
+    40874648,
+    40874913,
+    40874953,
+    40874952,
+    40875088,
+    40875098,
+    40875117,
+    40875200,
+    40875207,
+    40875224,
+    40875223,
+    40875269,
+    40875299,
+    40875362,
+    40864654,
+    40865299,
+    40864166,
+    40867044,
+    40867273,
+    40867346,
+    40868003,
+    40868058,
+    40868152,
+    40868603,
+    40870392,
+    40870586,
+    40868956,
+    40870786,
+    40871597,
+    40872420,
+    40872801,
+    40872876,
+    40873359,
+    40873386,
+    40864618,
+    40876483,
+    40876515,
+    40876528,
+    40847354,
+    40876566,
+    40876637,
+    40876655,
+    40876683,
+    40876718,
+    40876792,
+    40876872,
+    40876931,
+    40877020,
+    40877101,
+    38906223,
+    40846316,
+    40866102,
+    40866368,
+    40868118,
+    40869693,
+    40870052,
+    40871509,
+    40872534,
+    40873413,
+    40873447,
+    40873880,
+    40874035,
+    40874115,
+    40874509,
+    40875318,
+    40875730,
+    40877068,
+    40877166,
+    40877153,
+    40877212,
+    40877339,
+    40877302,
+    40877449,
+    40877441,
+    40877451,
+    40877530,
+    40877552,
+    40877581,
+    40877590,
+    40877620,
+    40877628,
+    40877654,
+    40877662,
+    40877687,
+    40877691,
+    40877704,
+    40877752,
+    40877843,
+    40877900,
+    40877927,
+    40877929,
+    40877932,
+    40877991,
+    40878055,
+    40878062,
+    40878167,
+    40878393,
+    40878476,
+    40878489,
+    40878511,
+    40878510,
+    40878544,
+    40878662,
+    40878751,
+    40878769,
+    40878778,
+    40878862,
+    40878873,
+    40878893,
+    40878951,
+    40878986,
+    40878992,
+    40879070,
+    40879133,
+    40879175,
+    40879220,
+    40879253,
+    40879381,
+    40879438,
+    40879447,
+    40879501,
+    40879530,
+    40879538,
+    40879558,
+    40879632,
+    40879653,
+    40879659,
+    40879844,
+    40880046,
+    40880065,
+    40880147,
+    40880133,
+    40880197,
+    40880262,
+    40880291,
+    40880300,
+    40880314,
+    40880342,
+    40880349,
+    40880401,
+    40880515,
+    40880553,
+    40880579,
+    40880725,
+    40880742,
+    40880639,
+    40880775,
+    40880772,
+    40880783,
+    40880806,
+    40880830,
+    40880854,
+    40880885,
+    40880973,
+    40881050,
+    40881019,
+    40881105,
+    40881109,
+    40881137,
+    40879767,
+    40880134,
+    40881191,
+    40881220,
+    40881297,
+    40881379,
+    40881454,
+    40881491,
+    40881091,
+    40881559,
+    40881575,
+    40881581,
+    40881598,
+    40881652,
+    40881669,
+    40881799,
+    40881854,
+    40881970,
+    40881965,
+    40881966,
+    40882003,
+    40882020,
+    40882151,
+    40882172,
+    40882183,
+    40882232,
+    40882294,
+    40882388,
+    40882623,
+    40882642,
+    40882663,
+    40882690,
+    40882731,
+    40882736,
+    40882789,
+    40882883,
+    40882879,
+    40882918,
+    40882939,
+    40883037,
+    40883045,
+    40883108,
+    40883217,
+    40883219,
+    40883218,
+    40883227,
+    40883269,
+    40883295,
+    40883363,
+    40883390,
+    40883492,
+    40883532,
+    40883534,
+    40883596,
+    40883671,
+    40879685,
+    40879784,
+    40883874
+  ],
+  "sentTruelancerIds": [
+    655222,
+    657521,
+    657673,
+    658154,
+    659445,
+    661486,
+    663392,
+    664012,
+    665108,
+    665217,
+    665224,
+    665679,
+    665814,
+    665832,
+    665837,
+    665889,
+    666335,
+    666499,
+    666519,
+    667031,
+    667253,
+    667424,
+    667648,
+    668441,
+    668548,
+    668610,
+    668953,
+    669158,
+    657633,
+    668956,
+    669662,
+    669724,
+    669780,
+    670067,
+    638427,
+    640319,
+    642420,
+    650130,
+    652958,
+    655254,
+    670213,
+    670262,
+    670263,
+    670293,
+    631685,
+    635833,
+    637987,
+    644734,
+    648513,
+    649790,
+    659774,
+    660780,
+    661439,
+    661705,
+    661865,
+    661912,
+    662004,
+    663317,
+    663586,
+    663634,
+    663654,
+    664085,
+    664385,
+    664637,
+    665034,
+    595964,
+    597174,
+    599982,
+    601453,
+    602940,
+    605775,
+    608887,
+    609733,
+    609820,
+    612164,
+    613954,
+    621061,
+    621395,
+    624732,
+    627847,
+    628316,
+    628339
+  ],
+  "sentExternalKeys": [
+    "wk:63105837",
+    "wk:766470838",
+    "wk:430911513",
+    "wk:239162574",
+    "wk:804960760",
+    "wk:898221248",
+    "wk:786656634",
+    "wk:54390981",
+    "wk:803981993",
+    "wwr:412003012",
+    "wk:647232247",
+    "wk:673624557",
+    "wk:187080631",
+    "wk:119618870",
+    "wk:494088008",
+    "wk:259142308",
+    "wk:710511979",
+    "wk:388228725",
+    "wk:356298927",
+    "wk:795362867",
+    "wk:197854800",
+    "wk:778708999",
+    "wk:267115710",
+    "wk:20201915",
+    "wwr:813429838",
+    "wk:592478573",
+    "wk:422676641",
+    "wk:285763363",
+    "wk:679049104",
+    "wk:219280184",
+    "wk:27186713",
+    "wk:706297146",
+    "wk:180515219",
+    "wk:770228467",
+    "wk:594703332",
+    "wk:33131482",
+    "wk:786456768",
+    "wwr:396818034"
+  ],
+  "deliveryHistory": [
+    {
+      "id": "99badd79-5028-4707-89f3-12df5b84e9b9",
+      "jobId": 40883874,
+      "source": "freelancer",
+      "sourceKey": "40883874",
+      "jobTitle": "Sales Partner Required – Earn 50% on Every Successful Deal",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Sales-Partner-Required-Earn-Every",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264254,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c5539f27-0c57-428b-b455-e5662de06d10",
+      "jobId": 628339,
+      "source": "truelancer",
+      "sourceKey": "tl:628339",
+      "jobTitle": "Web Scraping Expert for Trading Sites",
+      "jobUrl": "https://www.truelancer.com/freelance-project/web-scraping-expert-for-trading-sites-628339",
+      "budgetLabel": "$50 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "data extraction",
+        "scraping",
+        "extract"
+      ],
+      "sentAt": 1798264253,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8896647a-b691-49b6-a78a-817f6f13fc0c",
+      "jobId": 628316,
+      "source": "truelancer",
+      "sourceKey": "tl:628316",
+      "jobTitle": "AI Agent for Internet Search and Fitness Tracking",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-agent-for-internet-search-and-fitness-tracking-628316",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264251,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "36130a49-9ec6-4847-8b76-35e9a7dd3552",
+      "jobId": 627847,
+      "source": "truelancer",
+      "sourceKey": "tl:627847",
+      "jobTitle": "EUR LEX Legal Text Scraping and PDF Download",
+      "jobUrl": "https://www.truelancer.com/freelance-project/eur-lex-legal-text-scraping-and-pdf-download-627847",
+      "budgetLabel": "$100 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "scraping"
+      ],
+      "sentAt": 1798264250,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "267447b6-add2-4645-a9aa-786a80a50171",
+      "jobId": 624732,
+      "source": "truelancer",
+      "sourceKey": "tl:624732",
+      "jobTitle": "QuickBooks to GNU Cash Data Conversion",
+      "jobUrl": "https://www.truelancer.com/freelance-project/quickbooks-to-gnu-cash-data-conversion-624732",
+      "budgetLabel": "$200 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264249,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "acef009c-a85a-443a-b1ee-18bbfff08244",
+      "jobId": 621395,
+      "source": "truelancer",
+      "sourceKey": "tl:621395",
+      "jobTitle": "Medical Device Database Building",
+      "jobUrl": "https://www.truelancer.com/freelance-project/medical-device-database-building-621395",
+      "budgetLabel": "$6 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "scraping"
+      ],
+      "sentAt": 1798264247,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8c843867-96d3-498b-b1ea-0fc432651b26",
+      "jobId": 621061,
+      "source": "truelancer",
+      "sourceKey": "tl:621061",
+      "jobTitle": "AI Workflow & Automation Engineer  for UX, data and customer operations CET Timezone +/  2 Hrs",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-workflow-automation-engineer-for-ux-data-and-customer-operations-cet-timezone-2-hrs-621061",
+      "budgetLabel": "$10 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "lead generation"
+      ],
+      "sentAt": 1798264246,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9a62f40f-85b9-4ed3-a5e8-9e94fd104b13",
+      "jobId": 396818034,
+      "source": "weworkremotely",
+      "sourceKey": "wwr:396818034",
+      "jobTitle": "Remote Data Entry Clerk — NoGigiddy",
+      "jobUrl": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264245,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d0e12790-cecd-478c-8f0c-1badf8cc2030",
+      "jobId": 613954,
+      "source": "truelancer",
+      "sourceKey": "tl:613954",
+      "jobTitle": "Need to bypass hcaptcha pour scraper un site.",
+      "jobUrl": "https://www.truelancer.com/freelance-project/need-to-bypass-hcaptcha-pour-scraper-un-site-613954",
+      "budgetLabel": "$100 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264244,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "62fda0ee-4b9d-4d65-b0aa-44039dceb0b4",
+      "jobId": 786456768,
+      "source": "workable",
+      "sourceKey": "wk:786456768",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/hQCvSBGV6QbR7jL7E32jng/remote-digital-lead-generation-manager-in-philippines-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264242,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "49dd5d61-c048-4062-acc6-c6e4cf157079",
+      "jobId": 33131482,
+      "source": "workable",
+      "sourceKey": "wk:33131482",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/a82nCYFNYwm7nRF5cMQqfu/remote-digital-lead-generation-manager-in-slovakia-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264241,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d4b98e3c-3571-4d09-901d-0882d31f5f90",
+      "jobId": 594703332,
+      "source": "workable",
+      "sourceKey": "wk:594703332",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/fnDMK7CPjKhN6bWvF5Geh8/remote-digital-lead-generation-manager-in-lisbon-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264240,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a53e3eba-7172-4ebc-b893-b0b2813468ef",
+      "jobId": 770228467,
+      "source": "workable",
+      "sourceKey": "wk:770228467",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/sNMQuWfizzipnvW96avE1T/remote-digital-lead-generation-manager-in-edinburgh-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264238,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f668fb15-f9c8-4d95-a903-187e750faf9c",
+      "jobId": 180515219,
+      "source": "workable",
+      "sourceKey": "wk:180515219",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/qgCyRFDaydz77C3BvvU7yc/remote-digital-lead-generation-manager-in-lisbon-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264237,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1c566e4b-a707-4ede-89ce-013cedb1af0b",
+      "jobId": 706297146,
+      "source": "workable",
+      "sourceKey": "wk:706297146",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/evC4utQREKSjJiAH2322u9/remote-digital-lead-generation-manager-in-slovakia-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264236,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "054fa8cd-5ce0-4a3d-855a-6abf87de2dc7",
+      "jobId": 27186713,
+      "source": "workable",
+      "sourceKey": "wk:27186713",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/5beUZAWPbrebV13k8ervUU/remote-digital-lead-generation-manager-in-philippines-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264235,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "84a09ca8-1e2c-4bef-9401-e2b04ae3898f",
+      "jobId": 219280184,
+      "source": "workable",
+      "sourceKey": "wk:219280184",
+      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
+      "jobUrl": "https://jobs.workable.com/view/3jgPvqFUsz6m3ExvfGXngb/remote-digital-lead-generation-manager-in-edinburgh-at-maxaccelerate",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264233,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "951c9a8c-6dbb-49ac-88e5-6088012bc7a1",
+      "jobId": 612164,
+      "source": "truelancer",
+      "sourceKey": "tl:612164",
+      "jobTitle": "I need data scraping work to be carried out from a set of pdf documents",
+      "jobUrl": "https://www.truelancer.com/freelance-project/i-need-data-scraping-work-to-be-carried-out-from-a-set-of-pdf-documents-612164",
+      "budgetLabel": "₹2,500 INR",
+      "matchedSkills": [
+        "Data Scraping",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264232,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c750a892-4972-4725-9af6-8452ca93c9a4",
+      "jobId": 609820,
+      "source": "truelancer",
+      "sourceKey": "tl:609820",
+      "jobTitle": "Looking for web scraping to download social media content",
+      "jobUrl": "https://www.truelancer.com/freelance-project/looking-for-web-scraping-to-download-social-media-content-609820",
+      "budgetLabel": "₹30,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264231,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1b556f6f-eadd-49ed-ba93-59a2eba7e054",
+      "jobId": 609733,
+      "source": "truelancer",
+      "sourceKey": "tl:609733",
+      "jobTitle": "Dabble betting app scraping",
+      "jobUrl": "https://www.truelancer.com/freelance-project/dabble-betting-app-scraping-609733",
+      "budgetLabel": "$100 USD",
+      "matchedSkills": [
+        "Data Scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264230,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "813e3cda-a6c2-4bbb-963c-5bc5a0b0f12b",
+      "jobId": 608887,
+      "source": "truelancer",
+      "sourceKey": "tl:608887",
+      "jobTitle": "I am looking for a senior python scraper",
+      "jobUrl": "https://www.truelancer.com/freelance-project/i-am-looking-for-a-senior-python-scraper-608887",
+      "budgetLabel": "$70 USD",
+      "matchedSkills": [
+        "Data Scraping",
+        "Python",
+        "web scraping",
+        "data scraping",
+        "data extraction",
+        "scraping",
+        "python web scraping",
+        "extract"
+      ],
+      "sentAt": 1798264228,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8dfebfbb-d3b6-4ade-90bd-75984e4a446b",
+      "jobId": 605775,
+      "source": "truelancer",
+      "sourceKey": "tl:605775",
+      "jobTitle": "Data extraction from plc and send to vloud",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-extraction-from-plc-and-send-to-vloud-605775",
+      "budgetLabel": "₹100 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Python",
+        "data extraction"
+      ],
+      "sentAt": 1798264227,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9dd4ee6c-578d-4ad1-a269-97f9a6a2a9dd",
+      "jobId": 602940,
+      "source": "truelancer",
+      "sourceKey": "tl:602940",
+      "jobTitle": "Extract Job Listings + Email from LinkedIn and Other Job Sites",
+      "jobUrl": "https://www.truelancer.com/freelance-project/extract-job-listings-email-from-linkedin-and-other-job-sites-602940",
+      "budgetLabel": "$100 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "scraping",
+        "extract"
+      ],
+      "sentAt": 1798264226,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2b359628-1ed2-4326-b1c2-f3e62df97596",
+      "jobId": 601453,
+      "source": "truelancer",
+      "sourceKey": "tl:601453",
+      "jobTitle": "Data Mining Project for",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-mining-project-for-601453",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Data Mining",
+        "data mining"
+      ],
+      "sentAt": 1798264224,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cd5730aa-b728-408f-a51c-43af6a7ae452",
+      "jobId": 599982,
+      "source": "truelancer",
+      "sourceKey": "tl:599982",
+      "jobTitle": "Quickbooks and Xero book keeper for a long term role",
+      "jobUrl": "https://www.truelancer.com/freelance-project/quickbooks-and-xero-book-keeper-for-a-long-term-role-599982",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264223,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "167ff35f-912d-4449-881d-efe1a99add82",
+      "jobId": 597174,
+      "source": "truelancer",
+      "sourceKey": "tl:597174",
+      "jobTitle": "Im seeking a finance professional with accounting expertise for a France based client",
+      "jobUrl": "https://www.truelancer.com/freelance-project/im-seeking-a-finance-professional-with-accounting-expertise-for-a-france-based-client-597174",
+      "budgetLabel": "$5 USD/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264222,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e92324f3-7c5f-4b00-951b-ed264dce71b0",
+      "jobId": 595964,
+      "source": "truelancer",
+      "sourceKey": "tl:595964",
+      "jobTitle": "I need a freelancer who can convert 30 35 Pdfs and web data extraction",
+      "jobUrl": "https://www.truelancer.com/freelance-project/i-need-a-freelancer-who-can-convert-30-35-pdfs-and-web-data-extraction-595964",
+      "budgetLabel": "₹1,000 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798264221,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e545022a-1af1-4f56-8e2b-83ff5cc3cb4d",
+      "jobId": 679049104,
+      "source": "workable",
+      "sourceKey": "wk:679049104",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/2pkCWH4yGxYg6WPhsc1Gv5/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ternopil-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264093,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "34ef71ea-acd3-4669-9ec6-0dd63a23c213",
+      "jobId": 285763363,
+      "source": "workable",
+      "sourceKey": "wk:285763363",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/4Pkx96crVW7erv7Etu8pVe/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ivano-frankivsk-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264091,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f1531a6c-ac61-405a-bfd6-f1967d6ae3ab",
+      "jobId": 422676641,
+      "source": "workable",
+      "sourceKey": "wk:422676641",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/2AabRXMsuXLmThuBoexCDF/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-lviv-oblast-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264090,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4b393129-ddd2-48e2-a3d9-2d97c168cf53",
+      "jobId": 592478573,
+      "source": "workable",
+      "sourceKey": "wk:592478573",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/qMhxdUEL6yA4gKGAPNnhuC/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ukraine-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264089,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fc92d2de-8978-4718-9232-329a0773d769",
+      "jobId": 813429838,
+      "source": "weworkremotely",
+      "sourceKey": "wwr:813429838",
+      "jobTitle": "Data Entry Clerk — FAIRWEATHER GROUP CANADA",
+      "jobUrl": "https://weworkremotely.com/remote-jobs/fairweather-group-canada-data-entry-clerk",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264088,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "289120f2-55e1-4423-9515-50f03be36c3e",
+      "jobId": 40879784,
+      "source": "freelancer",
+      "sourceKey": "40879784",
+      "jobTitle": "TikTok Hashtag Data Scraper",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/TikTok-Hashtag-Data-Scraper",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Python",
+        "Data Mining",
+        "web scraping",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798264086,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ffbd75b9-1fa3-4ce5-a08c-5a8a5ee3551e",
+      "jobId": 40879685,
+      "source": "freelancer",
+      "sourceKey": "40879685",
+      "jobTitle": "Drive Organic B2B Leads India for School ERP software",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Drive-Organic-Leads-India-for",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264085,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9a831391-ebf7-4033-9296-7c621ef428ac",
+      "jobId": 20201915,
+      "source": "workable",
+      "sourceKey": "wk:20201915",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/cZu1ANYjbCHRBF2GLLEDy8/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-chernivtsi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264084,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "40f2e428-fbe3-4e49-83e4-b022206c76f6",
+      "jobId": 267115710,
+      "source": "workable",
+      "sourceKey": "wk:267115710",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/bePAkCyoXo9urJcUxQqbsK/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-khmelnytskyi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264082,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8fd2b823-08e4-4770-a214-de8da257c8ab",
+      "jobId": 778708999,
+      "source": "workable",
+      "sourceKey": "wk:778708999",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/jhnqRheV3eHTq1jCAknVrX/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ternopil-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264081,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0e4146b4-5c46-4cee-8941-958ab4367762",
+      "jobId": 197854800,
+      "source": "workable",
+      "sourceKey": "wk:197854800",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/aZ5SgiefWBMFNP82kCCZ4r/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ivano-frankivsk-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264080,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b4efb363-1f30-4331-8a7a-db18e82f9a9a",
+      "jobId": 795362867,
+      "source": "workable",
+      "sourceKey": "wk:795362867",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/gzQCdoDXbDG8nz45qR82eX/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-lviv-oblast-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264078,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6432a200-4b02-48f8-a3b5-38976dc94c35",
+      "jobId": 356298927,
+      "source": "workable",
+      "sourceKey": "wk:356298927",
+      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/xzQbUVdE34uhYkV7p1RVZ7/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ukraine-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264077,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d83a5915-7e3a-493e-97dc-078b338b489b",
+      "jobId": 388228725,
+      "source": "workable",
+      "sourceKey": "wk:388228725",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/x66gFizB3bUpzs9kYuhMM5/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-khmelnytskyi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264076,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c65a566c-1583-459e-b13f-559d365407b8",
+      "jobId": 710511979,
+      "source": "workable",
+      "sourceKey": "wk:710511979",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/1tiGBvLdgbdaU5C9J1m7V9/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-chernivtsi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264075,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9aaa6051-7137-4c14-9120-666e66ea9e92",
+      "jobId": 259142308,
+      "source": "workable",
+      "sourceKey": "wk:259142308",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/ebQrJq6G8CCSDbLZzBEX5Y/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ivano-frankivsk-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264073,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0569393f-d89b-4818-b3a9-24c396a59de4",
+      "jobId": 494088008,
+      "source": "workable",
+      "sourceKey": "wk:494088008",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/whBwsgoshXHrHQRA63vbyk/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ternopil-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264072,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0c5b528f-631b-4470-9e1b-534479dc0733",
+      "jobId": 119618870,
+      "source": "workable",
+      "sourceKey": "wk:119618870",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/gTCABS7VVdQwWWfhWfL2fB/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-lviv-oblast-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264071,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "873bebbf-4041-4986-86d4-a5e41fd4f668",
+      "jobId": 187080631,
+      "source": "workable",
+      "sourceKey": "wk:187080631",
+      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/huDjsRrMxbdhfp1YKPUvRM/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ukraine-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264070,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5898b50a-2419-4fa7-898b-e10293bc9223",
+      "jobId": 673624557,
+      "source": "workable",
+      "sourceKey": "wk:673624557",
+      "jobTitle": "1264 | Data Entry Specialist no experience Part time 11:00-16:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/vppbkHSj7oJ4WUpXhk3Fps/remote-1264-%7C-data-entry-specialist-no-experience-part-time-11%3A00-16%3A00-in-chernivtsi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264068,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f86084a0-1cc5-48e3-92e0-dc121af58528",
+      "jobId": 647232247,
+      "source": "workable",
+      "sourceKey": "wk:647232247",
+      "jobTitle": "1264 | Data Entry Specialist no experience Part time 11:00-16:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/4fhpcYStQqjdR4TD2CCZ7P/remote-1264-%7C-data-entry-specialist-no-experience-part-time-11%3A00-16%3A00-in-khmelnytskyi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264067,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7952b879-aedb-4fd6-9110-7af39d9138c8",
+      "jobId": 412003012,
+      "source": "weworkremotely",
+      "sourceKey": "wwr:412003012",
+      "jobTitle": "APAC Lead Generation Manager – E-commerce & Digital Platforms — Pulse iD",
+      "jobUrl": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264066,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c854195d-dc5e-46d3-a437-e19ee6073a2b",
+      "jobId": 803981993,
+      "source": "workable",
+      "sourceKey": "wk:803981993",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/dUUPA1SBvrUWqk3X1maAG5/remote-quickbooks-online-bookkeeper-in-arizona-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264064,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1aa7787a-6f50-4325-b4e9-ac98ec79224b",
+      "jobId": 54390981,
+      "source": "workable",
+      "sourceKey": "wk:54390981",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/gNHcC9XY5EoZAiYbJRFN4r/remote-quickbooks-online-bookkeeper-in-florida-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264063,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0b06f58d-098e-4b68-a88b-085f7bf86b8a",
+      "jobId": 786656634,
+      "source": "workable",
+      "sourceKey": "wk:786656634",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/pLT6t7gwozBUBqncxbVnFT/remote-quickbooks-online-bookkeeper-in-idaho-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264062,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "49016d4e-8555-4d54-919c-c4d1d17ebc12",
+      "jobId": 898221248,
+      "source": "workable",
+      "sourceKey": "wk:898221248",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/9uzV6dGrwgaRLdQQ9Nzxvk/remote-quickbooks-online-bookkeeper-in-utah-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264061,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ee411d91-8c52-46ad-9644-1489ee9bd41d",
+      "jobId": 804960760,
+      "source": "workable",
+      "sourceKey": "wk:804960760",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/9hWeQEaShUPJTQt4W6fNN3/remote-quickbooks-online-bookkeeper-in-wisconsin-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264059,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f4586b2c-0e35-4609-87a5-993ec039c12a",
+      "jobId": 239162574,
+      "source": "workable",
+      "sourceKey": "wk:239162574",
+      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
+      "jobUrl": "https://jobs.workable.com/view/kW5PhwnWDjWJAtbzE6QU4f/remote-quickbooks-online-bookkeeper-in-texas-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264058,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "bed3bb85-1819-4614-b6e3-b7fe05f3b482",
+      "jobId": 665034,
+      "source": "truelancer",
+      "sourceKey": "tl:665034",
+      "jobTitle": "Data Entry Specialist for WhatsApp Contacts",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-specialist-for-whatsapp-contacts-665034",
+      "budgetLabel": "₹5,999 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264057,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "add0bb8d-a98c-4992-a316-0e81714c7250",
+      "jobId": 664637,
+      "source": "truelancer",
+      "sourceKey": "tl:664637",
+      "jobTitle": "Data Entry Expert for Hindi & English Typing",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-expert-for-hindi-english-typing-664637",
+      "budgetLabel": "₹100 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264056,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6a8cb36d-8efb-436f-b5c7-b0ef9e7646eb",
+      "jobId": 664385,
+      "source": "truelancer",
+      "sourceKey": "tl:664385",
+      "jobTitle": "Copywriting and Hindi English Translation with Data Entry",
+      "jobUrl": "https://www.truelancer.com/freelance-project/copywriting-and-hindi-english-translation-with-data-entry-664385",
+      "budgetLabel": "₹2,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264054,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "903cd5fb-c59c-4f09-9e46-cc747d2380bf",
+      "jobId": 664085,
+      "source": "truelancer",
+      "sourceKey": "tl:664085",
+      "jobTitle": "Data Entry Operator Required for Excel and PDF Work",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-operator-required-for-excel-and-pdf-work-664085",
+      "budgetLabel": "₹149 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264053,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fe2176bf-ba87-4c8d-a4d2-22f2bbd3811e",
+      "jobId": 663654,
+      "source": "truelancer",
+      "sourceKey": "tl:663654",
+      "jobTitle": "Remote Sales Executive for Digital Services",
+      "jobUrl": "https://www.truelancer.com/freelance-project/remote-sales-executive-for-digital-services-663654",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264052,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "378b382e-cb8c-4f3a-89cc-71b94d5e24ab",
+      "jobId": 663634,
+      "source": "truelancer",
+      "sourceKey": "tl:663634",
+      "jobTitle": "Accurate Data Entry and PDF to Word Conversion",
+      "jobUrl": "https://www.truelancer.com/freelance-project/accurate-data-entry-and-pdf-to-word-conversion-663634",
+      "budgetLabel": "₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264051,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ddea5990-4039-464b-b59f-88bb5496cfd3",
+      "jobId": 663586,
+      "source": "truelancer",
+      "sourceKey": "tl:663586",
+      "jobTitle": "Outbound Sales Professional for Lead Generation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/outbound-sales-professional-for-lead-generation-663586",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264049,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "037bc119-fdb6-4aeb-9270-b44f1cf4f551",
+      "jobId": 663317,
+      "source": "truelancer",
+      "sourceKey": "tl:663317",
+      "jobTitle": "Digital Marketing and Lead Generation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/digital-marketing-and-lead-generation-663317",
+      "budgetLabel": "₹100,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264048,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8be6b923-ff8e-4b54-b44a-5f987ef1bf42",
+      "jobId": 662004,
+      "source": "truelancer",
+      "sourceKey": "tl:662004",
+      "jobTitle": "Google Sheets Users Needed for Chrome Extension Testing",
+      "jobUrl": "https://www.truelancer.com/freelance-project/google-sheets-users-needed-for-chrome-extension-testing-662004",
+      "budgetLabel": "$10 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264047,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6956ebd7-bbc9-45b0-b9ed-258bf8425b35",
+      "jobId": 661912,
+      "source": "truelancer",
+      "sourceKey": "tl:661912",
+      "jobTitle": "Reliable Virtual Assistant for Remote Administrative Support",
+      "jobUrl": "https://www.truelancer.com/freelance-project/reliable-virtual-assistant-for-remote-administrative-support-661912",
+      "budgetLabel": "$450 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264045,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3ba296c9-38b3-4dfd-ba60-49ed2b705427",
+      "jobId": 661865,
+      "source": "truelancer",
+      "sourceKey": "tl:661865",
+      "jobTitle": "B2B Lead Generation for an AI Automation Agency",
+      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-lead-generation-for-an-ai-automation-agency-661865",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Automation",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264044,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b64dffa8-3f42-4861-97c3-68bca798cd2c",
+      "jobId": 661705,
+      "source": "truelancer",
+      "sourceKey": "tl:661705",
+      "jobTitle": "Appointment Setting and Sales Closing Specialist",
+      "jobUrl": "https://www.truelancer.com/freelance-project/appointment-setting-and-sales-closing-specialist-661705",
+      "budgetLabel": "$7 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264043,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8e8558b3-ee08-4549-aa2f-7a0182611900",
+      "jobId": 661439,
+      "source": "truelancer",
+      "sourceKey": "tl:661439",
+      "jobTitle": "Convert Physical Files to Google Sheets",
+      "jobUrl": "https://www.truelancer.com/freelance-project/convert-physical-files-to-google-sheets-661439",
+      "budgetLabel": "₹1,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798264042,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e7841c96-0692-40fb-ac07-6dc41c1e13d9",
+      "jobId": 660780,
+      "source": "truelancer",
+      "sourceKey": "tl:660780",
+      "jobTitle": "Sales & Lead Generation Specialist for Digital Marketing Agency In Ohio",
+      "jobUrl": "https://www.truelancer.com/freelance-project/sales-lead-generation-specialist-for-digital-marketing-agency-in-ohio-660780",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264040,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dea559e2-09e9-4457-8170-d7bf342ac9c8",
+      "jobId": 659774,
+      "source": "truelancer",
+      "sourceKey": "tl:659774",
+      "jobTitle": "AI Powered Lead Generation & Marketing Automation System",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-powered-lead-generation-marketing-automation-system-659774",
+      "budgetLabel": "₹15,000 INR",
+      "matchedSkills": [
+        "Automation",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264039,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3825bc06-56fc-4274-912d-74acd35d49aa",
+      "jobId": 649790,
+      "source": "truelancer",
+      "sourceKey": "tl:649790",
+      "jobTitle": "Automate PDF to Excel Report Conversion",
+      "jobUrl": "https://www.truelancer.com/freelance-project/automate-pdf-to-excel-report-conversion-649790",
+      "budgetLabel": "₹5,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "data extraction"
+      ],
+      "sentAt": 1798264038,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0093ec48-1585-45d6-9fd4-7235a9a2df3f",
+      "jobId": 648513,
+      "source": "truelancer",
+      "sourceKey": "tl:648513",
+      "jobTitle": "Stock Market Data Extraction and Excel Sheet Creation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/stock-market-data-extraction-and-excel-sheet-creation-648513",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1798264037,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4ec11066-bc92-4e03-92b2-f43d6ab9c7d1",
+      "jobId": 430911513,
+      "source": "workable",
+      "sourceKey": "wk:430911513",
+      "jobTitle": "Media Buyer - Financial & Investment Lead Generation — Pareto Publishing",
+      "jobUrl": "https://jobs.workable.com/view/u5tKWwxyvSdjm8zSe6dzhH/remote-media-buyer---financial-%26-investment-lead-generation-in-united-states-at-pareto-publishing",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798264035,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4dd686f3-2029-4d39-b688-a07608db6499",
+      "jobId": 644734,
+      "source": "truelancer",
+      "sourceKey": "tl:644734",
+      "jobTitle": "Convert PDF to Excel Spreadsheet for Business",
+      "jobUrl": "https://www.truelancer.com/freelance-project/convert-pdf-to-excel-spreadsheet-for-business-644734",
+      "budgetLabel": "₹500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798264034,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2d7fb0bb-9eea-453d-8ada-53391fe40669",
+      "jobId": 637987,
+      "source": "truelancer",
+      "sourceKey": "tl:637987",
+      "jobTitle": "PDF Report Data Extraction to Spreadsheet",
+      "jobUrl": "https://www.truelancer.com/freelance-project/pdf-report-data-extraction-to-spreadsheet-637987",
+      "budgetLabel": "$50 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "Data Entry",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1798264033,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "344975c7-c966-4b59-9138-d37eca6b3530",
+      "jobId": 635833,
+      "source": "truelancer",
+      "sourceKey": "tl:635833",
+      "jobTitle": "Develop Web Scraping Application for Data Extraction",
+      "jobUrl": "https://www.truelancer.com/freelance-project/develop-web-scraping-application-for-data-extraction-635833",
+      "budgetLabel": "₹5,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "web scraping",
+        "data extraction",
+        "scraping"
+      ],
+      "sentAt": 1798264031,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "225a3995-9d93-496f-81b5-762841fcf2dd",
+      "jobId": 631685,
+      "source": "truelancer",
+      "sourceKey": "tl:631685",
+      "jobTitle": "Experienced QuickBooks and Excel Accountant Needed",
+      "jobUrl": "https://www.truelancer.com/freelance-project/experienced-quickbooks-and-excel-accountant-needed-631685",
+      "budgetLabel": "$5 USD/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798264030,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0b4ecb04-bb9f-4d18-9fb5-a2cfd31baa05",
+      "jobId": 40883671,
+      "source": "freelancer",
+      "sourceKey": "40883671",
+      "jobTitle": "Performance Marketing Specialist Needed",
+      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Performance-Marketing-Specialist-Needed-40883671",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263892,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7ed65870-7815-4ce1-b230-e90d5a330904",
+      "jobId": 40883596,
+      "source": "freelancer",
+      "sourceKey": "40883596",
+      "jobTitle": "Commission Sales for Birth Charts",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-Birth-Charts",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263890,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "45a39841-5068-4490-8a3a-536f186fbc81",
+      "jobId": 40883534,
+      "source": "freelancer",
+      "sourceKey": "40883534",
+      "jobTitle": "Crypto Trader Outreach Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Crypto-Trader-Outreach-Lead-Generation",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263889,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f117e3bd-e4d0-42f5-a201-1f6708047b70",
+      "jobId": 40883532,
+      "source": "freelancer",
+      "sourceKey": "40883532",
+      "jobTitle": "ITSM Consulting Client Acquisition Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/ITSM-Consulting-Client-Acquisition",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263888,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1106629d-2d6e-4331-8973-26898cfc7621",
+      "jobId": 40883492,
+      "source": "freelancer",
+      "sourceKey": "40883492",
+      "jobTitle": "Looking for Commission-Based Agents to Find Clients Who Need Custom Software DevelopmentCommission Agents for Software Leads",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Looking-for-Commission-Based-Agents",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263886,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "86315dac-d616-4e07-8108-3109e8b94006",
+      "jobId": 40883390,
+      "source": "freelancer",
+      "sourceKey": "40883390",
+      "jobTitle": "Excel Product Data Formatting",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Product-Data-Formatting",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263885,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e1c79e6c-538c-49f7-9935-c40a1d3d0966",
+      "jobId": 40883363,
+      "source": "freelancer",
+      "sourceKey": "40883363",
+      "jobTitle": "Virtual Assistant and Translation Support",
+      "jobUrl": "https://www.freelancer.com/projects/translation/Virtual-Assistant-Translation-Support",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263884,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "96be39af-7f37-4a45-ad30-bc380c79ee8e",
+      "jobId": 40883295,
+      "source": "freelancer",
+      "sourceKey": "40883295",
+      "jobTitle": "Cold Calling Startup Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Cold-Calling-Startup-Lead-Generation",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263882,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "32357c91-4b24-4d68-b70c-c198458c588e",
+      "jobId": 40883269,
+      "source": "freelancer",
+      "sourceKey": "40883269",
+      "jobTitle": "Rank and Rent Website SEO Specialist Needed/experience selling leads a Plus",
+      "jobUrl": "https://www.freelancer.com/projects/keyword-research/Rank-Rent-Website-SEO-Specialist",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263881,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a9a48f73-ecf7-438a-843b-6089f4c1ed75",
+      "jobId": 40883227,
+      "source": "freelancer",
+      "sourceKey": "40883227",
+      "jobTitle": "Extract Product Details Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Product-Details-Into-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798263880,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "18bd3412-44a8-489f-aa5a-331ccfd02048",
+      "jobId": 40883218,
+      "source": "freelancer",
+      "sourceKey": "40883218",
+      "jobTitle": "US Researcher for Clinic Page Screenshots",
+      "jobUrl": "https://www.freelancer.com/projects/web-scraping/Researcher-for-Clinic-Page-Screenshots",
+      "budgetLabel": "$80–$240 HKD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "scraping"
+      ],
+      "sentAt": 1798263879,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4afe1795-c731-4805-8d9f-7b80e2bcb366",
+      "jobId": 40883219,
+      "source": "freelancer",
+      "sourceKey": "40883219",
+      "jobTitle": "Generate CRM (Lead management tool) Leads and Demo Bookings",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-CRM-Lead-management-tool",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263877,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "46158482-2436-4b7b-b578-71286ffbdec6",
+      "jobId": 40883217,
+      "source": "freelancer",
+      "sourceKey": "40883217",
+      "jobTitle": "Commission Sales Agent for Software",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Sales-Agent-for-Software",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263876,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a93cf728-8b5c-4e71-b46b-b80c1d190b95",
+      "jobId": 40883108,
+      "source": "freelancer",
+      "sourceKey": "40883108",
+      "jobTitle": "Travel Packages Lead Generation Website",
+      "jobUrl": "https://www.freelancer.com/projects/web-design/Travel-Packages-Lead-Generation-Website",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263875,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cd2c05e7-c522-4148-b377-3adf8eb5c92f",
+      "jobId": 40883045,
+      "source": "freelancer",
+      "sourceKey": "40883045",
+      "jobTitle": "WordPress Lead Generation Website",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/WordPress-Lead-Generation-Website",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263873,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "08880dca-4771-4b1e-8a85-8230ec8290f2",
+      "jobId": 40883037,
+      "source": "freelancer",
+      "sourceKey": "40883037",
+      "jobTitle": "Premium Solar Website & Lead Platform -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/web-development/Premium-Solar-Website-Lead-Platform",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263872,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4122a73b-dad3-4fd1-ab53-0c516db3f152",
+      "jobId": 40882939,
+      "source": "freelancer",
+      "sourceKey": "40882939",
+      "jobTitle": "Extract Website Text to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Website-Text-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798263871,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "41bdb9b0-d0e5-447c-9813-83703f73ad3c",
+      "jobId": 40882918,
+      "source": "freelancer",
+      "sourceKey": "40882918",
+      "jobTitle": "Commission Sales Partner for SyncApp",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Commission-Sales-Partner-for-SyncApp",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263869,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "69539d62-c066-4574-9342-a081c1f98772",
+      "jobId": 40882879,
+      "source": "freelancer",
+      "sourceKey": "40882879",
+      "jobTitle": "PDF and Image Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/PDF-Image-Data-Entry-40882879",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263868,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4697da34-644b-4fee-95d1-c05ca03a9417",
+      "jobId": 40882883,
+      "source": "freelancer",
+      "sourceKey": "40882883",
+      "jobTitle": "Art Sales Lead Generation Manager",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Art-Sales-Lead-Generation-Manager",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263867,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f0094c41-cb0e-4d63-b990-289877fa8687",
+      "jobId": 40882789,
+      "source": "freelancer",
+      "sourceKey": "40882789",
+      "jobTitle": "Tally Sales Invoice Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Data-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263866,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "58f95d8c-472a-4890-b3b0-0aef9ca42cd5",
+      "jobId": 40882736,
+      "source": "freelancer",
+      "sourceKey": "40882736",
+      "jobTitle": "PDF Contacts Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/PDF-Contacts-Data-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263864,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "43e95a05-aaae-40f5-b04b-cab24d1d7772",
+      "jobId": 40882731,
+      "source": "freelancer",
+      "sourceKey": "40882731",
+      "jobTitle": "Accurate Document-to-Sheets Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Document-Sheets-Data-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263863,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "50f63555-b7cc-4d70-8b44-3cdf59f9925c",
+      "jobId": 40882690,
+      "source": "freelancer",
+      "sourceKey": "40882690",
+      "jobTitle": "Online Data Entry Assistance",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Online-Data-Entry-Assistance",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263862,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "17953655-3d5c-4d84-82ca-10046d84511e",
+      "jobId": 40882663,
+      "source": "freelancer",
+      "sourceKey": "40882663",
+      "jobTitle": "Lead Generation for Lawn Services",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263860,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "01aeddc3-27f8-42b4-8a3d-80fbc1bf4433",
+      "jobId": 40882642,
+      "source": "freelancer",
+      "sourceKey": "40882642",
+      "jobTitle": "Outbound US Lead Generation Caller -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/telemarketing/Outbound-Lead-Generation-Caller",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263859,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7f07d5a3-d47f-484f-9982-d3cd69d728e6",
+      "jobId": 40882623,
+      "source": "freelancer",
+      "sourceKey": "40882623",
+      "jobTitle": "Organize Financial Records",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263858,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1b3eecea-bd7f-44a7-9893-fa7cc66f4ac3",
+      "jobId": 40882388,
+      "source": "freelancer",
+      "sourceKey": "40882388",
+      "jobTitle": "Google Ads Lead Generation Setup",
+      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Setup-40882388",
+      "budgetLabel": "£250–£750 GBP",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263857,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "de35fa71-2a2c-401e-9e15-00f95f5de7de",
+      "jobId": 40882294,
+      "source": "freelancer",
+      "sourceKey": "40882294",
+      "jobTitle": "Egypt Market Researcher (Arabic & English): Tile Importers & Distributors List",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Egypt-Market-Researcher-Arabic-English",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Scraping",
+        "Data Entry",
+        "Lead Generation",
+        "data scraping",
+        "scraping",
+        "lead generation"
+      ],
+      "sentAt": 1798263855,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fa4a9a78-14b5-49c6-a460-c11e3320161e",
+      "jobId": 40882232,
+      "source": "freelancer",
+      "sourceKey": "40882232",
+      "jobTitle": "Data Entry and Copywriting Support -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882232",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263854,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e2eb1f59-0c3a-40ed-bc76-4fd3e235b878",
+      "jobId": 40882183,
+      "source": "freelancer",
+      "sourceKey": "40882183",
+      "jobTitle": "Video Editing Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Video-Editing-Lead-Generation-40882183",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263853,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "368f5276-44d9-4cf8-9fd2-fc2a7c4cf9ed",
+      "jobId": 40882172,
+      "source": "freelancer",
+      "sourceKey": "40882172",
+      "jobTitle": "Data Entry and Copywriting Support",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882172",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263852,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b1faccc1-f048-486c-aebb-b59062a86e4d",
+      "jobId": 40882151,
+      "source": "freelancer",
+      "sourceKey": "40882151",
+      "jobTitle": "Extract Website Contact Details",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Website-Contact-Details",
+      "budgetLabel": "$10–$100 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "Data Mining",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798263850,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "43b36730-8976-4e7e-bf0b-1a38e6876e18",
+      "jobId": 40882020,
+      "source": "freelancer",
+      "sourceKey": "40882020",
+      "jobTitle": "Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Egypt-Tile-Importer-Market-Research",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Scraping",
+        "Data Entry",
+        "Lead Generation",
+        "data scraping",
+        "scraping",
+        "lead generation"
+      ],
+      "sentAt": 1798263849,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f0836b61-6cfa-4a04-b57d-9b8ab20e4d7e",
+      "jobId": 40882003,
+      "source": "freelancer",
+      "sourceKey": "40882003",
+      "jobTitle": "B2B Export Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Export-Lead-Generation",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263848,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "852d1781-e2a5-4623-be3b-00e0aa64778c",
+      "jobId": 40881966,
+      "source": "freelancer",
+      "sourceKey": "40881966",
+      "jobTitle": "PDF Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40881966",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263846,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "531f34ba-664b-4fb7-91f9-7f2d19b86bbe",
+      "jobId": 40881965,
+      "source": "freelancer",
+      "sourceKey": "40881965",
+      "jobTitle": "Business Support and Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Business-Support-Data-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263845,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6425e414-991a-44e9-bd44-e2c70715d0d4",
+      "jobId": 40881970,
+      "source": "freelancer",
+      "sourceKey": "40881970",
+      "jobTitle": "Fast Customer Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Fast-Customer-Data-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263844,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "613abf70-539a-4c0e-a897-1754f1ebda26",
+      "jobId": 40881854,
+      "source": "freelancer",
+      "sourceKey": "40881854",
+      "jobTitle": "Lead Generation Specialist Needed – UK Web Design Enquiries",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lead-Generation-Specialist-Needed-Web",
+      "budgetLabel": "£20–£250 GBP",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263843,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4b3ff863-96d6-454c-9f33-957a212e9f81",
+      "jobId": 40881799,
+      "source": "freelancer",
+      "sourceKey": "40881799",
+      "jobTitle": "Business Marketing Support Needed",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Business-Marketing-Support-Needed",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263841,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4788c681-25eb-498c-a6bd-53318e4597ee",
+      "jobId": 40881669,
+      "source": "freelancer",
+      "sourceKey": "40881669",
+      "jobTitle": "Commission-Based Website Sales Hunter",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Hunter",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263840,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a09f4179-164b-450b-96ec-f82d720e131e",
+      "jobId": 40881652,
+      "source": "freelancer",
+      "sourceKey": "40881652",
+      "jobTitle": "Commission-Based Website Sales Hunters",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Hunters",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263839,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6e5d7e5e-4c52-460b-98a2-ec06346b0b13",
+      "jobId": 40881598,
+      "source": "freelancer",
+      "sourceKey": "40881598",
+      "jobTitle": "Trading Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Trading-Data-Entry",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Scraping",
+        "Automation",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263837,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d5c4f6a4-2545-478f-afc6-206ccea0eb71",
+      "jobId": 40881581,
+      "source": "freelancer",
+      "sourceKey": "40881581",
+      "jobTitle": "Data Entry and Website Copy -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40881581",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263836,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "794c0455-6a2f-4ef4-a856-031341f17cfc",
+      "jobId": 40881575,
+      "source": "freelancer",
+      "sourceKey": "40881575",
+      "jobTitle": "Commission-Based Website Sales Closer",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Closer-40881575",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263835,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "db4f970e-7671-4e10-8709-c030eaa4d064",
+      "jobId": 40881559,
+      "source": "freelancer",
+      "sourceKey": "40881559",
+      "jobTitle": "Online Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Online-Data-Entry-Support",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263833,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "174c99b5-b9c0-4bcc-bcd8-b86df060c81a",
+      "jobId": 40881091,
+      "source": "freelancer",
+      "sourceKey": "40881091",
+      "jobTitle": "Commission-Based Sales Hunters Needed – Find Local Business Clients for Website Development Agency (25% Commission)",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Sales-Hunters-Needed",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263832,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d9c91ecd-98bf-4260-8b48-371d697111fe",
+      "jobId": 40881491,
+      "source": "freelancer",
+      "sourceKey": "40881491",
+      "jobTitle": "Generate EdTech Degree Program Leads",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-EdTech-Degree-Program-Leads",
+      "budgetLabel": "₹1,500–₹15,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798263831,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1155f695-fe3f-46fd-872f-b1ece0707442",
+      "jobId": 766470838,
+      "source": "workable",
+      "sourceKey": "wk:766470838",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/oeJGP8QTFyxc6r1wyhaqDj/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-chernivtsi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263829,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "723053da-830a-4d7c-89de-b530ff44d27b",
+      "jobId": 63105837,
+      "source": "workable",
+      "sourceKey": "wk:63105837",
+      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
+      "jobUrl": "https://jobs.workable.com/view/aRPaw5SXVmZvGBfTtdpV5W/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-khmelnytskyi-at-intetics",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798263828,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "351f099d-cf08-4c9f-9b3b-3827c45be6b7",
+      "jobId": 670293,
+      "source": "truelancer",
+      "jobTitle": "Manual Data Entry from SQL to Word Documents",
+      "jobUrl": "https://www.truelancer.com/freelance-project/manual-data-entry-from-sql-to-word-documents-670293",
+      "budgetLabel": "₹100,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798085737,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ddda81d6-d25f-43d9-a8ad-13b134d83e46",
+      "jobId": 40881454,
+      "source": "freelancer",
+      "jobTitle": "Copy Website Text to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Copy-Website-Text-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798085360,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2945115f-914f-4fae-8742-099f4d0f45ca",
+      "jobId": 40881379,
+      "source": "freelancer",
+      "jobTitle": "AI Interview Copilot Platform",
+      "jobUrl": "https://www.freelancer.com/projects/audio-processing/Interview-Copilot-Platform",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python",
+        "extract"
+      ],
+      "sentAt": 1798079647,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "798b5700-cd46-4540-acb6-01804921dab5",
+      "jobId": 40881297,
+      "source": "freelancer",
+      "jobTitle": "Accurate Invoice Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Accurate-Invoice-Data-Entry",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798079646,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7b92a818-288a-4502-af7c-9e2df9d68c12",
+      "jobId": 40881220,
+      "source": "freelancer",
+      "jobTitle": "Product Listing Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/website-management/Product-Listing-Data-Entry",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798062171,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4190a20c-433c-4456-88d2-ac38183ac0e2",
+      "jobId": 40881191,
+      "source": "freelancer",
+      "jobTitle": "Commission-Based Software Sales Agent",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Software-Sales-Agent",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798059485,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "84db6246-a05b-4fac-b1fb-0e93699a046d",
+      "jobId": 40880134,
+      "source": "freelancer",
+      "jobTitle": "Sales Agent for Software & Digital Services",
+      "jobUrl": "https://www.freelancer.com/projects/internet-marketing/Sales-Agent-for-Software-Digital",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798058886,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "27407017-9b71-48bb-919e-70a346275ca0",
+      "jobId": 40879767,
+      "source": "freelancer",
+      "jobTitle": "Commission-Based Sales Agent for Software & Digital Services",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Sales-Agent-for",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798058884,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9d1936f6-9a6a-49c0-a7f4-72b0b1364c6c",
+      "jobId": 40881137,
+      "source": "freelancer",
+      "jobTitle": "Remote IT Lead Generation Assistant",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Remote-Lead-Generation-Assistant",
+      "budgetLabel": "$25–$50 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798055191,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5f8a3a4e-9a4c-4d83-92c9-0085113ceb3b",
+      "jobId": 40881109,
+      "source": "freelancer",
+      "jobTitle": "Document Image Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/transcription/Document-Image-Data-Entry",
+      "budgetLabel": "$1,500–$3,000 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798052450,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "14aaa846-7640-40d5-8b63-9730edb88fb6",
+      "jobId": 40881105,
+      "source": "freelancer",
+      "jobTitle": "Build Python API Workflow Automation -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Build-Python-API-Workflow-Automation",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "extract"
+      ],
+      "sentAt": 1798052067,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e7ef5207-0243-4418-9aa7-366ef1bb417e",
+      "jobId": 670263,
+      "source": "truelancer",
+      "jobTitle": "Python Automation Project Using AI Models",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-automation-project-using-ai-models-670263",
+      "budgetLabel": "$3 USD/hr",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798051462,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ef09a020-35e2-4388-8e9b-f96c7560acd5",
+      "jobId": 670262,
+      "source": "truelancer",
+      "jobTitle": "Python Automation Project Using AI Models",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-automation-project-using-ai-models-670262",
+      "budgetLabel": "$3 USD/hr",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798051336,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c61371d7-f27d-4a7a-852e-71ceb7d3e3c0",
+      "jobId": 40881019,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copywriting",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40881019",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798049081,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f3bdc9eb-bfd8-46e7-828a-c3e234dafd20",
+      "jobId": 40881050,
+      "source": "freelancer",
+      "jobTitle": "Webflow Client Acquisition Partnership",
+      "jobUrl": "https://www.freelancer.com/projects/webflow/Webflow-Client-Acquisition-Partnership",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798048956,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ee1fe8bc-cd05-49d9-9ad3-2c9e0785df9b",
+      "jobId": 40880973,
+      "source": "freelancer",
+      "jobTitle": "Freelance Client Acquisition Partnership",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Freelance-Client-Acquisition-Partnership",
+      "budgetLabel": "₹75,000–₹150,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798045506,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b0084fdb-8aa5-41aa-9505-a22db1d4bdc1",
+      "jobId": 40880885,
+      "source": "freelancer",
+      "jobTitle": "Generate Social Video Editing Leads",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-Social-Video-Editing-Leads",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798040560,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b09d7584-7348-4bff-bf7e-e488f1b48bce",
+      "jobId": 40880854,
+      "source": "freelancer",
+      "jobTitle": "Tyre Brand Digital Marketing Strategy -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Tyre-Brand-Digital-Marketing-Strategy",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "lead generation"
+      ],
+      "sentAt": 1798038963,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ee94fcf7-28c5-4ed3-9dbb-b046f2eedf9a",
+      "jobId": 40880830,
+      "source": "freelancer",
+      "jobTitle": "T-Shirt Print Text and Excel Entry gungun '",
+      "jobUrl": "https://www.freelancer.com/projects/adobe-illustrator/Shirt-Print-Text-Excel-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "data entry"
+      ],
+      "sentAt": 1798037620,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "12cba408-7181-4417-adb0-7e74d54ec843",
+      "jobId": 40880806,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copy",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40880806",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798036514,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0b3a20a9-893b-42a9-8616-b335a5bfcd7d",
+      "jobId": 670213,
+      "source": "truelancer",
+      "jobTitle": "Outbound Appointment Setter for Lead Generation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/outbound-appointment-setter-for-lead-generation-670213",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798036394,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "21596a01-0040-4619-901a-fc3827d96e67",
+      "jobId": 40880783,
+      "source": "freelancer",
+      "jobTitle": "Entrepreneurial Wisdom of a 78-Year-Old",
+      "jobUrl": "https://www.freelancer.com/projects/interviewing/Entrepreneurial-Wisdom-Year-Old",
+      "budgetLabel": "$10,000–$20,000 USD",
+      "matchedSkills": [
+        "extract"
+      ],
+      "sentAt": 1798035489,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "db99fd89-accc-491b-97d8-6b3e7cae7e4e",
+      "jobId": 40880772,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copy",
+      "jobUrl": "https://www.freelancer.com/projects/excel/Data-Entry-Website-Copy",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798035368,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e2b94c58-d1d0-457c-99f0-28c9c0766a2d",
+      "jobId": 40880775,
+      "source": "freelancer",
+      "jobTitle": "Python Developer Needed for Web Workflow Automation Using APIs (No Browser Automation)",
+      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Python-Developer-Needed-for-Web",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "python automation",
+        "extract"
+      ],
+      "sentAt": 1798035244,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "10ebbae9-350a-49c3-9878-1a0093ef3d9d",
+      "jobId": 40880639,
+      "source": "freelancer",
+      "jobTitle": "Create Test Questions and Answers for an AI Document-Based Q&A System",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Create-Test-Questions-Answers-for",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798034508,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c2932127-26c9-4c26-8e0d-5e9d1aa641e2",
+      "jobId": 40880742,
+      "source": "freelancer",
+      "jobTitle": "Create Test Questions and Answers for an AI Document-Based Q&A System -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Create-Test-Questions-Answers-for",
+      "budgetLabel": "$5–$10 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798034393,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a10ac4ba-50cb-425e-b32c-9d48ec13ca58",
+      "jobId": 40880725,
+      "source": "freelancer",
+      "jobTitle": "Build Multi-Agent B2B Outreach System",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Build-Multi-Agent-Outreach-System",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "lead generation"
+      ],
+      "sentAt": 1798034391,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "501c3213-68f2-4663-9ef1-9689445c34d7",
+      "jobId": 40880579,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copywriting",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40880579",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798024632,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1d84a588-0c95-4b01-a738-74cbc1c54c4a",
+      "jobId": 40880553,
+      "source": "freelancer",
+      "jobTitle": "Tradingview Invite Only Script - Extract Source Code -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/php/Tradingview-Invite-Only-Script-Extract-40880553",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python",
+        "extract"
+      ],
+      "sentAt": 1798024630,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cca7da94-7464-48fb-a744-315b6d3a633f",
+      "jobId": 40880515,
+      "source": "freelancer",
+      "jobTitle": "Global ERP Client Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Global-ERP-Client-Lead-Generation",
+      "budgetLabel": "₹40,000–₹50,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798024629,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1f5e4a50-e177-434b-98dd-10dcd69065b4",
+      "jobId": 40880401,
+      "source": "freelancer",
+      "jobTitle": "AI Body Measurement System Development",
+      "jobUrl": "https://www.freelancer.com/projects/computer-vision/Body-Measurement-System-Development",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Python",
+        "extract"
+      ],
+      "sentAt": 1798024628,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "29d10601-f7ce-492d-a519-eef03e337e4e",
+      "jobId": 40880349,
+      "source": "freelancer",
+      "jobTitle": "Zoho One Migration and Optimisation Partner",
+      "jobUrl": "https://www.freelancer.com/projects/zoho/Zoho-One-Migration-Optimisation-Partner",
+      "budgetLabel": "$5,000–$10,000 AUD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798012031,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8218a952-9bc6-4201-b1bf-6b506d276467",
+      "jobId": 40880342,
+      "source": "freelancer",
+      "jobTitle": "Drive Enterprise Leads With Founder Content",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Drive-Enterprise-Leads-With-Founder",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798011785,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "906fa6a2-c6e5-46ab-991b-d447a1056a56",
+      "jobId": 40880314,
+      "source": "freelancer",
+      "jobTitle": "Build AI-Powered SaaS Sales Engine",
+      "jobUrl": "https://www.freelancer.com/projects/api-integration/Build-Powered-SaaS-Sales-Engine",
+      "budgetLabel": "₹500,000–₹1,000,000 INR",
+      "matchedSkills": [
+        "lead generation"
+      ],
+      "sentAt": 1798010549,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3cec1f70-02aa-44e6-a64c-6303777b7ce1",
+      "jobId": 40880300,
+      "source": "freelancer",
+      "jobTitle": "Financial Analytics Backend Development",
+      "jobUrl": "https://www.freelancer.com/projects/backend-development/Financial-Analytics-Backend-Development",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "quickbooks"
+      ],
+      "sentAt": 1798009823,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ee427c8d-dbba-4e79-8d63-f398e906c377",
+      "jobId": 40880291,
+      "source": "freelancer",
+      "jobTitle": "Convert Text PDFs to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40880291",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798009456,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "14b086ff-901c-4759-acb1-26aa34427521",
+      "jobId": 40880262,
+      "source": "freelancer",
+      "jobTitle": "Remote Sales Internship Opportunity",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Remote-Sales-Internship-Opportunity",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798007967,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1b86f5f8-3f15-4963-91c2-98d002c96d5b",
+      "jobId": 40880197,
+      "source": "freelancer",
+      "jobTitle": "Extract PDF Text Into Word",
+      "jobUrl": "https://www.freelancer.com/projects/word-processing/Extract-PDF-Text-Into-Word",
+      "budgetLabel": "£10–£20 GBP",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798004707,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ea6abce7-9de5-4e33-b7a6-d7b3707b6ce6",
+      "jobId": 40880133,
+      "source": "freelancer",
+      "jobTitle": "Evening Excel Sales Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry-40880133",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798001831,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "78be103f-cf2c-43db-994a-e02c34e19a8b",
+      "jobId": 40880147,
+      "source": "freelancer",
+      "jobTitle": "Activate QuickBooks 2018 on Windows 11",
+      "jobUrl": "https://www.freelancer.com/projects/technical-support/Activate-QuickBooks-Windows",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798001571,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3c4b6fe6-9512-4316-a1f2-bd8f05edd403",
+      "jobId": 40880065,
+      "source": "freelancer",
+      "jobTitle": "Digital Marketing for Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-for-Lead-Generation-40880065",
+      "budgetLabel": "₹8,000–₹12,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798000221,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d9bc57dc-9fc7-4ac6-aaf4-029ab38c51a0",
+      "jobId": 40880046,
+      "source": "freelancer",
+      "jobTitle": "Social Media Business Opportunity Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Social-Media-Business-Opportunity-Lead",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798000219,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e7c502dc-47a5-418b-9829-cb3408d0dcd1",
+      "jobId": 40879844,
+      "source": "freelancer",
+      "jobTitle": "Luxury Real Estate Lead Generation Platform",
+      "jobUrl": "https://www.freelancer.com/projects/ai-chatbot/Luxury-Real-Estate-Lead-Generation",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798000218,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a29913c7-98b5-44a4-a8fa-5a5b24bf351e",
+      "jobId": 40879659,
+      "source": "freelancer",
+      "jobTitle": "International BPO Sales Partner Needed",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed",
+      "budgetLabel": "$1,500–$3,000 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1797965885,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dec92b47-f071-4fe4-aeaa-32fb211c7161",
+      "jobId": 40879653,
+      "source": "freelancer",
+      "jobTitle": "Automated Food Product Image Dataset",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Automated-Food-Product-Image-Dataset",
+      "budgetLabel": "£10–£20 GBP",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "extract"
+      ],
+      "sentAt": 1797965498,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "321f766a-1ca6-4617-aeb6-b16da913ef9b",
+      "jobId": 40879632,
+      "source": "freelancer",
+      "jobTitle": "Customer Data Entry Updates",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Customer-Data-Entry-Updates",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797964639,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1bd14f27-36d4-49a4-9b32-c70b2638242a",
+      "jobId": 655254,
+      "source": "truelancer",
+      "jobTitle": "CAD Technician for DXF Extraction & BOM Creation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/cad-technician-for-dxf-extraction-bom-creation-655254",
+      "budgetLabel": "$500 USD",
+      "matchedSkills": [
+        "extract"
+      ],
+      "sentAt": 1797964280,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ac3ec80d-7876-4e5b-8059-8b587c333965",
+      "jobId": 652958,
+      "source": "truelancer",
+      "jobTitle": "Proxy Sourcing for Spanish IP Access Bot",
+      "jobUrl": "https://www.truelancer.com/freelance-project/proxy-sourcing-for-spanish-ip-access-bot-652958",
+      "budgetLabel": "$50 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1797964278,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1934d335-09cf-41c5-a82c-2722830d90ee",
+      "jobId": 650130,
+      "source": "truelancer",
+      "jobTitle": "Custom Web App for AI Document Data Extraction",
+      "jobUrl": "https://www.truelancer.com/freelance-project/custom-web-app-for-ai-document-data-extraction-650130",
+      "budgetLabel": "₹50,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1797964277,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a5a8e3bd-019f-4bfd-a93e-df8191dec909",
+      "jobId": 642420,
+      "source": "truelancer",
+      "jobTitle": "Automated Daily Tender Scraping & Reporting Tool",
+      "jobUrl": "https://www.truelancer.com/freelance-project/automated-daily-tender-scraping-reporting-tool-642420",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "data extraction",
+        "scraping",
+        "extract"
+      ],
+      "sentAt": 1797964276,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6aa427a3-4ef5-4324-bb77-477b9e6b5fc1",
+      "jobId": 640319,
+      "source": "truelancer",
+      "jobTitle": "Accounting Specialist with AI and QuickBooks Expertise",
+      "jobUrl": "https://www.truelancer.com/freelance-project/accounting-specialist-with-ai-and-quickbooks-expertise-640319",
+      "budgetLabel": "₹200 INR/hr",
+      "matchedSkills": [
+        "quickbooks"
+      ],
+      "sentAt": 1797964275,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8185f424-0a4b-4e47-b0a8-57fce6e4bb83",
+      "jobId": 638427,
+      "source": "truelancer",
+      "jobTitle": "UK M&A Data Researcher — Deal Origination Platform | Companies House + LinkedIn + Apollo | 1,000 Ver",
+      "jobUrl": "https://www.truelancer.com/freelance-project/uk-ma-data-researcher-deal-origination-platform-companies-house-linkedin-apollo-1000-ver-638427",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "scraping"
+      ],
+      "sentAt": 1797964273,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "407f0d62-f788-4403-918f-52349eccabb9",
+      "jobId": 40879558,
+      "source": "freelancer",
+      "jobTitle": "US Virtual Assistant for Daily Support",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Daily-Support",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797960346,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ffa3c90a-7307-4a2b-a3d1-55b5e6ff2218",
+      "jobId": 40879538,
+      "source": "freelancer",
+      "jobTitle": "Bulk Number Optimization, Deduplication & Filtering Software",
+      "jobUrl": "https://www.freelancer.com/projects/excel/Bulk-Number-Optimization-Deduplication",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Automation",
+        "extract"
+      ],
+      "sentAt": 1797959241,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1926ab78-0995-42cd-8c13-94c126f158ba",
+      "jobId": 40879530,
+      "source": "freelancer",
+      "jobTitle": "Long-Term Bookkeeping and Accounting Support",
+      "jobUrl": "https://www.freelancer.com/projects/financial-analysis/Long-Term-Bookkeeping-Accounting-Support",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "quickbooks"
+      ],
+      "sentAt": 1797959121,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f2926264-437b-471a-a246-18e8c8a55f62",
+      "jobId": 40879501,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copyright",
+      "jobUrl": "https://www.freelancer.com/projects/website-management/Data-Entry-Website-Copyright",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797957763,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2a85701a-5f2b-435f-9228-e720c088102e",
+      "jobId": 670067,
+      "source": "truelancer",
+      "jobTitle": "Manual Data Entry for the training II",
+      "jobUrl": "https://www.truelancer.com/freelance-project/manual-data-entry-for-the-training-ii-670067",
+      "budgetLabel": "$15 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797955805,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "640f8ada-4ac6-4c05-bfe9-0701bee9a1cf",
+      "jobId": 40879447,
+      "source": "freelancer",
+      "jobTitle": "WordPress Lead Generation Website",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/WordPress-Lead-Generation-Website",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1797955448,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "967f5005-080a-4b8b-8d63-dac464653289",
+      "jobId": 40879438,
+      "source": "freelancer",
+      "jobTitle": "Refinitiv Data Collection by Date",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Refinitiv-Data-Collection-Date",
+      "budgetLabel": "$50–$150 USD",
+      "matchedSkills": [
+        "Data Mining",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1797955078,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fad79fe3-8914-425f-b725-5fd6f755b70d",
+      "jobId": 40879381,
+      "source": "freelancer",
+      "jobTitle": "Recruit North American Franchise Partners",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Recruit-North-American-Franchise",
+      "budgetLabel": "$250–$750 CAD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1797954471,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5fc018c1-7c16-434f-a131-dbc3e075fdbd",
+      "jobId": 40879253,
+      "source": "freelancer",
+      "jobTitle": "B2B Lead Generation & Sales Partner for Gangajal - Paid Trial + Commission",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Lead-Generation-Sales-Partner-for",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1797954470,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "72d82394-1c64-4c9a-8d7c-e03141115aff",
+      "jobId": 40879220,
+      "source": "freelancer",
+      "jobTitle": "Web Scraping for Business Leads",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Web-Scraping-for-Business-Leads",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1797954468,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4647f029-3440-4641-b6dd-213f0395f753",
+      "jobId": 40879175,
+      "source": "freelancer",
+      "jobTitle": "Data Entry and Website Copy",
+      "jobUrl": "https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copy-40879175",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954467,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1bb41689-a317-4dac-b5c2-3c5371fe7a8b",
+      "jobId": 40879133,
+      "source": "freelancer",
+      "jobTitle": "Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Expert-High-Ticket",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1797954465,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2df03805-f94f-478c-8dd6-cae829d5b2bb",
+      "jobId": 40879070,
+      "source": "freelancer",
+      "jobTitle": "Scanned Text Entry in Excel",
+      "jobUrl": "https://www.freelancer.com/projects/optical-character-recognition/Scanned-Text-Entry-Excel-40879070",
+      "budgetLabel": "₹2,500 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1797954464,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a1bee89a-81a6-4f4f-b548-b06b4bad5fa2",
+      "jobId": 40878992,
+      "source": "freelancer",
+      "jobTitle": "Accurate Data Entry Into Spreadsheets",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Into-Spreadsheets",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954463,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f9aa25b7-4c05-4abf-9d04-599724631672",
+      "jobId": 40878986,
+      "source": "freelancer",
+      "jobTitle": "Accurate Contact Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-Contact-Data-Entry-40878986",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954461,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ba07e6c9-772b-49d2-a949-853b7ddba54f",
+      "jobId": 40878951,
+      "source": "freelancer",
+      "jobTitle": "LLM Engineer Needed to Improve and Fine-Tune a Self-Hosted Assistant for Ollama",
+      "jobUrl": "https://www.freelancer.com/projects/ai-model-development/LLM-Engineer-Needed-Improve-Fine",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Python",
+        "extract"
+      ],
+      "sentAt": 1797954460,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9577bf9e-898b-41f9-a1b6-02319dcfffa9",
+      "jobId": 40878893,
+      "source": "freelancer",
+      "jobTitle": "Evening Excel Sales Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Evening-Excel-Sales-Data-Entry",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954458,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "19847076-f527-4ff9-8865-8d082e300f40",
+      "jobId": 40878873,
+      "source": "freelancer",
+      "jobTitle": "Accurate Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Support-40878873",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954457,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "45732dfb-99ab-474d-b80b-e326485a597e",
+      "jobId": 40878862,
+      "source": "freelancer",
+      "jobTitle": "Windows Indian Mobile Number Optimizer",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Windows-Indian-Mobile-Number-Optimizer",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "extract"
+      ],
+      "sentAt": 1797954455,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1615cf9e-3743-4ef7-b9e3-51de8dd760c5",
+      "jobId": 40878778,
+      "source": "freelancer",
+      "jobTitle": "Evening Excel Sales Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry",
+      "budgetLabel": "$40–$65 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1797954454,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1e2c8438-9b2b-435c-86f0-9884ca8688f6",
+      "jobId": 40878769,
+      "source": "freelancer",
+      "jobTitle": "AI Customer Retention Automation",
+      "jobUrl": "https://www.freelancer.com/projects/ai-chatbot-development/Customer-Retention-Automation",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "scraping",
+        "lead generation"
+      ],
+      "sentAt": 1797954453,
+      "mode": "auto",
+      "status": "sent"
+    }
+  ],
+  "scanLogs": [
+    {
+      "id": "934010f2-6b41-4e07-9b2b-c8d16f89695a",
+      "timestamp": 1798265063,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "42d909b6-d0e8-4a58-83ee-95cf8dd51939",
+      "timestamp": 1798264917,
+      "source": "auto",
+      "fetchedCount": 2214,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "33d1dcab-d1a0-461c-b802-34ae74c2e11a",
+      "timestamp": 1798264780,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "31419548-881c-4ec6-8199-ffe813235469",
+      "timestamp": 1798264646,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "72cefe47-9fdc-4751-bbe9-5fd3d21a494f",
+      "timestamp": 1798264515,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "699f252b-c6a1-45fb-9b7b-11f5fc9a2751",
+      "timestamp": 1798264390,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "3146bcef-6c5e-4c0c-9485-877796e48b19",
+      "timestamp": 1798264255,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 195,
+      "newMatchesCount": 27,
+      "sentCount": 27,
+      "status": "ok"
+    },
+    {
+      "id": "5a08542b-b045-4a1b-bdb1-7fc872cb4c1a",
+      "timestamp": 1798264093,
+      "source": "auto",
+      "fetchedCount": 2256,
+      "matchedCount": 195,
+      "newMatchesCount": 76,
+      "sentCount": 50,
+      "status": "ok"
+    },
+    {
+      "id": "1d4ad41a-c6b5-4e58-bbc8-98b4cbfbb13f",
+      "timestamp": 1798263892,
+      "source": "auto",
+      "fetchedCount": 2256,
+      "matchedCount": 195,
+      "newMatchesCount": 126,
+      "sentCount": 50,
+      "status": "ok"
+    },
+    {
+      "id": "53bbc76f-fa21-4a88-8de9-e92aab591925",
+      "timestamp": 1798086220,
+      "source": "auto",
+      "fetchedCount": 366,
+      "matchedCount": 98,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "47abdcc1-5ac1-479d-8479-b936d225e613",
+      "timestamp": 1798086103,
+      "source": "auto",
+      "fetchedCount": 366,
+      "matchedCount": 98,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "791688d3-14c4-4b2b-8fc7-0040b0a80bd3",
+      "timestamp": 1798085979,
+      "source": "auto",
+      "fetchedCount": 367,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "90c9590e-f4f2-40df-a89a-d2f412278959",
+      "timestamp": 1798085860,
+      "source": "auto",
+      "fetchedCount": 367,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "3b8ed6ee-65b2-45cf-a60f-9febba84c446",
+      "timestamp": 1798085738,
+      "source": "auto",
+      "fetchedCount": 367,
+      "matchedCount": 99,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
+    {
+      "id": "f1489301-f04a-48e7-898c-8274550ff239",
+      "timestamp": 1798085610,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "c57d3fd1-6361-41be-afb2-1d78dc3cfa5d",
+      "timestamp": 1798085478,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "36463257-d930-4e96-bc44-b884c655a758",
+      "timestamp": 1798085360,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
+    {
+      "id": "139b594c-c33e-471f-8cc9-9d9cc84fe3e7",
+      "timestamp": 1798085244,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "495924d8-0524-470b-95c5-1c2376291f15",
+      "timestamp": 1798085125,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "758e8740-88d6-418e-9b80-bf649b52707b",
+      "timestamp": 1798085000,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "7a61ee31-9714-4ebb-a892-a5cd2d0cf701",
+      "timestamp": 1798084886,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "cc37efa9-a8d9-46f2-8821-7bced3b13867",
+      "timestamp": 1798084765,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "964a047c-ce9a-459c-a137-72bfdf2eda4f",
+      "timestamp": 1798084634,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "901a06a1-ba73-4d1a-a14e-42c1b02077b0",
+      "timestamp": 1798084502,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "f00a890b-05de-438b-bc57-36bb652475a5",
+      "timestamp": 1798084379,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "d1925ee2-20f5-4931-a76c-f0869b0544cf",
+      "timestamp": 1798084253,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "1d2ac013-87c5-480f-bb6b-017ed1e10e08",
+      "timestamp": 1798084123,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "c7fcabb0-bbbf-429a-80d1-3c2746d204ed",
+      "timestamp": 1798083368,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "9806a079-1fa8-420e-aac8-f01749f446b6",
+      "timestamp": 1798083239,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "dffce610-bd86-4060-beca-12fff4a9826b",
+      "timestamp": 1798083109,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "ffdfbe6c-0ee4-4f0d-9983-0060ec0f86c2",
+      "timestamp": 1798082992,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 99,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "681516d1-7d7a-4e7b-8e05-0171b9d8b369",
+      "timestamp": 1798082878,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "efd6df90-661a-4c41-a342-d8183bbd30e0",
+      "timestamp": 1798082758,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "13789e13-57fe-4b82-bdfd-066a6fde127c",
+      "timestamp": 1798082625,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "bdbce6b9-486b-4e67-be90-9e29e80cb40b",
+      "timestamp": 1798082503,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "2bdd758f-f9bf-4eeb-8343-54114d5739e0",
+      "timestamp": 1798082383,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "03b3a482-f943-4ca9-b9a6-a00609b62997",
+      "timestamp": 1798082265,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "f0937d26-60e9-425b-a1fe-d1366bdc73c8",
+      "timestamp": 1798082146,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "a5680840-d5e7-4fa6-8066-8676f13cc2ef",
+      "timestamp": 1798082022,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "6d6ba22d-2b15-48b5-a5b5-b5292d5bf9bd",
+      "timestamp": 1798081905,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "3cbdc2e4-9561-4ab8-9250-17c0a87d2e62",
+      "timestamp": 1798081786,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "df9f1322-f3ff-487d-ad21-f34f74dbac8f",
+      "timestamp": 1798081665,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "7ad27610-f499-43c7-8f6c-aa947c92d4ae",
+      "timestamp": 1798081536,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "952ded13-16c2-4a70-873c-d7d1c40ff18c",
+      "timestamp": 1798081413,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "94960725-0c22-4afc-a9a1-f0aea98ae4e1",
+      "timestamp": 1798081284,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "06cba48c-2132-4b74-a891-2a9092a7b8b7",
+      "timestamp": 1798081153,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "4fbfa4fc-425e-4af3-9b57-9bc15deef62a",
+      "timestamp": 1798081038,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "bcf3d1ae-6a1d-4529-8593-7dfb0602271f",
+      "timestamp": 1798080905,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "eb8cea31-ed7c-4864-9679-24377ab5ff19",
+      "timestamp": 1798080770,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "2d760d30-8134-4bb7-ac05-d1025ab70d75",
+      "timestamp": 1798080647,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "00d23140-ce43-4b22-ae67-35ca568749a4",
+      "timestamp": 1798080514,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "63c8f87e-9387-4849-a241-0b164e9d2330",
+      "timestamp": 1798080382,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "9c830ba5-a05b-4979-94d2-c3d6a2c77b78",
+      "timestamp": 1798080258,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "4968265f-c4b6-4557-9bc3-bf69a4e42896",
+      "timestamp": 1798080142,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "a5a304de-569c-4bd8-a3b5-32805432a0e1",
+      "timestamp": 1798080027,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "645d8d9d-932d-4848-abb7-607c494047ef",
+      "timestamp": 1798079906,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "e8520649-c676-430f-bd54-63ae1ab190a3",
+      "timestamp": 1798079778,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "1a47e0c0-ab19-4972-84ba-4722add6d16b",
+      "timestamp": 1798079648,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 100,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
+    {
+      "id": "c776204d-20b0-479b-8d7d-0203814d978b",
+      "timestamp": 1798063429,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "7718df8b-ec39-4be5-adc6-6bf8eed688cc",
+      "timestamp": 1798063297,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "07ddb039-12fa-438a-a4ec-e1447b158c37",
+      "timestamp": 1798063172,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "bde3412c-ba94-4eb0-96f0-97d5c22f9eec",
+      "timestamp": 1798063043,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "07bc7dba-3fbf-4d7b-b314-8bf66809cb74",
+      "timestamp": 1798062925,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "53816231-7023-4e2e-ab1e-80b98603d3d4",
+      "timestamp": 1798062806,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "67a7c11c-bf6a-45b2-b8bc-0dab95755659",
+      "timestamp": 1798062674,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "4c15f9fe-0047-4ffb-bd96-beb0f22d7dd6",
+      "timestamp": 1798062546,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "0971d368-d1ab-4272-9900-d39342b434b3",
+      "timestamp": 1798062423,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "1920bf60-cb3f-442f-92b8-91616daf0863",
+      "timestamp": 1798062296,
+      "source": "auto",
+      "fetchedCount": 370,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "28946c5a-a73a-44f0-9085-1f36eaf1807b",
+      "timestamp": 1798062171,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
+    {
+      "id": "46d3e0e5-11f1-435a-8576-e9f628cb31b4",
+      "timestamp": 1798062048,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "a23399a6-0c71-47d6-aea3-6d41f4f79513",
+      "timestamp": 1798061928,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "0420c0f8-dbe7-43f1-b721-b0985df7be3a",
+      "timestamp": 1798061798,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "78e0b72e-575b-4d15-b51c-c5d971aebd37",
+      "timestamp": 1798061681,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "ce772366-7a2c-4e15-a6e0-5597e5d35b2b",
+      "timestamp": 1798061564,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "ff470080-67b2-463e-9641-ae4bb7ede273",
+      "timestamp": 1798061445,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "0fce3caa-4f4c-47f1-a766-50bde5e2977b",
+      "timestamp": 1798061318,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "14a10b0b-aee5-4e31-ab14-e465782c39f5",
+      "timestamp": 1798061205,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "a9359da8-c84e-427e-b40f-6472345d4252",
+      "timestamp": 1798061075,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "2b7b56b8-69d3-4450-a613-96e4d585748a",
+      "timestamp": 1798060946,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "aaa971c2-47da-4878-a9a3-dc49d2dbb4b7",
+      "timestamp": 1798060833,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "49bfa36e-a8fa-4721-8d01-91a79dbb4df3",
+      "timestamp": 1798060719,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "b20a078b-c28d-4287-9f25-7110f1a94d97",
+      "timestamp": 1798060595,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "f1f189cb-55a0-4f6b-8f3c-04ce405ae192",
+      "timestamp": 1798060466,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "34571984-6c06-473a-a0e0-ebf7146a8b54",
+      "timestamp": 1798060347,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "1e71ac63-e8af-404a-bf9c-6e161338981b",
+      "timestamp": 1798060217,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "166f9edc-1912-4e0d-adf9-ef20d0546b76",
+      "timestamp": 1798060102,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "c46a59a5-5ba1-463a-837e-9605940286a5",
+      "timestamp": 1798059982,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "f64f26c8-29c1-4134-bc58-18181c17b32f",
+      "timestamp": 1798059859,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "358db374-aa5f-43bd-9f6d-576645ddf7ac",
+      "timestamp": 1798059734,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "533e295e-0bbc-489f-b1a4-efcba6a5e1a3",
+      "timestamp": 1798059605,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "a23524c6-c512-4b21-bfc0-ae8128c8bf2a",
+      "timestamp": 1798059485,
+      "source": "auto",
+      "fetchedCount": 368,
+      "matchedCount": 104,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
+    {
+      "id": "b52fd666-09cb-4199-8591-f7d1d33cb686",
+      "timestamp": 1798059353,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "8f60de49-f972-402a-9bcf-e9ce9e7f2b12",
+      "timestamp": 1798059235,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 103,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "5391e67d-e260-4c2d-9a42-c086ac7a3c1a",
+      "timestamp": 1798059117,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 104,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "9a332350-a997-464d-a493-e3a900fce4f4",
+      "timestamp": 1798059003,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 104,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "bbd1fbc8-48cc-4734-a2e6-b60797a84a29",
+      "timestamp": 1798058886,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 104,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
+    {
+      "id": "3eef2954-992e-4c0c-ba7a-21c83077f697",
+      "timestamp": 1798058753,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "b46368eb-de3c-411c-8c21-32ce341ad8be",
+      "timestamp": 1798058633,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "b442feef-fa89-476a-af5f-bd7f14b53264",
+      "timestamp": 1798058512,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "23efa338-a6fe-41d8-a4e1-78eb713df4dd",
+      "timestamp": 1798058383,
+      "source": "auto",
+      "fetchedCount": 369,
+      "matchedCount": 102,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    }
+  ]
+}
