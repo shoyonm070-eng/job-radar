@@ -367,7 +367,9 @@
     40883910,
     40883944,
     40883962,
-    40883997
+    40883997,
+    40884026,
+    40884039
   ],
   "sentTruelancerIds": [
     655222,
@@ -494,6 +496,38 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "ff15e616-af4b-4d3a-ab70-17584ba67d22",
+      "jobId": 40884039,
+      "source": "freelancer",
+      "sourceKey": "40884039",
+      "jobTitle": "Drive Bulk Sanitaryware Orders",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Drive-Bulk-Sanitaryware-Orders",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798274286,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "74462808-577a-4122-8314-f0ed3bf23b5f",
+      "jobId": 40884026,
+      "source": "freelancer",
+      "sourceKey": "40884026",
+      "jobTitle": "Enter Survey Data Into Sheets",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Enter-Survey-Data-Into-Sheets",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798274285,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "3ba8b128-04c7-43ee-b611-129e08cda597",
       "jobId": 40883997,
@@ -3671,39 +3705,19 @@
       "sentAt": 1797954461,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ba07e6c9-772b-49d2-a949-853b7ddba54f",
-      "jobId": 40878951,
-      "source": "freelancer",
-      "jobTitle": "LLM Engineer Needed to Improve and Fine-Tune a Self-Hosted Assistant for Ollama",
-      "jobUrl": "https://www.freelancer.com/projects/ai-model-development/LLM-Engineer-Needed-Improve-Fine",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Python",
-        "extract"
-      ],
-      "sentAt": 1797954460,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9577bf9e-898b-41f9-a1b6-02319dcfffa9",
-      "jobId": 40878893,
-      "source": "freelancer",
-      "jobTitle": "Evening Excel Sales Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Evening-Excel-Sales-Data-Entry",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954458,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3f368657-19af-4d3f-9770-270c790fa112",
+      "timestamp": 1798274287,
+      "source": "auto",
+      "fetchedCount": 2235,
+      "matchedCount": 196,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "31b38d90-d1bc-4108-895b-b04f2379111c",
       "timestamp": 1798271963,
@@ -4692,16 +4706,6 @@
       "matchedCount": 104,
       "newMatchesCount": 2,
       "sentCount": 2,
-      "status": "ok"
-    },
-    {
-      "id": "3eef2954-992e-4c0c-ba7a-21c83077f697",
-      "timestamp": 1798058753,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
