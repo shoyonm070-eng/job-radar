@@ -15,6 +15,7 @@ import { TRUELANCER_API_ORIGIN, TRUELANCER_SITE_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
   isCoreSpecificSkill,
+  isHighPrecisionSkill,
   matchIncludeKeywords,
   matchSkillInTitle,
   normalizeForMatch,
@@ -378,11 +379,18 @@ export async function fetchAndMatchTruelancerJobs(
       filters.includeKeywords.length > 0
         ? matchIncludeKeywords(normTitle, filters.includeKeywords)
         : [];
+    const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
+    const hasPrecisionSkill = matchedSkills.some((sk) => isHighPrecisionSkill(sk));
+    const matchedPrecisionTags = normalizeForMatch(
+      matchedSkills.filter((sk) => isHighPrecisionSkill(sk)).join(' '),
+    );
+    const keywordHaystack = hasPrecisionSkill
+      ? normalizeForMatch(`${title}\n${matchedPrecisionTags}\n${description}`)
+      : normalizedHaystack;
     const matchedKeywords =
       filters.includeKeywords.length > 0
-        ? matchIncludeKeywords(normalizedHaystack, filters.includeKeywords)
+        ? matchIncludeKeywords(keywordHaystack, filters.includeKeywords)
         : [];
-    const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
     if (filters.includeKeywords.length > 0) {
       if (matchedKeywords.length === 0) continue;
       if (titleKeywords.length === 0 && !hasCoreSkill) continue;
