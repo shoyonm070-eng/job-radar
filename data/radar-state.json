@@ -414,7 +414,8 @@
     40884655,
     40884688,
     40884687,
-    40884692
+    40884692,
+    40884777
   ],
   "sentTruelancerIds": [
     655222,
@@ -544,6 +545,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "b1751ed1-d384-4880-8814-3d3acab5e196",
+      "jobId": 40884777,
+      "source": "freelancer",
+      "sourceKey": "40884777",
+      "jobTitle": "Convert Handwritten Notes to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884777",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798323153,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ada010cd-d252-46e1-a736-995c1ace1f3c",
       "jobId": 40884692,
@@ -3805,23 +3822,19 @@
       "sentAt": 1798038963,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ee94fcf7-28c5-4ed3-9dbb-b046f2eedf9a",
-      "jobId": 40880830,
-      "source": "freelancer",
-      "jobTitle": "T-Shirt Print Text and Excel Entry gungun '",
-      "jobUrl": "https://www.freelancer.com/projects/adobe-illustrator/Shirt-Print-Text-Excel-Entry",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "data entry"
-      ],
-      "sentAt": 1798037620,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c5de1890-1021-4f5d-9396-0bf4618a4943",
+      "timestamp": 1798323154,
+      "source": "auto",
+      "fetchedCount": 2240,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "64298710-4695-49e4-827d-b65e21eb693b",
       "timestamp": 1798321237,
@@ -4805,16 +4818,6 @@
     {
       "id": "46d3e0e5-11f1-435a-8576-e9f628cb31b4",
       "timestamp": 1798062048,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "a23399a6-0c71-47d6-aea3-6d41f4f79513",
-      "timestamp": 1798061928,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 102,
