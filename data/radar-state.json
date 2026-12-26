@@ -403,7 +403,8 @@
     40884207,
     40884228,
     40884236,
-    40884257
+    40884257,
+    40884280
   ],
   "sentTruelancerIds": [
     655222,
@@ -532,6 +533,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "4d764e06-c695-4e1b-b499-44c3c8830c2a",
+      "jobId": 40884280,
+      "source": "freelancer",
+      "sourceKey": "40884280",
+      "jobTitle": "Accurate Data Entry Required",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Required",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798290827,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "bb086d77-9fa8-4fcc-948d-c8d2235ddc18",
       "jobId": 40884257,
@@ -3779,24 +3796,19 @@
       "sentAt": 1798024629,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "1f5e4a50-e177-434b-98dd-10dcd69065b4",
-      "jobId": 40880401,
-      "source": "freelancer",
-      "jobTitle": "AI Body Measurement System Development",
-      "jobUrl": "https://www.freelancer.com/projects/computer-vision/Body-Measurement-System-Development",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Python",
-        "extract"
-      ],
-      "sentAt": 1798024628,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "63362a00-c64e-4939-ae8f-4067bf2bccd5",
+      "timestamp": 1798290828,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 227,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "32b814bc-50b3-4eca-adec-30799bf069b7",
       "timestamp": 1798287632,
@@ -4780,16 +4792,6 @@
     {
       "id": "c46a59a5-5ba1-463a-837e-9605940286a5",
       "timestamp": 1798059982,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f64f26c8-29c1-4134-bc58-18181c17b32f",
-      "timestamp": 1798059859,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 103,
