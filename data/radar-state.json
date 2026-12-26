@@ -404,7 +404,8 @@
     40884228,
     40884236,
     40884257,
-    40884280
+    40884280,
+    40884434
   ],
   "sentTruelancerIds": [
     655222,
@@ -533,6 +534,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "dc25eed2-f625-4865-ac91-e354ea014e50",
+      "jobId": 40884434,
+      "source": "freelancer",
+      "sourceKey": "40884434",
+      "jobTitle": "E-Commerce GST Training Expert",
+      "jobUrl": "https://www.freelancer.com/projects/training/Commerce-GST-Training-Expert",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798298450,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "4d764e06-c695-4e1b-b499-44c3c8830c2a",
       "jobId": 40884280,
@@ -3781,24 +3798,19 @@
       "sentAt": 1798024630,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "cca7da94-7464-48fb-a744-315b6d3a633f",
-      "jobId": 40880515,
-      "source": "freelancer",
-      "jobTitle": "Global ERP Client Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Global-ERP-Client-Lead-Generation",
-      "budgetLabel": "₹40,000–₹50,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798024629,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "573406bc-5415-4779-b117-d2b58cc1d7fe",
+      "timestamp": 1798298451,
+      "source": "auto",
+      "fetchedCount": 2253,
+      "matchedCount": 226,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "e9f3f5bc-15a2-4f7f-93d2-33ab59ea192b",
       "timestamp": 1798296875,
@@ -4782,16 +4794,6 @@
     {
       "id": "f1f189cb-55a0-4f6b-8f3c-04ce405ae192",
       "timestamp": 1798060466,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "34571984-6c06-473a-a0e0-ebf7146a8b54",
-      "timestamp": 1798060347,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 103,
