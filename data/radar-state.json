@@ -370,7 +370,17 @@
     40883997,
     40884026,
     40884039,
-    40884078
+    40884078,
+    40883113,
+    40883296,
+    40883300,
+    40883398,
+    40883456,
+    40883549,
+    40883864,
+    40884147,
+    40884158,
+    40884170
   ],
   "sentTruelancerIds": [
     655222,
@@ -498,6 +508,173 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "40f0e2e0-9c30-4308-abc4-fa3d4a3bafc6",
+      "jobId": 40884170,
+      "source": "freelancer",
+      "sourceKey": "40884170",
+      "jobTitle": "Grow U.S. Contractor Partnership Network",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Grow-Contractor-Partnership-Network",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798282154,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "162e8277-7e73-4457-8106-f0d6343056f9",
+      "jobId": 40884158,
+      "source": "freelancer",
+      "sourceKey": "40884158",
+      "jobTitle": "Generate Web Development Client Leads -- 4",
+      "jobUrl": "https://www.freelancer.com/projects/research/Generate-Web-Development-Client-Leads-40884158",
+      "budgetLabel": "₹150,000–₹250,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798282153,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "be58fbc7-9028-41ef-b27d-8956db8f2d97",
+      "jobId": 40884147,
+      "source": "freelancer",
+      "sourceKey": "40884147",
+      "jobTitle": "Premium Hospitality based WordPress Platform",
+      "jobUrl": "https://www.freelancer.com/projects/web-development/Premium-Hospitality-based-WordPress",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798282152,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "54ce82fc-f219-43ea-97db-d17e9ec47530",
+      "jobId": 40883864,
+      "source": "freelancer",
+      "sourceKey": "40883864",
+      "jobTitle": "Enter Screenshot Data Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Screenshot-Data-Into-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798282151,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ac935801-709e-46fc-9116-ba84a16b7699",
+      "jobId": 40883549,
+      "source": "freelancer",
+      "sourceKey": "40883549",
+      "jobTitle": "TallyPrime Bookkeeping for Multiple Companies",
+      "jobUrl": "https://www.freelancer.com/projects/bookkeeping/TallyPrime-Bookkeeping-for-Multiple",
+      "budgetLabel": "$750–$1,500 USD",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798282150,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "44cea6b1-4f50-4914-a888-85008d1471bd",
+      "jobId": 40883456,
+      "source": "freelancer",
+      "sourceKey": "40883456",
+      "jobTitle": "Analyze Website Tracking Technology",
+      "jobUrl": "https://www.freelancer.com/projects/analytics/Analyze-Website-Tracking-Technology",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798282149,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fe3f4724-199f-4f77-8a30-6254f80e4529",
+      "jobId": 40883398,
+      "source": "freelancer",
+      "sourceKey": "40883398",
+      "jobTitle": "Prepare and File TDS Returns",
+      "jobUrl": "https://www.freelancer.com/projects/tax-compliance/Prepare-File-TDS-Returns",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798282147,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "64cca4d2-d911-4789-8dd1-2071de567c27",
+      "jobId": 40883300,
+      "source": "freelancer",
+      "sourceKey": "40883300",
+      "jobTitle": "Accurate Image-to-Form Text Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Accurate-Image-Form-Text-Entry",
+      "budgetLabel": "€8–€30 EUR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798282146,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "43d05246-fbc2-4c78-bd4b-530f40bf43ab",
+      "jobId": 40883296,
+      "source": "freelancer",
+      "sourceKey": "40883296",
+      "jobTitle": "Organize Contact Data Accurately",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Organize-Contact-Data-Accurately",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798282145,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7dec3284-5e3e-4e8f-97da-9250b4099d54",
+      "jobId": 40883113,
+      "source": "freelancer",
+      "sourceKey": "40883113",
+      "jobTitle": "GST DRC-01 Reply and Representation",
+      "jobUrl": "https://www.freelancer.com/projects/tax-compliance/GST-DRC-Reply-Representation",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798282144,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "cc9bc8bc-c6ee-4f33-be36-e200a860d6dc",
       "jobId": 40884078,
@@ -3555,163 +3732,19 @@
       "sentAt": 1797959121,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f2926264-437b-471a-a246-18e8c8a55f62",
-      "jobId": 40879501,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copyright",
-      "jobUrl": "https://www.freelancer.com/projects/website-management/Data-Entry-Website-Copyright",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797957763,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2a85701a-5f2b-435f-9228-e720c088102e",
-      "jobId": 670067,
-      "source": "truelancer",
-      "jobTitle": "Manual Data Entry for the training II",
-      "jobUrl": "https://www.truelancer.com/freelance-project/manual-data-entry-for-the-training-ii-670067",
-      "budgetLabel": "$15 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797955805,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "640f8ada-4ac6-4c05-bfe9-0701bee9a1cf",
-      "jobId": 40879447,
-      "source": "freelancer",
-      "jobTitle": "WordPress Lead Generation Website",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/WordPress-Lead-Generation-Website",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1797955448,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "967f5005-080a-4b8b-8d63-dac464653289",
-      "jobId": 40879438,
-      "source": "freelancer",
-      "jobTitle": "Refinitiv Data Collection by Date",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/Refinitiv-Data-Collection-Date",
-      "budgetLabel": "$50–$150 USD",
-      "matchedSkills": [
-        "Data Mining",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1797955078,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fad79fe3-8914-425f-b725-5fd6f755b70d",
-      "jobId": 40879381,
-      "source": "freelancer",
-      "jobTitle": "Recruit North American Franchise Partners",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Recruit-North-American-Franchise",
-      "budgetLabel": "$250–$750 CAD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1797954471,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "5fc018c1-7c16-434f-a131-dbc3e075fdbd",
-      "jobId": 40879253,
-      "source": "freelancer",
-      "jobTitle": "B2B Lead Generation & Sales Partner for Gangajal - Paid Trial + Commission",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Lead-Generation-Sales-Partner-for",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1797954470,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "72d82394-1c64-4c9a-8d7c-e03141115aff",
-      "jobId": 40879220,
-      "source": "freelancer",
-      "jobTitle": "Web Scraping for Business Leads",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/Web-Scraping-for-Business-Leads",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1797954468,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4647f029-3440-4641-b6dd-213f0395f753",
-      "jobId": 40879175,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copy",
-      "jobUrl": "https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copy-40879175",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954467,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1bb41689-a317-4dac-b5c2-3c5371fe7a8b",
-      "jobId": 40879133,
-      "source": "freelancer",
-      "jobTitle": "Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Expert-High-Ticket",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1797954465,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2df03805-f94f-478c-8dd6-cae829d5b2bb",
-      "jobId": 40879070,
-      "source": "freelancer",
-      "jobTitle": "Scanned Text Entry in Excel",
-      "jobUrl": "https://www.freelancer.com/projects/optical-character-recognition/Scanned-Text-Entry-Excel-40879070",
-      "budgetLabel": "₹2,500 INR/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1797954464,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "24e1a057-24ae-4721-8f05-1f398e58712a",
+      "timestamp": 1798282155,
+      "source": "auto",
+      "fetchedCount": 2229,
+      "matchedCount": 229,
+      "newMatchesCount": 33,
+      "sentCount": 10,
+      "status": "ok"
+    },
     {
       "id": "077fb6d3-eb51-4bcc-ac22-4051d0940e06",
       "timestamp": 1798280425,
@@ -4695,16 +4728,6 @@
     {
       "id": "b52fd666-09cb-4199-8591-f7d1d33cb686",
       "timestamp": 1798059353,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "8f60de49-f972-402a-9bcf-e9ce9e7f2b12",
-      "timestamp": 1798059235,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 103,
