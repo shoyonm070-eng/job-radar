@@ -1,0 +1,6 @@
+{
+  "name": "Freelancer Radar",
+  "description": "Find Freelancer.com jobs matching your skills and send instant alerts directly to Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
