@@ -402,7 +402,8 @@
     40884205,
     40884207,
     40884228,
-    40884236
+    40884236,
+    40884257
   ],
   "sentTruelancerIds": [
     655222,
@@ -531,6 +532,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "bb086d77-9fa8-4fcc-948d-c8d2235ddc18",
+      "jobId": 40884257,
+      "source": "freelancer",
+      "sourceKey": "40884257",
+      "jobTitle": "U.S. Contractor Partnership Acquisition Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Contractor-Partnership-Acquisition",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798287631,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "34c88a0b-13bf-46aa-bcc7-734243c433c6",
       "jobId": 40884236,
@@ -3777,24 +3794,19 @@
       "sentAt": 1798024628,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "29d10601-f7ce-492d-a519-eef03e337e4e",
-      "jobId": 40880349,
-      "source": "freelancer",
-      "jobTitle": "Zoho One Migration and Optimisation Partner",
-      "jobUrl": "https://www.freelancer.com/projects/zoho/Zoho-One-Migration-Optimisation-Partner",
-      "budgetLabel": "$5,000–$10,000 AUD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798012031,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "32b814bc-50b3-4eca-adec-30799bf069b7",
+      "timestamp": 1798287632,
+      "source": "auto",
+      "fetchedCount": 2233,
+      "matchedCount": 227,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c15ac597-d125-4cfc-8fc7-04a05eb75bcd",
       "timestamp": 1798285753,
@@ -4778,16 +4790,6 @@
     {
       "id": "f64f26c8-29c1-4134-bc58-18181c17b32f",
       "timestamp": 1798059859,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "358db374-aa5f-43bd-9f6d-576645ddf7ac",
-      "timestamp": 1798059734,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 103,
