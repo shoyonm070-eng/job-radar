@@ -399,7 +399,10 @@
     40881513,
     40881566,
     40884177,
-    40884205
+    40884205,
+    40884207,
+    40884228,
+    40884236
   ],
   "sentTruelancerIds": [
     655222,
@@ -528,6 +531,59 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "34c88a0b-13bf-46aa-bcc7-734243c433c6",
+      "jobId": 40884236,
+      "source": "freelancer",
+      "sourceKey": "40884236",
+      "jobTitle": "Remote Calling Executives for Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798285753,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "566d7f17-8616-4bdc-95dd-ca7f35d3a41d",
+      "jobId": 40884228,
+      "source": "freelancer",
+      "sourceKey": "40884228",
+      "jobTitle": "Social Media Growth and Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/social-media-management/Social-Media-Growth-Lead-Generation",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798285752,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b670520d-a819-41ff-bcf4-cda089a4268c",
+      "jobId": 40884207,
+      "source": "freelancer",
+      "sourceKey": "40884207",
+      "jobTitle": "Download All Website PDFs",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Download-All-Website-PDFs",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Web Crawling",
+        "Data Entry",
+        "web scraping",
+        "data extraction",
+        "scraping"
+      ],
+      "sentAt": 1798285750,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e3dcb9dd-d830-4c16-beb5-cb87400541aa",
       "jobId": 40884205,
@@ -3736,52 +3792,19 @@
       "sentAt": 1798012031,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "8218a952-9bc6-4201-b1bf-6b506d276467",
-      "jobId": 40880342,
-      "source": "freelancer",
-      "jobTitle": "Drive Enterprise Leads With Founder Content",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Drive-Enterprise-Leads-With-Founder",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798011785,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "906fa6a2-c6e5-46ab-991b-d447a1056a56",
-      "jobId": 40880314,
-      "source": "freelancer",
-      "jobTitle": "Build AI-Powered SaaS Sales Engine",
-      "jobUrl": "https://www.freelancer.com/projects/api-integration/Build-Powered-SaaS-Sales-Engine",
-      "budgetLabel": "₹500,000–₹1,000,000 INR",
-      "matchedSkills": [
-        "lead generation"
-      ],
-      "sentAt": 1798010549,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "3cec1f70-02aa-44e6-a64c-6303777b7ce1",
-      "jobId": 40880300,
-      "source": "freelancer",
-      "jobTitle": "Financial Analytics Backend Development",
-      "jobUrl": "https://www.freelancer.com/projects/backend-development/Financial-Analytics-Backend-Development",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "quickbooks"
-      ],
-      "sentAt": 1798009823,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c15ac597-d125-4cfc-8fc7-04a05eb75bcd",
+      "timestamp": 1798285753,
+      "source": "auto",
+      "fetchedCount": 2229,
+      "matchedCount": 227,
+      "newMatchesCount": 3,
+      "sentCount": 3,
+      "status": "ok"
+    },
     {
       "id": "3029dfe2-8bbe-43fc-b970-236f1da57e95",
       "timestamp": 1798283847,
@@ -4767,16 +4790,6 @@
       "timestamp": 1798059734,
       "source": "auto",
       "fetchedCount": 369,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "533e295e-0bbc-489f-b1a4-efcba6a5e1a3",
-      "timestamp": 1798059605,
-      "source": "auto",
-      "fetchedCount": 368,
       "matchedCount": 103,
       "newMatchesCount": 0,
       "sentCount": 0,
