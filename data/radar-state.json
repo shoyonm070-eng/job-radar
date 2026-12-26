@@ -408,7 +408,10 @@
     40884434,
     40884450,
     40884468,
-    40884523
+    40884523,
+    40884643,
+    40884649,
+    40884655
   ],
   "sentTruelancerIds": [
     655222,
@@ -494,7 +497,8 @@
     628316,
     628339,
     593601,
-    670379
+    670379,
+    670704
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -537,6 +541,71 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "5ecde5e0-a3a8-4680-a26b-44bde95a48af",
+      "jobId": 40884655,
+      "source": "freelancer",
+      "sourceKey": "40884655",
+      "jobTitle": "Business Lead Generation Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Business-Lead-Generation-Specialist-40884655",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798311848,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "350ab914-23e8-47ea-9be1-bd21b37b1c80",
+      "jobId": 40884649,
+      "source": "freelancer",
+      "sourceKey": "40884649",
+      "jobTitle": "Staffing Associate Recruiter",
+      "jobUrl": "https://www.freelancer.com/projects/human-resources/Staffing-Recruiter",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798311847,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f216eac0-86b3-4c50-a640-a4786ab07654",
+      "jobId": 670704,
+      "source": "truelancer",
+      "sourceKey": "tl:670704",
+      "jobTitle": "Freelancer for Client Acquisition on Incentive Basis",
+      "jobUrl": "https://www.truelancer.com/freelance-project/freelancer-for-client-acquisition-on-incentive-basis-670704",
+      "budgetLabel": "₹300 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798311846,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c97b7752-15e0-4103-b161-df251f7dc77d",
+      "jobId": 40884643,
+      "source": "freelancer",
+      "sourceKey": "40884643",
+      "jobTitle": "Accurate Data Entry Support Needed",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Support-Needed-40884643",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798311844,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "513e43bc-518e-4bb9-872e-fe7249cfc90c",
       "jobId": 40884523,
@@ -3743,74 +3812,19 @@
       "sentAt": 1798035489,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "db99fd89-accc-491b-97d8-6b3e7cae7e4e",
-      "jobId": 40880772,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copy",
-      "jobUrl": "https://www.freelancer.com/projects/excel/Data-Entry-Website-Copy",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798035368,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e2b94c58-d1d0-457c-99f0-28c9c0766a2d",
-      "jobId": 40880775,
-      "source": "freelancer",
-      "jobTitle": "Python Developer Needed for Web Workflow Automation Using APIs (No Browser Automation)",
-      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Python-Developer-Needed-for-Web",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "Automation",
-        "python automation",
-        "extract"
-      ],
-      "sentAt": 1798035244,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "10ebbae9-350a-49c3-9878-1a0093ef3d9d",
-      "jobId": 40880639,
-      "source": "freelancer",
-      "jobTitle": "Create Test Questions and Answers for an AI Document-Based Q&A System",
-      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Create-Test-Questions-Answers-for",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798034508,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c2932127-26c9-4c26-8e0d-5e9d1aa641e2",
-      "jobId": 40880742,
-      "source": "freelancer",
-      "jobTitle": "Create Test Questions and Answers for an AI Document-Based Q&A System -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Create-Test-Questions-Answers-for",
-      "budgetLabel": "$5–$10 USD/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798034393,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "64a68041-b4dc-439c-8365-0206585cacd4",
+      "timestamp": 1798311849,
+      "source": "auto",
+      "fetchedCount": 2242,
+      "matchedCount": 228,
+      "newMatchesCount": 4,
+      "sentCount": 4,
+      "status": "ok"
+    },
     {
       "id": "edb3e8c9-5f44-4d0b-9270-20a35889f5f2",
       "timestamp": 1798309158,
@@ -4794,16 +4808,6 @@
     {
       "id": "0fce3caa-4f4c-47f1-a766-50bde5e2977b",
       "timestamp": 1798061318,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "14a10b0b-aee5-4e31-ab14-e465782c39f5",
-      "timestamp": 1798061205,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 102,
