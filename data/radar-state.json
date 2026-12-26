@@ -407,7 +407,8 @@
     40884280,
     40884434,
     40884450,
-    40884468
+    40884468,
+    40884523
   ],
   "sentTruelancerIds": [
     655222,
@@ -536,6 +537,23 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "513e43bc-518e-4bb9-872e-fe7249cfc90c",
+      "jobId": 40884523,
+      "source": "freelancer",
+      "sourceKey": "40884523",
+      "jobTitle": "Clean PDF Data Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Clean-PDF-Data-Into-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798304202,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f8ff03cd-034d-44ec-8776-0cf7e830192f",
       "jobId": 40884468,
@@ -3790,23 +3808,19 @@
       "sentAt": 1798034393,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a10ac4ba-50cb-425e-b32c-9d48ec13ca58",
-      "jobId": 40880725,
-      "source": "freelancer",
-      "jobTitle": "Build Multi-Agent B2B Outreach System",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Build-Multi-Agent-Outreach-System",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "lead generation"
-      ],
-      "sentAt": 1798034391,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f34d36fe-06eb-4288-93b8-df318e8ab3bb",
+      "timestamp": 1798304203,
+      "source": "auto",
+      "fetchedCount": 2247,
+      "matchedCount": 226,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "775ba0cc-d557-480e-8344-baf7141a7bf8",
       "timestamp": 1798302106,
@@ -4790,16 +4804,6 @@
     {
       "id": "aaa971c2-47da-4878-a9a3-dc49d2dbb4b7",
       "timestamp": 1798060833,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "49bfa36e-a8fa-4721-8d01-91a79dbb4df3",
-      "timestamp": 1798060719,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 103,
