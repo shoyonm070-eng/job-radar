@@ -389,7 +389,17 @@
     40882277,
     40882399,
     40882437,
-    40882790
+    40882790,
+    40880184,
+    40880369,
+    40880754,
+    40880980,
+    40881179,
+    40881286,
+    40881513,
+    40881566,
+    40884177,
+    40884205
   ],
   "sentTruelancerIds": [
     655222,
@@ -518,6 +528,171 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "e3dcb9dd-d830-4c16-beb5-cb87400541aa",
+      "jobId": 40884205,
+      "source": "freelancer",
+      "sourceKey": "40884205",
+      "jobTitle": "Remote Website Sales Closer Needed",
+      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Remote-Website-Sales-Closer-Needed",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798283847,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "80204ba6-adb6-4742-84e9-99b49df63359",
+      "jobId": 40884177,
+      "source": "freelancer",
+      "sourceKey": "40884177",
+      "jobTitle": "Streamline Accounts Payable Operations",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Streamline-Accounts-Payable-Operations",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798283845,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a9644690-367b-4a33-a930-211849676ab4",
+      "jobId": 40881566,
+      "source": "freelancer",
+      "sourceKey": "40881566",
+      "jobTitle": "Tally Sales Invoice Entry - 24/12/2026 00:57 EST",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Entry-EST",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798283844,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "047379f5-48af-471e-a502-05bd1aed2fe0",
+      "jobId": 40881513,
+      "source": "freelancer",
+      "sourceKey": "40881513",
+      "jobTitle": "Tally Sales Invoice Entry",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798283843,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d1f64115-5f7a-46bc-99d8-980f6270b70e",
+      "jobId": 40881286,
+      "source": "freelancer",
+      "sourceKey": "40881286",
+      "jobTitle": "Mini CRM in Google Sheets with website lead capture and alerts",
+      "jobUrl": "https://www.freelancer.com/projects/fastapi/Mini-CRM-Google-Sheets-with",
+      "budgetLabel": "€30–€250 EUR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Python",
+        "data extraction"
+      ],
+      "sentAt": 1798283842,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "57b55cb1-0344-4dde-b0df-f554359cfeb0",
+      "jobId": 40881179,
+      "source": "freelancer",
+      "sourceKey": "40881179",
+      "jobTitle": "PDF Tables to Excel Conversion",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Tables-Excel-Conversion-40881179",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798283841,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d19e45d5-0be5-4f04-8733-0ff18582b5ab",
+      "jobId": 40880980,
+      "source": "freelancer",
+      "sourceKey": "40880980",
+      "jobTitle": "List of 500+ backlink sites for an online sex toy store",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/List-backlink-sites-for-online",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798283840,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c5c2255f-4266-415e-836c-ede9ea721349",
+      "jobId": 40880754,
+      "source": "freelancer",
+      "sourceKey": "40880754",
+      "jobTitle": "Accurate PDF Tables to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-PDF-Tables-Excel-40880754",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798283838,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d005af0d-34f5-4b2c-8bb0-c1afb9107226",
+      "jobId": 40880369,
+      "source": "freelancer",
+      "sourceKey": "40880369",
+      "jobTitle": "CA UDIN UFCE Certificate",
+      "jobUrl": "https://www.freelancer.com/projects/financial-analysis/UDIN-UFCE-Certificate",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798283837,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7191ad36-ff99-46f9-bf6b-e1ea8282431b",
+      "jobId": 40880184,
+      "source": "freelancer",
+      "sourceKey": "40880184",
+      "jobTitle": "Algorithm Development -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/algorithm/Algorithm-Development-40880184",
+      "budgetLabel": "$150–$200 USD",
+      "matchedSkills": [
+        "Data Mining",
+        "data mining"
+      ],
+      "sentAt": 1798283836,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "baf679eb-d17f-4292-828c-5d1bdf961bca",
       "jobId": 40882790,
@@ -3604,161 +3779,19 @@
       "sentAt": 1798009823,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ee427c8d-dbba-4e79-8d63-f398e906c377",
-      "jobId": 40880291,
-      "source": "freelancer",
-      "jobTitle": "Convert Text PDFs to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40880291",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798009456,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "14b086ff-901c-4759-acb1-26aa34427521",
-      "jobId": 40880262,
-      "source": "freelancer",
-      "jobTitle": "Remote Sales Internship Opportunity",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Remote-Sales-Internship-Opportunity",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798007967,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1b86f5f8-3f15-4963-91c2-98d002c96d5b",
-      "jobId": 40880197,
-      "source": "freelancer",
-      "jobTitle": "Extract PDF Text Into Word",
-      "jobUrl": "https://www.freelancer.com/projects/word-processing/Extract-PDF-Text-Into-Word",
-      "budgetLabel": "£10–£20 GBP",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798004707,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ea6abce7-9de5-4e33-b7a6-d7b3707b6ce6",
-      "jobId": 40880133,
-      "source": "freelancer",
-      "jobTitle": "Evening Excel Sales Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry-40880133",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798001831,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "78be103f-cf2c-43db-994a-e02c34e19a8b",
-      "jobId": 40880147,
-      "source": "freelancer",
-      "jobTitle": "Activate QuickBooks 2018 on Windows 11",
-      "jobUrl": "https://www.freelancer.com/projects/technical-support/Activate-QuickBooks-Windows",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798001571,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "3c4b6fe6-9512-4316-a1f2-bd8f05edd403",
-      "jobId": 40880065,
-      "source": "freelancer",
-      "jobTitle": "Digital Marketing for Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-for-Lead-Generation-40880065",
-      "budgetLabel": "₹8,000–₹12,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798000221,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d9bc57dc-9fc7-4ac6-aaf4-029ab38c51a0",
-      "jobId": 40880046,
-      "source": "freelancer",
-      "jobTitle": "Social Media Business Opportunity Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Social-Media-Business-Opportunity-Lead",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798000219,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e7c502dc-47a5-418b-9829-cb3408d0dcd1",
-      "jobId": 40879844,
-      "source": "freelancer",
-      "jobTitle": "Luxury Real Estate Lead Generation Platform",
-      "jobUrl": "https://www.freelancer.com/projects/ai-chatbot/Luxury-Real-Estate-Lead-Generation",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798000218,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a29913c7-98b5-44a4-a8fa-5a5b24bf351e",
-      "jobId": 40879659,
-      "source": "freelancer",
-      "jobTitle": "International BPO Sales Partner Needed",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed",
-      "budgetLabel": "$1,500–$3,000 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1797965885,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "dec92b47-f071-4fe4-aeaa-32fb211c7161",
-      "jobId": 40879653,
-      "source": "freelancer",
-      "jobTitle": "Automated Food Product Image Dataset",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/Automated-Food-Product-Image-Dataset",
-      "budgetLabel": "£10–£20 GBP",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Extraction",
-        "extract"
-      ],
-      "sentAt": 1797965498,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3029dfe2-8bbe-43fc-b970-236f1da57e95",
+      "timestamp": 1798283847,
+      "source": "auto",
+      "fetchedCount": 2230,
+      "matchedCount": 227,
+      "newMatchesCount": 13,
+      "sentCount": 10,
+      "status": "ok"
+    },
     {
       "id": "e7cbbe08-904c-47ba-84f1-21592b9bc0a5",
       "timestamp": 1798282406,
@@ -4747,16 +4780,6 @@
       "matchedCount": 103,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "a23524c6-c512-4b21-bfc0-ae8128c8bf2a",
-      "timestamp": 1798059485,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 104,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
