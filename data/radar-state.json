@@ -405,7 +405,9 @@
     40884236,
     40884257,
     40884280,
-    40884434
+    40884434,
+    40884450,
+    40884468
   ],
   "sentTruelancerIds": [
     655222,
@@ -534,6 +536,40 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "f8ff03cd-034d-44ec-8776-0cf7e830192f",
+      "jobId": 40884468,
+      "source": "freelancer",
+      "sourceKey": "40884468",
+      "jobTitle": "Data Entry and Research Support",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Data-Entry-Research-Support",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798300441,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4011b677-d83e-4bbe-8970-53d9961208d8",
+      "jobId": 40884450,
+      "source": "freelancer",
+      "sourceKey": "40884450",
+      "jobTitle": "Automate Contract Data Extraction",
+      "jobUrl": "https://www.freelancer.com/projects/power-automate/Automate-Contract-Data-Extraction",
+      "budgetLabel": "₹75,000–₹150,000 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1798300440,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "dc25eed2-f625-4865-ac91-e354ea014e50",
       "jobId": 40884434,
@@ -3768,39 +3804,19 @@
       "sentAt": 1798034391,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "501c3213-68f2-4663-9ef1-9689445c34d7",
-      "jobId": 40880579,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copywriting",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40880579",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798024632,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1d84a588-0c95-4b01-a738-74cbc1c54c4a",
-      "jobId": 40880553,
-      "source": "freelancer",
-      "jobTitle": "Tradingview Invite Only Script - Extract Source Code -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/php/Tradingview-Invite-Only-Script-Extract-40880553",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python",
-        "extract"
-      ],
-      "sentAt": 1798024630,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "483f01f2-f1b1-4bfb-b0a5-11e6da94db41",
+      "timestamp": 1798300442,
+      "source": "auto",
+      "fetchedCount": 2253,
+      "matchedCount": 228,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "573406bc-5415-4779-b117-d2b58cc1d7fe",
       "timestamp": 1798298451,
@@ -4786,16 +4802,6 @@
       "timestamp": 1798060595,
       "source": "auto",
       "fetchedCount": 368,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f1f189cb-55a0-4f6b-8f3c-04ce405ae192",
-      "timestamp": 1798060466,
-      "source": "auto",
-      "fetchedCount": 369,
       "matchedCount": 103,
       "newMatchesCount": 0,
       "sentCount": 0,
