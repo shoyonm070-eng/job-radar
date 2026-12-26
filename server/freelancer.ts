@@ -10,6 +10,7 @@ import { FALLBACK_SKILLS, FREELANCER_API_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
   isCoreSpecificSkill,
+  isHighPrecisionSkill,
   matchIncludeKeywords,
   matchSkillInTitle,
   normalizeForMatch,
@@ -315,17 +316,27 @@ export function matchAndTransformProject(
     return null;
   }
 
-  // কঠোর কিওয়ার্ড ম্যাচ: টাইটেলে কিওয়ার্ড মিলতে হবে অথবা মূল স্পেশালাইজড স্কিলের সাথে বিবরণে মিলতে হবে
+  // কঠোর কিওয়ার্ড ম্যাচ:
+  // ১) হাই-প্রিসিশন স্কিল (Web Scraping, Data Scraping, Data Extraction, Data Mining, QuickBooks ইত্যাদি) ট্যাগ থাকলে অফিসিয়াল স্কিল ট্যাগসহ মিলানো হয়
+  // ২) ব্রড স্কিল (Data Entry, Lead Generation ইত্যাদি) হলে অবশ্যই টাইটেল/বিবরণে কিওয়ার্ড থাকতে হবে
+  // ৩) শুধু Python/Automation ট্যাগ থাকলে অবশ্যই টাইটেলেই কিওয়ার্ড থাকতে হবে
   const normTitle = normalizeForMatch(title);
   const titleKeywords =
     filters.includeKeywords.length > 0
       ? matchIncludeKeywords(normTitle, filters.includeKeywords)
       : [];
+  const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
+  const hasPrecisionSkill = matchedSkills.some((sk) => isHighPrecisionSkill(sk));
+  const matchedPrecisionTags = normalizeForMatch(
+    matchedSkills.filter((sk) => isHighPrecisionSkill(sk)).join(' '),
+  );
+  const keywordHaystack = hasPrecisionSkill
+    ? normalizeForMatch(`${title}\n${matchedPrecisionTags}\n${description}`)
+    : normalizedHaystack;
   const matchedKeywords =
     filters.includeKeywords.length > 0
-      ? matchIncludeKeywords(normalizedHaystack, filters.includeKeywords)
+      ? matchIncludeKeywords(keywordHaystack, filters.includeKeywords)
       : [];
-  const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
   if (filters.includeKeywords.length > 0) {
     if (matchedKeywords.length === 0) return null;
     if (titleKeywords.length === 0 && !hasCoreSkill) return null;
