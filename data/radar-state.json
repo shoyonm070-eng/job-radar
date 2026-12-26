@@ -366,7 +366,8 @@
     40883874,
     40883910,
     40883944,
-    40883962
+    40883962,
+    40883997
   ],
   "sentTruelancerIds": [
     655222,
@@ -493,6 +494,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "3ba8b128-04c7-43ee-b611-129e08cda597",
+      "jobId": 40883997,
+      "source": "freelancer",
+      "sourceKey": "40883997",
+      "jobTitle": "Jio_Mart Product Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Jio-Mart-Product-Data-Entry",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798271963,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "42b74298-14ae-4353-89c8-8477543f8fa7",
       "jobId": 40883962,
@@ -3684,24 +3701,19 @@
       "sentAt": 1797954458,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "19847076-f527-4ff9-8865-8d082e300f40",
-      "jobId": 40878873,
-      "source": "freelancer",
-      "jobTitle": "Accurate Data Entry Support",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Support-40878873",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954457,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "31b38d90-d1bc-4108-895b-b04f2379111c",
+      "timestamp": 1798271963,
+      "source": "auto",
+      "fetchedCount": 2198,
+      "matchedCount": 183,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "fa4f87b4-4615-4266-8f90-4dd08b407977",
       "timestamp": 1798269078,
@@ -4685,16 +4697,6 @@
     {
       "id": "3eef2954-992e-4c0c-ba7a-21c83077f697",
       "timestamp": 1798058753,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b46368eb-de3c-411c-8c21-32ce341ad8be",
-      "timestamp": 1798058633,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 102,
