@@ -363,7 +363,10 @@
     40883671,
     40879685,
     40879784,
-    40883874
+    40883874,
+    40883910,
+    40883944,
+    40883962
   ],
   "sentTruelancerIds": [
     655222,
@@ -490,6 +493,54 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "42b74298-14ae-4353-89c8-8477543f8fa7",
+      "jobId": 40883962,
+      "source": "freelancer",
+      "sourceKey": "40883962",
+      "jobTitle": "DF Data Entry & file Editing",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Data-Entry-file-Editing",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798269077,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d060646f-b272-4dc4-9f8e-2969ae370628",
+      "jobId": 40883944,
+      "source": "freelancer",
+      "sourceKey": "40883944",
+      "jobTitle": "Jio-Mart Product Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798269076,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b3ace282-4018-407a-846c-316f5012e50a",
+      "jobId": 40883910,
+      "source": "freelancer",
+      "sourceKey": "40883910",
+      "jobTitle": "Daily PDF Data Entry & file Editing",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Daily-PDF-Data-Entry-file",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798269075,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "99badd79-5028-4707-89f3-12df5b84e9b9",
       "jobId": 40883874,
@@ -3648,57 +3699,19 @@
       "sentAt": 1797954457,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "45732dfb-99ab-474d-b80b-e326485a597e",
-      "jobId": 40878862,
-      "source": "freelancer",
-      "jobTitle": "Windows Indian Mobile Number Optimizer",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Windows-Indian-Mobile-Number-Optimizer",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "extract"
-      ],
-      "sentAt": 1797954455,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1615cf9e-3743-4ef7-b9e3-51de8dd760c5",
-      "jobId": 40878778,
-      "source": "freelancer",
-      "jobTitle": "Evening Excel Sales Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry",
-      "budgetLabel": "$40–$65 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954454,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1e2c8438-9b2b-435c-86f0-9884ca8688f6",
-      "jobId": 40878769,
-      "source": "freelancer",
-      "jobTitle": "AI Customer Retention Automation",
-      "jobUrl": "https://www.freelancer.com/projects/ai-chatbot-development/Customer-Retention-Automation",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "Automation",
-        "scraping",
-        "lead generation"
-      ],
-      "sentAt": 1797954453,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "fa4f87b4-4615-4266-8f90-4dd08b407977",
+      "timestamp": 1798269078,
+      "source": "auto",
+      "fetchedCount": 2234,
+      "matchedCount": 198,
+      "newMatchesCount": 3,
+      "sentCount": 3,
+      "status": "ok"
+    },
     {
       "id": "d5d74665-049c-4cb8-bbf7-bfe2559db850",
       "timestamp": 1798266042,
@@ -4682,16 +4695,6 @@
     {
       "id": "b46368eb-de3c-411c-8c21-32ce341ad8be",
       "timestamp": 1798058633,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 102,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b442feef-fa89-476a-af5f-bd7f14b53264",
-      "timestamp": 1798058512,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 102,
