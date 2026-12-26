@@ -369,7 +369,8 @@
     40883962,
     40883997,
     40884026,
-    40884039
+    40884039,
+    40884078
   ],
   "sentTruelancerIds": [
     655222,
@@ -453,7 +454,8 @@
     624732,
     627847,
     628316,
-    628339
+    628339,
+    593601
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -496,6 +498,38 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "cc9bc8bc-c6ee-4f33-be36-e200a860d6dc",
+      "jobId": 40884078,
+      "source": "freelancer",
+      "sourceKey": "40884078",
+      "jobTitle": "Professional ATS-Friendly Resume Design and Formatting",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798276501,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "41c6784a-757d-4761-8285-0cfa9469fcba",
+      "jobId": 593601,
+      "source": "truelancer",
+      "sourceKey": "tl:593601",
+      "jobTitle": "PDF Report Content Captured to Excel",
+      "jobUrl": "https://www.truelancer.com/freelance-project/pdf-report-content-captured-to-excel-593601",
+      "budgetLabel": "$700 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798276500,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ff15e616-af4b-4d3a-ab70-17584ba67d22",
       "jobId": 40884039,
@@ -3675,39 +3709,19 @@
       "sentAt": 1797954464,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a1bee89a-81a6-4f4f-b548-b06b4bad5fa2",
-      "jobId": 40878992,
-      "source": "freelancer",
-      "jobTitle": "Accurate Data Entry Into Spreadsheets",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Into-Spreadsheets",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954463,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "f9aa25b7-4c05-4abf-9d04-599724631672",
-      "jobId": 40878986,
-      "source": "freelancer",
-      "jobTitle": "Accurate Contact Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-Contact-Data-Entry-40878986",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1797954461,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "a37cb46b-2a3a-4761-9cbb-a169b287a31f",
+      "timestamp": 1798276502,
+      "source": "auto",
+      "fetchedCount": 2222,
+      "matchedCount": 197,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "3f368657-19af-4d3f-9770-270c790fa112",
       "timestamp": 1798274287,
@@ -4696,16 +4710,6 @@
       "matchedCount": 104,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "bbd1fbc8-48cc-4734-a2e6-b60797a84a29",
-      "timestamp": 1798058886,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 104,
-      "newMatchesCount": 2,
-      "sentCount": 2,
       "status": "ok"
     }
   ]
