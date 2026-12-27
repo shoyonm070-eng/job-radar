@@ -424,7 +424,8 @@
     40885111,
     40885279,
     40885285,
-    40885295
+    40885295,
+    40885338
   ],
   "sentTruelancerIds": [
     655222,
@@ -554,6 +555,24 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "e6769d66-48db-4705-81f9-3bb1e386b3db",
+      "jobId": 40885338,
+      "source": "freelancer",
+      "sourceKey": "40885338",
+      "jobTitle": "Creating Romanian Company Database",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Creating-Romanian-Company-Database",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Data Scraping",
+        "Data Entry",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798365648,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "cc7a5459-43d6-4f1f-b860-8f331a76e147",
       "jobId": 40885295,
@@ -3825,24 +3844,19 @@
       "sentAt": 1798058884,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9d1936f6-9a6a-49c0-a7f4-72b0b1364c6c",
-      "jobId": 40881137,
-      "source": "freelancer",
-      "jobTitle": "Remote IT Lead Generation Assistant",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Remote-Lead-Generation-Assistant",
-      "budgetLabel": "$25–$50 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798055191,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0bc9ef6a-7484-4d60-9553-68a33fefbe8d",
+      "timestamp": 1798365649,
+      "source": "auto",
+      "fetchedCount": 2236,
+      "matchedCount": 226,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "afe7ab5b-355a-464b-b665-b0327a6604ca",
       "timestamp": 1798363418,
@@ -4826,16 +4840,6 @@
     {
       "id": "9c830ba5-a05b-4979-94d2-c3d6a2c77b78",
       "timestamp": 1798080258,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "4968265f-c4b6-4557-9bc3-bf69a4e42896",
-      "timestamp": 1798080142,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 100,
