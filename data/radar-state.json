@@ -421,7 +421,8 @@
     40885005,
     40885064,
     40885072,
-    40885111
+    40885111,
+    40885279
   ],
   "sentTruelancerIds": [
     655222,
@@ -551,6 +552,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "0751e140-f9f0-45aa-b7c1-c5f34f858f25",
+      "jobId": 40885279,
+      "source": "freelancer",
+      "sourceKey": "40885279",
+      "jobTitle": "Typing Project Completion",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Typing-Project-Completion",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798361554,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e3c8c72d-5ebb-4d4f-963b-512794b1b974",
       "jobId": 40885111,
@@ -3819,25 +3836,19 @@
       "sentAt": 1798052067,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e7ef5207-0243-4418-9aa7-366ef1bb417e",
-      "jobId": 670263,
-      "source": "truelancer",
-      "jobTitle": "Python Automation Project Using AI Models",
-      "jobUrl": "https://www.truelancer.com/freelance-project/python-automation-project-using-ai-models-670263",
-      "budgetLabel": "$3 USD/hr",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798051462,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "73134258-0ec2-4fa7-af02-be62b36856ca",
+      "timestamp": 1798361555,
+      "source": "auto",
+      "fetchedCount": 2227,
+      "matchedCount": 223,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "eeeb17a3-58b0-46cb-b0a1-7f7020857a0b",
       "timestamp": 1798359152,
@@ -4821,16 +4832,6 @@
     {
       "id": "a5a304de-569c-4bd8-a3b5-32805432a0e1",
       "timestamp": 1798080027,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "645d8d9d-932d-4848-abb7-607c494047ef",
-      "timestamp": 1798079906,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 100,
