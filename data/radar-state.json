@@ -429,7 +429,8 @@
     40885379,
     40885407,
     40885408,
-    40885425
+    40885425,
+    40885504
   ],
   "sentTruelancerIds": [
     655222,
@@ -560,6 +561,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "5a1e1e01-062d-478a-bb30-0e6ea758a8c2",
+      "jobId": 40885504,
+      "source": "freelancer",
+      "sourceKey": "40885504",
+      "jobTitle": "Data Entry Specialist Needed",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Data-Entry-Specialist-Needed-40885504",
+      "budgetLabel": "$250–$750 CAD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798376364,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "760becf5-7006-4488-9853-509c73f50276",
       "jobId": 40885425,
@@ -3849,24 +3866,19 @@
       "sentAt": 1798085360,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "2945115f-914f-4fae-8742-099f4d0f45ca",
-      "jobId": 40881379,
-      "source": "freelancer",
-      "jobTitle": "AI Interview Copilot Platform",
-      "jobUrl": "https://www.freelancer.com/projects/audio-processing/Interview-Copilot-Platform",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python",
-        "extract"
-      ],
-      "sentAt": 1798079647,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "2020eb52-8afd-4a24-a44d-7ce08cbaaeb2",
+      "timestamp": 1798376365,
+      "source": "auto",
+      "fetchedCount": 2216,
+      "matchedCount": 226,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "ebc11365-797e-4112-a621-c416f146330b",
       "timestamp": 1798373566,
@@ -4850,16 +4862,6 @@
     {
       "id": "bcf3d1ae-6a1d-4529-8593-7dfb0602271f",
       "timestamp": 1798080905,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "eb8cea31-ed7c-4864-9679-24377ab5ff19",
-      "timestamp": 1798080770,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
