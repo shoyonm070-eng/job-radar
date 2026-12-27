@@ -416,7 +416,8 @@
     40884687,
     40884692,
     40884777,
-    40884827
+    40884827,
+    40884939
   ],
   "sentTruelancerIds": [
     655222,
@@ -546,6 +547,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "a74784c2-3046-4d23-9ab7-c0a034a686ef",
+      "jobId": 40884939,
+      "source": "freelancer",
+      "sourceKey": "40884939",
+      "jobTitle": "South Korea Survey Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/South-Korea-Survey-Data-Entry",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798341884,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "99cc6563-1bd5-4950-a2be-e416e90545de",
       "jobId": 40884827,
@@ -3810,24 +3827,19 @@
       "sentAt": 1798045506,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "b0084fdb-8aa5-41aa-9505-a22db1d4bdc1",
-      "jobId": 40880885,
-      "source": "freelancer",
-      "jobTitle": "Generate Social Video Editing Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-Social-Video-Editing-Leads",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798040560,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ce0dac3d-d182-4eb4-957c-a71b4a010ad1",
+      "timestamp": 1798341885,
+      "source": "auto",
+      "fetchedCount": 2245,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "40254e41-0d4d-49d7-b926-1369440aa366",
       "timestamp": 1798339006,
@@ -4811,16 +4823,6 @@
     {
       "id": "bde3412c-ba94-4eb0-96f0-97d5c22f9eec",
       "timestamp": 1798063043,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "07bc7dba-3fbf-4d7b-b314-8bf66809cb74",
-      "timestamp": 1798062925,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 103,
