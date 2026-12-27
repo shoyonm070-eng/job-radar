@@ -418,7 +418,8 @@
     40884777,
     40884827,
     40884939,
-    40885005
+    40885005,
+    40885064
   ],
   "sentTruelancerIds": [
     655222,
@@ -548,6 +549,23 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "7f2803fb-2828-438b-86ca-b08894d4cb05",
+      "jobId": 40885064,
+      "source": "freelancer",
+      "sourceKey": "40885064",
+      "jobTitle": "Update Product Information Spreadsheet",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Update-Product-Information-Spreadsheet",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798350267,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "86b760e6-fd3b-40fa-a514-640b4e13df1b",
       "jobId": 40885005,
@@ -3814,24 +3832,19 @@
       "sentAt": 1798049081,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f3bdc9eb-bfd8-46e7-828a-c3e234dafd20",
-      "jobId": 40881050,
-      "source": "freelancer",
-      "jobTitle": "Webflow Client Acquisition Partnership",
-      "jobUrl": "https://www.freelancer.com/projects/webflow/Webflow-Client-Acquisition-Partnership",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798048956,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "7b37ca3f-5d0e-4076-bef9-15bd8f1f25e7",
+      "timestamp": 1798350268,
+      "source": "auto",
+      "fetchedCount": 2246,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "5a309b0e-1eab-47cc-ac04-94a78ee3fa44",
       "timestamp": 1798347843,
@@ -4815,16 +4828,6 @@
     {
       "id": "c776204d-20b0-479b-8d7d-0203814d978b",
       "timestamp": 1798063429,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7718df8b-ec39-4be5-adc6-6bf8eed688cc",
-      "timestamp": 1798063297,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 103,
