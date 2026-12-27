@@ -433,7 +433,8 @@
     40885504,
     40885539,
     40883699,
-    40885605
+    40885605,
+    40885663
   ],
   "sentTruelancerIds": [
     655222,
@@ -564,6 +565,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "2d251a87-f6c5-4e6b-a761-429bb74fb6b8",
+      "jobId": 40885663,
+      "source": "freelancer",
+      "sourceKey": "40885663",
+      "jobTitle": "Freight File Opening and AP Entry",
+      "jobUrl": "https://www.freelancer.com/projects/logistics-shipping/Freight-File-Opening-Entry",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798384740,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ef891b5d-78b8-4120-944c-e3b46ddaf2ad",
       "jobId": 40885605,
@@ -3853,25 +3870,19 @@
       "sentAt": 1798263831,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "1155f695-fe3f-46fd-872f-b1ece0707442",
-      "jobId": 766470838,
-      "source": "workable",
-      "sourceKey": "wk:766470838",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/oeJGP8QTFyxc6r1wyhaqDj/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-chernivtsi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263829,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "762aa496-bc12-4336-bfb2-79b7ab376722",
+      "timestamp": 1798384741,
+      "source": "auto",
+      "fetchedCount": 2209,
+      "matchedCount": 229,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "210ae3dd-7794-4743-ad5f-ffcde2968460",
       "timestamp": 1798383125,
@@ -4855,16 +4866,6 @@
     {
       "id": "952ded13-16c2-4a70-873c-d7d1c40ff18c",
       "timestamp": 1798081413,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "94960725-0c22-4afc-a9a1-f0aea98ae4e1",
-      "timestamp": 1798081284,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
