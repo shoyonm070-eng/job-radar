@@ -445,7 +445,8 @@
     40885909,
     40885969,
     40886065,
-    40886078
+    40886078,
+    40886126
   ],
   "sentTruelancerIds": [
     655222,
@@ -576,6 +577,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "298c5733-2039-4c8c-b6b4-6a039646abec",
+      "jobId": 40886126,
+      "source": "freelancer",
+      "sourceKey": "40886126",
+      "jobTitle": "Telecaller / Sales Caller for International Clients (Work From Home, Commission Based)",
+      "jobUrl": "https://www.freelancer.com/projects/communications/Telecaller-Sales-Caller-for",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798415282,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "74117f3f-4108-4484-a84a-63c32235e330",
       "jobId": 40886078,
@@ -3873,25 +3890,19 @@
       "sentAt": 1798263846,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "531f34ba-664b-4fb7-91f9-7f2d19b86bbe",
-      "jobId": 40881965,
-      "source": "freelancer",
-      "sourceKey": "40881965",
-      "jobTitle": "Business Support and Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/accounting/Business-Support-Data-Entry",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263845,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "92ed7574-83b6-4655-a9c0-ead773c6f425",
+      "timestamp": 1798415283,
+      "source": "auto",
+      "fetchedCount": 2195,
+      "matchedCount": 222,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "92908ff8-30cf-4eec-a3f5-bae2371fd1ee",
       "timestamp": 1798413440,
@@ -4875,16 +4886,6 @@
     {
       "id": "c7fcabb0-bbbf-429a-80d1-3c2746d204ed",
       "timestamp": 1798083368,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "9806a079-1fa8-420e-aac8-f01749f446b6",
-      "timestamp": 1798083239,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 99,
