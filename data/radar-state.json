@@ -444,7 +444,8 @@
     40885890,
     40885909,
     40885969,
-    40886065
+    40886065,
+    40886078
   ],
   "sentTruelancerIds": [
     655222,
@@ -575,6 +576,24 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "74117f3f-4108-4484-a84a-63c32235e330",
+      "jobId": 40886078,
+      "source": "freelancer",
+      "sourceKey": "40886078",
+      "jobTitle": "Fix Python Appointment Bot Errors",
+      "jobUrl": "https://www.freelancer.com/projects/python/Fix-Python-Appointment-Bot-Errors",
+      "budgetLabel": "$30–$250 CAD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798411848,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "fdf4706b-4c74-4eb9-8c61-9a4330aa273f",
       "jobId": 40886065,
@@ -3870,25 +3889,19 @@
       "sentAt": 1798263845,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "6425e414-991a-44e9-bd44-e2c70715d0d4",
-      "jobId": 40881970,
-      "source": "freelancer",
-      "sourceKey": "40881970",
-      "jobTitle": "Fast Customer Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Fast-Customer-Data-Entry",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263844,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d72e46d4-be9a-4ae1-88ab-e8a24b896791",
+      "timestamp": 1798411849,
+      "source": "auto",
+      "fetchedCount": 2191,
+      "matchedCount": 221,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "fce0d8ad-5666-4bdf-a1d4-eab92de1b198",
       "timestamp": 1798409785,
@@ -4872,16 +4885,6 @@
     {
       "id": "dffce610-bd86-4060-beca-12fff4a9826b",
       "timestamp": 1798083109,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ffdfbe6c-0ee4-4f0d-9983-0060ec0f86c2",
-      "timestamp": 1798082992,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 99,
