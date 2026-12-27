@@ -426,7 +426,10 @@
     40885285,
     40885295,
     40885338,
-    40885379
+    40885379,
+    40885407,
+    40885408,
+    40885425
   ],
   "sentTruelancerIds": [
     655222,
@@ -557,6 +560,57 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "760becf5-7006-4488-9853-509c73f50276",
+      "jobId": 40885425,
+      "source": "freelancer",
+      "sourceKey": "40885425",
+      "jobTitle": "Automate Zoom Recording Downloads",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-Zoom-Recording-Downloads",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798371610,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "25c94372-c037-4a32-af2c-1d87456f9705",
+      "jobId": 40885408,
+      "source": "freelancer",
+      "sourceKey": "40885408",
+      "jobTitle": "Freelance Wedding Photography Client Acquisition Specialist -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/photography/Freelance-Wedding-Photography-Client",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798371608,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2351cc8d-955e-48ac-ab66-ebff847ff2f4",
+      "jobId": 40885407,
+      "source": "freelancer",
+      "sourceKey": "40885407",
+      "jobTitle": "Market Research, B2B Customer Acquisition & UK Innovator Founder Business Plan for a SaaS Startup",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Market-Research-Customer-Acquisition",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798371607,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "43c54785-e093-4aa5-911b-9b2883ea63c0",
       "jobId": 40885379,
@@ -3810,55 +3864,19 @@
       "sentAt": 1798079647,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "798b5700-cd46-4540-acb6-01804921dab5",
-      "jobId": 40881297,
-      "source": "freelancer",
-      "jobTitle": "Accurate Invoice Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/accounting/Accurate-Invoice-Data-Entry",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798079646,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7b92a818-288a-4502-af7c-9e2df9d68c12",
-      "jobId": 40881220,
-      "source": "freelancer",
-      "jobTitle": "Product Listing Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/website-management/Product-Listing-Data-Entry",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798062171,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4190a20c-433c-4456-88d2-ac38183ac0e2",
-      "jobId": 40881191,
-      "source": "freelancer",
-      "jobTitle": "Commission-Based Software Sales Agent",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Software-Sales-Agent",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798059485,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "859d4ada-84a0-4fa0-afb3-381923519782",
+      "timestamp": 1798371610,
+      "source": "auto",
+      "fetchedCount": 2222,
+      "matchedCount": 226,
+      "newMatchesCount": 3,
+      "sentCount": 3,
+      "status": "ok"
+    },
     {
       "id": "c74147e8-4a8a-459e-8359-75216820c034",
       "timestamp": 1798369402,
@@ -4844,16 +4862,6 @@
       "timestamp": 1798080647,
       "source": "auto",
       "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "00d23140-ce43-4b22-ae67-35ca568749a4",
-      "timestamp": 1798080514,
-      "source": "auto",
-      "fetchedCount": 369,
       "matchedCount": 100,
       "newMatchesCount": 0,
       "sentCount": 0,
