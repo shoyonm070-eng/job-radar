@@ -436,7 +436,8 @@
     40885605,
     40885663,
     40885678,
-    40885710
+    40885710,
+    40885748
   ],
   "sentTruelancerIds": [
     655222,
@@ -567,6 +568,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "70d5cb89-56b7-4233-8b76-58025f850cd1",
+      "jobId": 40885748,
+      "source": "freelancer",
+      "sourceKey": "40885748",
+      "jobTitle": "Colombia Asset Owner Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Colombia-Asset-Owner-Lead-Generation",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798390633,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "68c06e4f-cf02-4adc-ae75-5d7ce72cd604",
       "jobId": 40885710,
@@ -3861,25 +3878,19 @@
       "sentAt": 1798263835,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "db4f970e-7671-4e10-8709-c030eaa4d064",
-      "jobId": 40881559,
-      "source": "freelancer",
-      "sourceKey": "40881559",
-      "jobTitle": "Online Data Entry Support",
-      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Online-Data-Entry-Support",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263833,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f02cd23d-431c-497b-9677-37e04312ddc1",
+      "timestamp": 1798390634,
+      "source": "auto",
+      "fetchedCount": 2209,
+      "matchedCount": 229,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b34474ec-de0a-4036-98f5-1b92753d81e6",
       "timestamp": 1798388528,
@@ -4863,16 +4874,6 @@
     {
       "id": "3cbdc2e4-9561-4ab8-9250-17c0a87d2e62",
       "timestamp": 1798081786,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "df9f1322-f3ff-487d-ad21-f34f74dbac8f",
-      "timestamp": 1798081665,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
