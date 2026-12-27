@@ -443,7 +443,8 @@
     40885886,
     40885890,
     40885909,
-    40885969
+    40885969,
+    40886065
   ],
   "sentTruelancerIds": [
     655222,
@@ -574,6 +575,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "fdf4706b-4c74-4eb9-8c61-9a4330aa273f",
+      "jobId": 40886065,
+      "source": "freelancer",
+      "sourceKey": "40886065",
+      "jobTitle": "B2B Software Sales Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Software-Sales-Lead-Generation",
+      "budgetLabel": "$5,000–$10,000 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798409784,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ec3fb998-e503-475e-8fc4-d05867b3f57b",
       "jobId": 40885969,
@@ -3869,26 +3886,19 @@
       "sentAt": 1798263844,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "613abf70-539a-4c0e-a897-1754f1ebda26",
-      "jobId": 40881854,
-      "source": "freelancer",
-      "sourceKey": "40881854",
-      "jobTitle": "Lead Generation Specialist Needed – UK Web Design Enquiries",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lead-Generation-Specialist-Needed-Web",
-      "budgetLabel": "£20–£250 GBP",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263843,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "fce0d8ad-5666-4bdf-a1d4-eab92de1b198",
+      "timestamp": 1798409785,
+      "source": "auto",
+      "fetchedCount": 2201,
+      "matchedCount": 223,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "bb97b23c-64e6-429f-aa6a-c8a39303e1ef",
       "timestamp": 1798407950,
@@ -4875,16 +4885,6 @@
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "681516d1-7d7a-4e7b-8e05-0171b9d8b369",
-      "timestamp": 1798082878,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
