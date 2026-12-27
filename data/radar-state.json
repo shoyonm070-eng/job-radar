@@ -442,7 +442,8 @@
     40885843,
     40885886,
     40885890,
-    40885909
+    40885909,
+    40885969
   ],
   "sentTruelancerIds": [
     655222,
@@ -573,6 +574,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "ec3fb998-e503-475e-8fc4-d05867b3f57b",
+      "jobId": 40885969,
+      "source": "freelancer",
+      "sourceKey": "40885969",
+      "jobTitle": "Web Development Sales Partner – Earn Up to 50% Commission | Long-Term Opportunity",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Web-Development-Sales-Partner-Earn",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798402260,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "55733da8-7462-4587-822f-138ae5c5fa97",
       "jobId": 40885909,
@@ -3869,25 +3886,19 @@
       "sentAt": 1798263843,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4b3ff863-96d6-454c-9f33-957a212e9f81",
-      "jobId": 40881799,
-      "source": "freelancer",
-      "sourceKey": "40881799",
-      "jobTitle": "Business Marketing Support Needed",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Business-Marketing-Support-Needed",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263841,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "922e50e4-6863-4c21-8d3e-17d8d6f33adf",
+      "timestamp": 1798402261,
+      "source": "auto",
+      "fetchedCount": 2196,
+      "matchedCount": 224,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "bd6385d8-e1bb-48d3-801f-e110e37fdfbe",
       "timestamp": 1798400507,
@@ -4871,16 +4882,6 @@
     {
       "id": "bdbce6b9-486b-4e67-be90-9e29e80cb40b",
       "timestamp": 1798082503,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "2bdd758f-f9bf-4eeb-8343-54114d5739e0",
-      "timestamp": 1798082383,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
