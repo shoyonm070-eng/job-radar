@@ -512,7 +512,8 @@
     628339,
     593601,
     670379,
-    670704
+    670704,
+    592821
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -555,6 +556,25 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "66fc3af3-88b4-4f71-b4dd-44f0823a0739",
+      "jobId": 592821,
+      "source": "truelancer",
+      "sourceKey": "tl:592821",
+      "jobTitle": "AI Enabled Automation Specialist Excel–Word + GPT Integration",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-enabled-automation-specialist-excel-word-gpt-integration-592821",
+      "budgetLabel": "₹8,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798367445,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e6769d66-48db-4705-81f9-3bb1e386b3db",
       "jobId": 40885338,
@@ -3828,25 +3848,19 @@
       "sentAt": 1798058886,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "27407017-9b71-48bb-919e-70a346275ca0",
-      "jobId": 40879767,
-      "source": "freelancer",
-      "jobTitle": "Commission-Based Sales Agent for Software & Digital Services",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Sales-Agent-for",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798058884,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "cbd96a83-d1ea-4558-92f3-fc40c387ebb5",
+      "timestamp": 1798367446,
+      "source": "auto",
+      "fetchedCount": 2221,
+      "matchedCount": 226,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "0bc9ef6a-7484-4d60-9553-68a33fefbe8d",
       "timestamp": 1798365649,
@@ -4830,16 +4844,6 @@
     {
       "id": "63c8f87e-9387-4849-a241-0b164e9d2330",
       "timestamp": 1798080382,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "9c830ba5-a05b-4979-94d2-c3d6a2c77b78",
-      "timestamp": 1798080258,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 100,
