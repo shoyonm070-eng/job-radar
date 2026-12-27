@@ -431,7 +431,9 @@
     40885408,
     40885425,
     40885504,
-    40885539
+    40885539,
+    40883699,
+    40885605
   ],
   "sentTruelancerIds": [
     655222,
@@ -562,6 +564,38 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "ef891b5d-78b8-4120-944c-e3b46ddaf2ad",
+      "jobId": 40885605,
+      "source": "freelancer",
+      "sourceKey": "40885605",
+      "jobTitle": "PDF to word typing and data entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/PDF-word-typing-data-entry-40885605",
+      "budgetLabel": "£250–£750 GBP",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798383124,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b12be0ac-4493-47dd-866e-71bcffdbf1e3",
+      "jobId": 40883699,
+      "source": "freelancer",
+      "sourceKey": "40883699",
+      "jobTitle": "PDF Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/PDF-Data-Entry-Excel-40883699",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798383123,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "087fc7a4-e7a7-46e0-ba90-def21a184e8c",
       "jobId": 40885539,
@@ -3835,40 +3869,19 @@
       "sentAt": 1798263829,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "723053da-830a-4d7c-89de-b530ff44d27b",
-      "jobId": 63105837,
-      "source": "workable",
-      "sourceKey": "wk:63105837",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/aRPaw5SXVmZvGBfTtdpV5W/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-khmelnytskyi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263828,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "351f099d-cf08-4c9f-9b3b-3827c45be6b7",
-      "jobId": 670293,
-      "source": "truelancer",
-      "jobTitle": "Manual Data Entry from SQL to Word Documents",
-      "jobUrl": "https://www.truelancer.com/freelance-project/manual-data-entry-from-sql-to-word-documents-670293",
-      "budgetLabel": "₹100,000 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798085737,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "210ae3dd-7794-4743-ad5f-ffcde2968460",
+      "timestamp": 1798383125,
+      "source": "auto",
+      "fetchedCount": 2224,
+      "matchedCount": 229,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "f3a3a157-5574-41be-a261-2522631c1a53",
       "timestamp": 1798381031,
@@ -4852,16 +4865,6 @@
     {
       "id": "94960725-0c22-4afc-a9a1-f0aea98ae4e1",
       "timestamp": 1798081284,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "06cba48c-2132-4b74-a891-2a9092a7b8b7",
-      "timestamp": 1798081153,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
