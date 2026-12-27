@@ -420,7 +420,8 @@
     40884939,
     40885005,
     40885064,
-    40885072
+    40885072,
+    40885111
   ],
   "sentTruelancerIds": [
     655222,
@@ -550,6 +551,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "e3c8c72d-5ebb-4d4f-963b-512794b1b974",
+      "jobId": 40885111,
+      "source": "freelancer",
+      "sourceKey": "40885111",
+      "jobTitle": "Meta Ads Lead Generation Expert",
+      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40885111",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798356405,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "bc92ad11-e9f6-441c-aa6c-913f97927514",
       "jobId": 40885072,
@@ -3818,25 +3835,19 @@
       "sentAt": 1798051462,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ef09a020-35e2-4388-8e9b-f96c7560acd5",
-      "jobId": 670262,
-      "source": "truelancer",
-      "jobTitle": "Python Automation Project Using AI Models",
-      "jobUrl": "https://www.truelancer.com/freelance-project/python-automation-project-using-ai-models-670262",
-      "budgetLabel": "$3 USD/hr",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798051336,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4571263a-93ad-46f9-a176-71a31bcc9429",
+      "timestamp": 1798356405,
+      "source": "auto",
+      "fetchedCount": 2215,
+      "matchedCount": 227,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "cef1b06d-204e-4dec-a855-cf6e00e91cbe",
       "timestamp": 1798352496,
@@ -4825,16 +4836,6 @@
       "matchedCount": 100,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1a47e0c0-ab19-4972-84ba-4722add6d16b",
-      "timestamp": 1798079648,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 2,
-      "sentCount": 2,
       "status": "ok"
     }
   ]
