@@ -415,7 +415,8 @@
     40884688,
     40884687,
     40884692,
-    40884777
+    40884777,
+    40884827
   ],
   "sentTruelancerIds": [
     655222,
@@ -545,6 +546,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "99cc6563-1bd5-4950-a2be-e416e90545de",
+      "jobId": 40884827,
+      "source": "freelancer",
+      "sourceKey": "40884827",
+      "jobTitle": "Virtual Assistant for Admin Support",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Admin-Support-40884827",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798333372,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b1751ed1-d384-4880-8814-3d3acab5e196",
       "jobId": 40884777,
@@ -3808,23 +3825,19 @@
       "sentAt": 1798040560,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "b09d7584-7348-4bff-bf7e-e488f1b48bce",
-      "jobId": 40880854,
-      "source": "freelancer",
-      "jobTitle": "Tyre Brand Digital Marketing Strategy -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Tyre-Brand-Digital-Marketing-Strategy",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "lead generation"
-      ],
-      "sentAt": 1798038963,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ba0cb2dc-e04e-4ae5-9d41-4b6e475e37bb",
+      "timestamp": 1798333373,
+      "source": "auto",
+      "fetchedCount": 2240,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3749c3d8-37f8-4044-803a-9c3504abb71f",
       "timestamp": 1798330154,
@@ -4808,16 +4821,6 @@
     {
       "id": "67a7c11c-bf6a-45b2-b8bc-0dab95755659",
       "timestamp": 1798062674,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "4c15f9fe-0047-4ffb-bd96-beb0f22d7dd6",
-      "timestamp": 1798062546,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 103,
