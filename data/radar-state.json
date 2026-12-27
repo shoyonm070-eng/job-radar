@@ -419,7 +419,8 @@
     40884827,
     40884939,
     40885005,
-    40885064
+    40885064,
+    40885072
   ],
   "sentTruelancerIds": [
     655222,
@@ -549,6 +550,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "bc92ad11-e9f6-441c-aa6c-913f97927514",
+      "jobId": 40885072,
+      "source": "freelancer",
+      "sourceKey": "40885072",
+      "jobTitle": "Product Inventory Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Product-Inventory-Data-Entry-40885072",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798352495,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7f2803fb-2828-438b-86ca-b08894d4cb05",
       "jobId": 40885064,
@@ -3817,24 +3834,19 @@
       "sentAt": 1798051336,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c61371d7-f27d-4a7a-852e-71ceb7d3e3c0",
-      "jobId": 40881019,
-      "source": "freelancer",
-      "jobTitle": "Data Entry and Website Copywriting",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40881019",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798049081,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "cef1b06d-204e-4dec-a855-cf6e00e91cbe",
+      "timestamp": 1798352496,
+      "source": "auto",
+      "fetchedCount": 2236,
+      "matchedCount": 227,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "7b37ca3f-5d0e-4076-bef9-15bd8f1f25e7",
       "timestamp": 1798350268,
@@ -4823,16 +4835,6 @@
       "matchedCount": 100,
       "newMatchesCount": 2,
       "sentCount": 2,
-      "status": "ok"
-    },
-    {
-      "id": "c776204d-20b0-479b-8d7d-0203814d978b",
-      "timestamp": 1798063429,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
