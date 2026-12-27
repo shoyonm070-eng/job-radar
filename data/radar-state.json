@@ -417,7 +417,8 @@
     40884692,
     40884777,
     40884827,
-    40884939
+    40884939,
+    40885005
   ],
   "sentTruelancerIds": [
     655222,
@@ -547,6 +548,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "86b760e6-fd3b-40fa-a514-640b4e13df1b",
+      "jobId": 40885005,
+      "source": "freelancer",
+      "sourceKey": "40885005",
+      "jobTitle": "Data Entry and Website Copywriting",
+      "jobUrl": "https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40885005",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798347842,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "a74784c2-3046-4d23-9ab7-c0a034a686ef",
       "jobId": 40884939,
@@ -3812,24 +3829,19 @@
       "sentAt": 1798048956,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ee1fe8bc-cd05-49d9-9ad3-2c9e0785df9b",
-      "jobId": 40880973,
-      "source": "freelancer",
-      "jobTitle": "Freelance Client Acquisition Partnership",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Freelance-Client-Acquisition-Partnership",
-      "budgetLabel": "₹75,000–₹150,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798045506,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "5a309b0e-1eab-47cc-ac04-94a78ee3fa44",
+      "timestamp": 1798347843,
+      "source": "auto",
+      "fetchedCount": 2246,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b32a5e5f-dc35-4989-96d9-ad0b821855be",
       "timestamp": 1798345003,
@@ -4813,16 +4825,6 @@
     {
       "id": "7718df8b-ec39-4be5-adc6-6bf8eed688cc",
       "timestamp": 1798063297,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 103,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "07ddb039-12fa-438a-a4ec-e1447b158c37",
-      "timestamp": 1798063172,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 103,
