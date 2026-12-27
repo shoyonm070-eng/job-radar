@@ -434,7 +434,8 @@
     40885539,
     40883699,
     40885605,
-    40885663
+    40885663,
+    40885678
   ],
   "sentTruelancerIds": [
     655222,
@@ -565,6 +566,25 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "7dea5baf-90f8-4360-8969-03471b1cd6b1",
+      "jobId": 40885678,
+      "source": "freelancer",
+      "sourceKey": "40885678",
+      "jobTitle": "Automate EMI Payment Monitoring",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-EMI-Payment-Monitoring",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "Data Entry",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798386818,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "2d251a87-f6c5-4e6b-a761-429bb74fb6b8",
       "jobId": 40885663,
@@ -3854,25 +3874,19 @@
       "sentAt": 1798263832,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d9c91ecd-98bf-4260-8b48-371d697111fe",
-      "jobId": 40881491,
-      "source": "freelancer",
-      "sourceKey": "40881491",
-      "jobTitle": "Generate EdTech Degree Program Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-EdTech-Degree-Program-Leads",
-      "budgetLabel": "₹1,500–₹15,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263831,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0e59bc1f-3e01-4353-89a2-acffd379035c",
+      "timestamp": 1798386818,
+      "source": "auto",
+      "fetchedCount": 2212,
+      "matchedCount": 230,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "762aa496-bc12-4336-bfb2-79b7ab376722",
       "timestamp": 1798384741,
@@ -4856,16 +4870,6 @@
     {
       "id": "7ad27610-f499-43c7-8f6c-aa947c92d4ae",
       "timestamp": 1798081536,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "952ded13-16c2-4a70-873c-d7d1c40ff18c",
-      "timestamp": 1798081413,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
