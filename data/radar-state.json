@@ -425,7 +425,8 @@
     40885279,
     40885285,
     40885295,
-    40885338
+    40885338,
+    40885379
   ],
   "sentTruelancerIds": [
     655222,
@@ -556,6 +557,28 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "43c54785-e093-4aa5-911b-9b2883ea63c0",
+      "jobId": 40885379,
+      "source": "freelancer",
+      "sourceKey": "40885379",
+      "jobTitle": "Creating Romanian Company Database -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Data Mining",
+        "Data Entry",
+        "web scraping",
+        "data scraping",
+        "scraping",
+        "data mining"
+      ],
+      "sentAt": 1798369401,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "66fc3af3-88b4-4f71-b4dd-44f0823a0739",
       "jobId": 592821,
@@ -3833,24 +3856,19 @@
       "sentAt": 1798059485,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "84db6246-a05b-4fac-b1fb-0e93699a046d",
-      "jobId": 40880134,
-      "source": "freelancer",
-      "jobTitle": "Sales Agent for Software & Digital Services",
-      "jobUrl": "https://www.freelancer.com/projects/internet-marketing/Sales-Agent-for-Software-Digital",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798058886,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c74147e8-4a8a-459e-8359-75216820c034",
+      "timestamp": 1798369402,
+      "source": "auto",
+      "fetchedCount": 2222,
+      "matchedCount": 225,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "cbd96a83-d1ea-4558-92f3-fc40c387ebb5",
       "timestamp": 1798367446,
@@ -4834,16 +4852,6 @@
     {
       "id": "00d23140-ce43-4b22-ae67-35ca568749a4",
       "timestamp": 1798080514,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "63c8f87e-9387-4849-a241-0b164e9d2330",
-      "timestamp": 1798080382,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 100,
