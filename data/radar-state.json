@@ -422,7 +422,9 @@
     40885064,
     40885072,
     40885111,
-    40885279
+    40885279,
+    40885285,
+    40885295
   ],
   "sentTruelancerIds": [
     655222,
@@ -552,6 +554,39 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "cc7a5459-43d6-4f1f-b860-8f331a76e147",
+      "jobId": 40885295,
+      "source": "freelancer",
+      "sourceKey": "40885295",
+      "jobTitle": "Clean Australian Banking Transaction Data",
+      "jobUrl": "https://www.freelancer.com/projects/data-cleansing/Clean-Australian-Banking-Transaction",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798363417,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "da3e0562-8c18-4cc2-a4d4-e079ae8b0d0a",
+      "jobId": 40885285,
+      "source": "freelancer",
+      "sourceKey": "40885285",
+      "jobTitle": "Meta Ads Appointment Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Meta-Ads-Appointment-Lead-Generation",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798363416,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "0751e140-f9f0-45aa-b7c1-c5f34f858f25",
       "jobId": 40885279,
@@ -3805,40 +3840,19 @@
       "sentAt": 1798055191,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5f8a3a4e-9a4c-4d83-92c9-0085113ceb3b",
-      "jobId": 40881109,
-      "source": "freelancer",
-      "jobTitle": "Document Image Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/transcription/Document-Image-Data-Entry",
-      "budgetLabel": "$1,500–$3,000 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798052450,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "14aaa846-7640-40d5-8b63-9730edb88fb6",
-      "jobId": 40881105,
-      "source": "freelancer",
-      "jobTitle": "Build Python API Workflow Automation -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Build-Python-API-Workflow-Automation",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "extract"
-      ],
-      "sentAt": 1798052067,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "afe7ab5b-355a-464b-b665-b0327a6604ca",
+      "timestamp": 1798363418,
+      "source": "auto",
+      "fetchedCount": 2225,
+      "matchedCount": 225,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "73134258-0ec2-4fa7-af02-be62b36856ca",
       "timestamp": 1798361555,
@@ -4822,16 +4836,6 @@
     {
       "id": "4968265f-c4b6-4557-9bc3-bf69a4e42896",
       "timestamp": 1798080142,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "a5a304de-569c-4bd8-a3b5-32805432a0e1",
-      "timestamp": 1798080027,
       "source": "auto",
       "fetchedCount": 369,
       "matchedCount": 100,
