@@ -439,7 +439,10 @@
     40885710,
     40885748,
     40885841,
-    40885843
+    40885843,
+    40885886,
+    40885890,
+    40885909
   ],
   "sentTruelancerIds": [
     655222,
@@ -570,6 +573,57 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "55733da8-7462-4587-822f-138ae5c5fa97",
+      "jobId": 40885909,
+      "source": "freelancer",
+      "sourceKey": "40885909",
+      "jobTitle": "Tally Sales Invoice Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Tally-Sales-Invoice-Data-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry",
+        "quickbooks"
+      ],
+      "sentAt": 1798398498,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "70c1abe3-e746-4bec-bc3c-d66012c871fb",
+      "jobId": 40885890,
+      "source": "freelancer",
+      "sourceKey": "40885890",
+      "jobTitle": "Lawn Service Lead Generation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lawn-Service-Lead-Generation",
+      "budgetLabel": "€12–€18 EUR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798398497,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "df3090ae-c0ca-4c0b-80a9-7f4e76fefc00",
+      "jobId": 40885886,
+      "source": "freelancer",
+      "sourceKey": "40885886",
+      "jobTitle": "Analyze Historical Personal Records",
+      "jobUrl": "https://www.freelancer.com/projects/research/Analyze-Historical-Personal-Records",
+      "budgetLabel": "£5–£10 GBP/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1798398496,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "df21d583-a8e4-4c9a-a3f9-c9c4f62b7bee",
       "jobId": 40885843,
@@ -3831,59 +3885,19 @@
       "sentAt": 1798263841,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4788c681-25eb-498c-a6bd-53318e4597ee",
-      "jobId": 40881669,
-      "source": "freelancer",
-      "sourceKey": "40881669",
-      "jobTitle": "Commission-Based Website Sales Hunter",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Hunter",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263840,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a09f4179-164b-450b-96ec-f82d720e131e",
-      "jobId": 40881652,
-      "source": "freelancer",
-      "sourceKey": "40881652",
-      "jobTitle": "Commission-Based Website Sales Hunters",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Hunters",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263839,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6e5d7e5e-4c52-460b-98a2-ec06346b0b13",
-      "jobId": 40881598,
-      "source": "freelancer",
-      "sourceKey": "40881598",
-      "jobTitle": "Trading Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/Trading-Data-Entry",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Data Scraping",
-        "Automation",
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263837,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e6ec1dd5-8bf7-4df1-a980-83cf0c86c70b",
+      "timestamp": 1798398499,
+      "source": "auto",
+      "fetchedCount": 2196,
+      "matchedCount": 228,
+      "newMatchesCount": 3,
+      "sentCount": 3,
+      "status": "ok"
+    },
     {
       "id": "1bed5137-1bc1-4c27-80e1-e01405583cf2",
       "timestamp": 1798395733,
@@ -4867,16 +4881,6 @@
     {
       "id": "03b3a482-f943-4ca9-b9a6-a00609b62997",
       "timestamp": 1798082265,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f0937d26-60e9-425b-a1fe-d1366bdc73c8",
-      "timestamp": 1798082146,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
