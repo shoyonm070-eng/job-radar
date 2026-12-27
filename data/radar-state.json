@@ -435,7 +435,8 @@
     40883699,
     40885605,
     40885663,
-    40885678
+    40885678,
+    40885710
   ],
   "sentTruelancerIds": [
     655222,
@@ -566,6 +567,24 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "68c06e4f-cf02-4adc-ae75-5d7ce72cd604",
+      "jobId": 40885710,
+      "source": "freelancer",
+      "sourceKey": "40885710",
+      "jobTitle": "Excel Data Entry from Scans",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Data-Entry-from-Scans-40885710",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798388527,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7dea5baf-90f8-4360-8969-03471b1cd6b1",
       "jobId": 40885678,
@@ -3858,25 +3877,19 @@
       "sentAt": 1798263833,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "174c99b5-b9c0-4bcc-bcd8-b86df060c81a",
-      "jobId": 40881091,
-      "source": "freelancer",
-      "sourceKey": "40881091",
-      "jobTitle": "Commission-Based Sales Hunters Needed – Find Local Business Clients for Website Development Agency (25% Commission)",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Sales-Hunters-Needed",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263832,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b34474ec-de0a-4036-98f5-1b92753d81e6",
+      "timestamp": 1798388528,
+      "source": "auto",
+      "fetchedCount": 2205,
+      "matchedCount": 231,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "0e59bc1f-3e01-4353-89a2-acffd379035c",
       "timestamp": 1798386818,
@@ -4860,16 +4873,6 @@
     {
       "id": "df9f1322-f3ff-487d-ad21-f34f74dbac8f",
       "timestamp": 1798081665,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7ad27610-f499-43c7-8f6c-aa947c92d4ae",
-      "timestamp": 1798081536,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
