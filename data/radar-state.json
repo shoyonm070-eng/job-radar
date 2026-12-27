@@ -430,7 +430,8 @@
     40885407,
     40885408,
     40885425,
-    40885504
+    40885504,
+    40885539
   ],
   "sentTruelancerIds": [
     655222,
@@ -561,6 +562,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "087fc7a4-e7a7-46e0-ba90-def21a184e8c",
+      "jobId": 40885539,
+      "source": "freelancer",
+      "sourceKey": "40885539",
+      "jobTitle": "Bengaluru FMCG Supermarket Listing Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/retail-sales/Bengaluru-FMCG-Supermarket-Listing",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798378938,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5a1e1e01-062d-478a-bb30-0e6ea758a8c2",
       "jobId": 40885504,
@@ -3849,26 +3866,19 @@
       "sentAt": 1798085737,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ddda81d6-d25f-43d9-a8ad-13b134d83e46",
-      "jobId": 40881454,
-      "source": "freelancer",
-      "jobTitle": "Copy Website Text to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Copy-Website-Text-Excel",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798085360,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b7962b43-37c6-42ca-bfdb-f846acdc2dca",
+      "timestamp": 1798378938,
+      "source": "auto",
+      "fetchedCount": 2210,
+      "matchedCount": 227,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2020eb52-8afd-4a24-a44d-7ce08cbaaeb2",
       "timestamp": 1798376365,
@@ -4852,16 +4862,6 @@
     {
       "id": "4fbfa4fc-425e-4af3-9b57-9bc15deef62a",
       "timestamp": 1798081038,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "bcf3d1ae-6a1d-4529-8593-7dfb0602271f",
-      "timestamp": 1798080905,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
