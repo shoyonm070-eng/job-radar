@@ -437,7 +437,9 @@
     40885663,
     40885678,
     40885710,
-    40885748
+    40885748,
+    40885841,
+    40885843
   ],
   "sentTruelancerIds": [
     655222,
@@ -568,6 +570,40 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "df21d583-a8e4-4c9a-a3f9-c9c4f62b7bee",
+      "jobId": 40885843,
+      "source": "freelancer",
+      "sourceKey": "40885843",
+      "jobTitle": "PDF Data Entry Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40885843",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798394064,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "08e3fe49-b44e-4d3d-b4b5-eab78797b844",
+      "jobId": 40885841,
+      "source": "freelancer",
+      "sourceKey": "40885841",
+      "jobTitle": "US B2B Software Lead Generation Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Software-Lead-Generation-Specialist",
+      "budgetLabel": "$3,000–$5,000 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798394063,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "70d5cb89-56b7-4233-8b76-58025f850cd1",
       "jobId": 40885748,
@@ -3845,42 +3881,19 @@
       "sentAt": 1798263837,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d5c4f6a4-2545-478f-afc6-206ccea0eb71",
-      "jobId": 40881581,
-      "source": "freelancer",
-      "sourceKey": "40881581",
-      "jobTitle": "Data Entry and Website Copy -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40881581",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263836,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "794c0455-6a2f-4ef4-a856-031341f17cfc",
-      "jobId": 40881575,
-      "source": "freelancer",
-      "sourceKey": "40881575",
-      "jobTitle": "Commission-Based Website Sales Closer",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Website-Sales-Closer-40881575",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263835,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "1c65224b-90d6-485a-adb7-a5fdc31b1113",
+      "timestamp": 1798394065,
+      "source": "auto",
+      "fetchedCount": 2213,
+      "matchedCount": 229,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "48dd9b69-8463-4fe5-b6f3-e1fe1ed20d93",
       "timestamp": 1798392273,
@@ -4864,16 +4877,6 @@
     {
       "id": "a5680840-d5e7-4fa6-8066-8676f13cc2ef",
       "timestamp": 1798082022,
-      "source": "auto",
-      "fetchedCount": 370,
-      "matchedCount": 100,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "6d6ba22d-2b15-48b5-a5b5-b5292d5bf9bd",
-      "timestamp": 1798081905,
       "source": "auto",
       "fetchedCount": 370,
       "matchedCount": 100,
