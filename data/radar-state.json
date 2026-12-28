@@ -676,7 +676,8 @@
     40887426,
     40887507,
     40887590,
-    40887591
+    40887591,
+    40887603
   ],
   "sentTruelancerIds": [
     655222,
@@ -866,6 +867,22 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "9d6b747a-351e-4b80-bcd7-ca6204c3b925",
+      "jobId": 40887603,
+      "source": "freelancer",
+      "sourceKey": "40887603",
+      "jobTitle": "Tally Prime Voucher Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/excel/Tally-Prime-Voucher-Data-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798498370,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "18cbe578-b141-4508-a94c-655de981c990",
       "jobId": 40887591,
@@ -4080,25 +4097,19 @@
       "sentAt": 1798475099,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "799e3e9d-9dad-44df-a1da-5a7c2645cc09",
-      "jobId": 40885635,
-      "source": "freelancer",
-      "sourceKey": "40885635",
-      "jobTitle": "Tally Sales Invoice Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry-40885635",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475098,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "38bd5d02-4d8c-44c0-b73d-2c1c3941ad1e",
+      "timestamp": 1798498371,
+      "source": "auto",
+      "fetchedCount": 2273,
+      "matchedCount": 89,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "e6a225a4-8813-4648-8287-21e64f69abe2",
       "timestamp": 1798498252,
@@ -5084,16 +5095,6 @@
       "timestamp": 1798486619,
       "source": "auto",
       "fetchedCount": 2266,
-      "matchedCount": 89,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0af0a2f9-5330-4289-b1b3-80b83b73b8c8",
-      "timestamp": 1798486491,
-      "source": "auto",
-      "fetchedCount": 2275,
       "matchedCount": 89,
       "newMatchesCount": 0,
       "sentCount": 0,
