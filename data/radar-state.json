@@ -675,7 +675,8 @@
     40887415,
     40887426,
     40887507,
-    40887590
+    40887590,
+    40887591
   ],
   "sentTruelancerIds": [
     655222,
@@ -865,6 +866,22 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "18cbe578-b141-4508-a94c-655de981c990",
+      "jobId": 40887591,
+      "source": "freelancer",
+      "sourceKey": "40887591",
+      "jobTitle": "Accurate Part-Time Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-Part-Time-Data-Entry",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798497797,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "194a118c-e93a-490f-aa73-65cea5af726f",
       "jobId": 40887590,
@@ -4079,24 +4096,19 @@
       "sentAt": 1798475098,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "07028c2f-0a78-42d4-88e0-8d9995b22c59",
-      "jobId": 40886422,
-      "source": "freelancer",
-      "sourceKey": "40886422",
-      "jobTitle": "Claude Beauty Content Automation",
-      "jobUrl": "https://www.freelancer.com/projects/ai-content-creation/Claude-Beauty-Content-Automation",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798474991,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "08bb73f1-346c-429e-a995-faad0947d1c6",
+      "timestamp": 1798497798,
+      "source": "auto",
+      "fetchedCount": 2272,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "50d5a0ce-e1b8-4e6d-b24e-b4df14183fd5",
       "timestamp": 1798497647,
@@ -5082,16 +5094,6 @@
       "timestamp": 1798486008,
       "source": "auto",
       "fetchedCount": 2268,
-      "matchedCount": 88,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1edd3c11-f11d-4186-82ad-525868bfe56f",
-      "timestamp": 1798485879,
-      "source": "auto",
-      "fetchedCount": 2270,
       "matchedCount": 88,
       "newMatchesCount": 0,
       "sentCount": 0,
