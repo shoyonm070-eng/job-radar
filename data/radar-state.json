@@ -856,9 +856,26 @@
     "wk:33131482",
     "wk:786456768",
     "wwr:396818034",
-    "wk:138115769"
+    "wk:138115769",
+    "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "dd7474fe-032b-4435-83cd-8413c780211d",
+      "jobId": 30302871,
+      "source": "himalayas",
+      "sourceKey": "him:30302871",
+      "jobTitle": "Real Estate Data Entry Operator — Better Homes and Gardens Real Estate Advantage Realty",
+      "jobUrl": "https://himalayas.app/companies/better-homes-and-gardens-real-estate-advantage-realty/jobs/real-estate-data-entry-operator-5328013651?utm_source=api",
+      "budgetLabel": "USD 28–30/hourly",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798477854,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "99ea528d-0c4a-407d-9c8d-dd3db0589e8e",
       "jobId": 644821,
@@ -4071,24 +4088,19 @@
       "sentAt": 1798474985,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f6850928-aab1-46ce-b79a-f6aefe2fb030",
-      "jobId": 40886319,
-      "source": "freelancer",
-      "sourceKey": "40886319",
-      "jobTitle": "AI Automation for YouTube Growth",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-for-YouTube-Growth",
-      "budgetLabel": "$25–$50 USD/hr",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798474984,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "81e3d3a2-5339-46e4-b500-9fe5df8d361d",
+      "timestamp": 1798477854,
+      "source": "auto",
+      "fetchedCount": 2275,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "ddb3435e-39fc-4346-b96c-61311ec916fa",
       "timestamp": 1798477723,
@@ -5075,16 +5087,6 @@
       "source": "auto",
       "fetchedCount": 2254,
       "matchedCount": 226,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d9028c92-10be-4ec0-88f9-800e2354c70f",
-      "timestamp": 1798294775,
-      "source": "auto",
-      "fetchedCount": 2252,
-      "matchedCount": 227,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
