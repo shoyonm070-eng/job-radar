@@ -514,7 +514,27 @@
     40886833,
     40886884,
     40886897,
-    40886904
+    40886904,
+    40886123,
+    40886140,
+    40886149,
+    40886151,
+    40886191,
+    40879921,
+    40882639,
+    40886225,
+    40886232,
+    40885954,
+    40886307,
+    40886305,
+    40886318,
+    40886319,
+    40886358,
+    40886361,
+    40886364,
+    40886375,
+    40886377,
+    40886422
   ],
   "sentTruelancerIds": [
     655222,
@@ -646,6 +666,324 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "07028c2f-0a78-42d4-88e0-8d9995b22c59",
+      "jobId": 40886422,
+      "source": "freelancer",
+      "sourceKey": "40886422",
+      "jobTitle": "Claude Beauty Content Automation",
+      "jobUrl": "https://www.freelancer.com/projects/ai-content-creation/Claude-Beauty-Content-Automation",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798474991,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9c1f25d7-3ec3-4ed3-b09d-f42c49b7c8a8",
+      "jobId": 40886377,
+      "source": "freelancer",
+      "sourceKey": "40886377",
+      "jobTitle": "Excel Date Validation Rules",
+      "jobUrl": "https://www.freelancer.com/projects/excel-vba/Excel-Date-Validation-Rules",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474990,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3d9fd064-ea3f-45a4-958c-e3de4a2ccbbc",
+      "jobId": 40886375,
+      "source": "freelancer",
+      "sourceKey": "40886375",
+      "jobTitle": "Commission-Only Sales Partner for College ERP Software (India)",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Commission-Only-Sales-Partner-for",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474989,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ffb6f21c-d2d7-4882-8769-16f5ed477610",
+      "jobId": 40886364,
+      "source": "freelancer",
+      "sourceKey": "40886364",
+      "jobTitle": "Transcribe Handwritten PDF to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474988,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "46243a9d-e2c4-428f-8285-ae2032808c0b",
+      "jobId": 40886361,
+      "source": "freelancer",
+      "sourceKey": "40886361",
+      "jobTitle": "Commission-Based Web Design Sales Partners",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Based-Web-Design-Sales-40886361",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474986,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "08b28b0f-8a99-460d-b4fa-d86ccb1a3554",
+      "jobId": 40886358,
+      "source": "freelancer",
+      "sourceKey": "40886358",
+      "jobTitle": "Workbook-Wide Excel Date Validation",
+      "jobUrl": "https://www.freelancer.com/projects/excel-vba/Workbook-Wide-Excel-Date-Validation",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474985,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f6850928-aab1-46ce-b79a-f6aefe2fb030",
+      "jobId": 40886319,
+      "source": "freelancer",
+      "sourceKey": "40886319",
+      "jobTitle": "AI Automation for YouTube Growth",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-for-YouTube-Growth",
+      "budgetLabel": "$25–$50 USD/hr",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798474984,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "47894b0e-194f-40c3-a647-90ec3b2412af",
+      "jobId": 40886318,
+      "source": "freelancer",
+      "sourceKey": "40886318",
+      "jobTitle": "AI Automation Strategy Partner",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-Strategy-Partner",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798474983,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e99436e6-3a51-4739-8843-b2eeed6c1d47",
+      "jobId": 40886305,
+      "source": "freelancer",
+      "sourceKey": "40886305",
+      "jobTitle": "Convert Scanned Images to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-Images-Word",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474982,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7e45640e-fff4-4427-82b9-55e4f26f6b8b",
+      "jobId": 40886307,
+      "source": "freelancer",
+      "sourceKey": "40886307",
+      "jobTitle": "Operations Coordinator for Home Services",
+      "jobUrl": "https://www.freelancer.com/projects/customer-service/Operations-Coordinator-for-Home-Services",
+      "budgetLabel": "$10–$25 AUD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474981,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6113b2a1-371c-4ed7-ab78-f5f2ffb508db",
+      "jobId": 40885954,
+      "source": "freelancer",
+      "sourceKey": "40885954",
+      "jobTitle": "AI Documentation Search Platform",
+      "jobUrl": "https://www.freelancer.com/projects/ai-development/Documentation-Search-Platform",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798474980,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fc4d8833-7734-400c-81cd-e80a5c12b1ba",
+      "jobId": 40886232,
+      "source": "freelancer",
+      "sourceKey": "40886232",
+      "jobTitle": "Commission Sales Rep for Video Clients",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Sales-Rep-for-Video-40886232",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474978,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e47837d3-1631-46b1-8571-6d8cd0209b12",
+      "jobId": 40886225,
+      "source": "freelancer",
+      "sourceKey": "40886225",
+      "jobTitle": "URGENT Immediate Start — Sales Representatives Wanted — Earn ¥20,000 Per AI Music Video Sold",
+      "jobUrl": "https://www.freelancer.com/projects/sales/URGENT-Immediate-Start-Sales",
+      "budgetLabel": "$124–$125 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474975,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "02bdedd6-01f3-46fa-a672-06c24a882a8e",
+      "jobId": 40882639,
+      "source": "freelancer",
+      "sourceKey": "40882639",
+      "jobTitle": "Edit DevOps Tutorial Videos",
+      "jobUrl": "https://www.freelancer.com/projects/devops/Edit-DevOps-Tutorial-Videos",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798474974,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "730f9f1f-df1f-4263-a5e4-023b730dfdf9",
+      "jobId": 40879921,
+      "source": "freelancer",
+      "sourceKey": "40879921",
+      "jobTitle": "US Freight Dispatch Cold Callers - $20 per Signed Carrier (Commission Only)",
+      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Freight-Dispatch-Cold-Callers-per-40879921",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474973,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "81ff6192-422c-46f0-9304-eb717e5968b9",
+      "jobId": 40886191,
+      "source": "freelancer",
+      "sourceKey": "40886191",
+      "jobTitle": "Adult Talent Research & Lead Gen",
+      "jobUrl": "https://www.freelancer.com/projects/social-media-marketing/Adult-Promotional-Talent-Research",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474972,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "00debd14-2c2d-44db-bab2-7a8518ae01d9",
+      "jobId": 40886151,
+      "source": "freelancer",
+      "sourceKey": "40886151",
+      "jobTitle": "Find Email Newsletter Affiliate Partners",
+      "jobUrl": "https://www.freelancer.com/projects/affiliate-marketing/Find-Email-Newsletter-Affiliate-Partners",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474971,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3ad5ab70-6158-4e8b-9328-a5c944f9741f",
+      "jobId": 40886149,
+      "source": "freelancer",
+      "sourceKey": "40886149",
+      "jobTitle": "Options Trading Bot Development",
+      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Options-Trading-Bot-Development",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "web scraping",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798474970,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e83d4f9b-bc96-4d44-b9a5-2e017cdc38d4",
+      "jobId": 40886140,
+      "source": "freelancer",
+      "sourceKey": "40886140",
+      "jobTitle": "HNI Investor Acquisition for Unlisted NCDs",
+      "jobUrl": "https://www.freelancer.com/projects/sales/HNI-Investor-Acquisition-for-Unlisted",
+      "budgetLabel": "₹250,000–₹500,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474968,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e911fb7b-7178-41e1-8e1f-90f9c3195e8d",
+      "jobId": 40886123,
+      "source": "freelancer",
+      "sourceKey": "40886123",
+      "jobTitle": "Mental Health Program Sales Agent",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Mental-Health-Program-Sales-Agent",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474967,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "44d3fb16-07fb-4569-a251-8590aa52f0c4",
       "jobId": 40886904,
@@ -3620,335 +3958,19 @@
       "sentAt": 1798264224,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "cd5730aa-b728-408f-a51c-43af6a7ae452",
-      "jobId": 599982,
-      "source": "truelancer",
-      "sourceKey": "tl:599982",
-      "jobTitle": "Quickbooks and Xero book keeper for a long term role",
-      "jobUrl": "https://www.truelancer.com/freelance-project/quickbooks-and-xero-book-keeper-for-a-long-term-role-599982",
-      "budgetLabel": "₹20,000 INR",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264223,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "167ff35f-912d-4449-881d-efe1a99add82",
-      "jobId": 597174,
-      "source": "truelancer",
-      "sourceKey": "tl:597174",
-      "jobTitle": "Im seeking a finance professional with accounting expertise for a France based client",
-      "jobUrl": "https://www.truelancer.com/freelance-project/im-seeking-a-finance-professional-with-accounting-expertise-for-a-france-based-client-597174",
-      "budgetLabel": "$5 USD/hr",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264222,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e92324f3-7c5f-4b00-951b-ed264dce71b0",
-      "jobId": 595964,
-      "source": "truelancer",
-      "sourceKey": "tl:595964",
-      "jobTitle": "I need a freelancer who can convert 30 35 Pdfs and web data extraction",
-      "jobUrl": "https://www.truelancer.com/freelance-project/i-need-a-freelancer-who-can-convert-30-35-pdfs-and-web-data-extraction-595964",
-      "budgetLabel": "₹1,000 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798264221,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e545022a-1af1-4f56-8e2b-83ff5cc3cb4d",
-      "jobId": 679049104,
-      "source": "workable",
-      "sourceKey": "wk:679049104",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/2pkCWH4yGxYg6WPhsc1Gv5/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ternopil-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264093,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "34ef71ea-acd3-4669-9ec6-0dd63a23c213",
-      "jobId": 285763363,
-      "source": "workable",
-      "sourceKey": "wk:285763363",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/4Pkx96crVW7erv7Etu8pVe/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ivano-frankivsk-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264091,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "f1531a6c-ac61-405a-bfd6-f1967d6ae3ab",
-      "jobId": 422676641,
-      "source": "workable",
-      "sourceKey": "wk:422676641",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/2AabRXMsuXLmThuBoexCDF/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-lviv-oblast-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264090,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4b393129-ddd2-48e2-a3d9-2d97c168cf53",
-      "jobId": 592478573,
-      "source": "workable",
-      "sourceKey": "wk:592478573",
-      "jobTitle": "1289 | Data Entry Specialist - Day shift - 14:00-22:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/qMhxdUEL6yA4gKGAPNnhuC/remote-1289-%7C-data-entry-specialist---day-shift---14%3A00-22%3A00-in-ukraine-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264089,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fc92d2de-8978-4718-9232-329a0773d769",
-      "jobId": 813429838,
-      "source": "weworkremotely",
-      "sourceKey": "wwr:813429838",
-      "jobTitle": "Data Entry Clerk — FAIRWEATHER GROUP CANADA",
-      "jobUrl": "https://weworkremotely.com/remote-jobs/fairweather-group-canada-data-entry-clerk",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264088,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "289120f2-55e1-4423-9515-50f03be36c3e",
-      "jobId": 40879784,
-      "source": "freelancer",
-      "sourceKey": "40879784",
-      "jobTitle": "TikTok Hashtag Data Scraper",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/TikTok-Hashtag-Data-Scraper",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Scraping",
-        "Python",
-        "Data Mining",
-        "web scraping",
-        "data scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264086,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ffbd75b9-1fa3-4ce5-a08c-5a8a5ee3551e",
-      "jobId": 40879685,
-      "source": "freelancer",
-      "sourceKey": "40879685",
-      "jobTitle": "Drive Organic B2B Leads India for School ERP software",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Drive-Organic-Leads-India-for",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264085,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9a831391-ebf7-4033-9296-7c621ef428ac",
-      "jobId": 20201915,
-      "source": "workable",
-      "sourceKey": "wk:20201915",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/cZu1ANYjbCHRBF2GLLEDy8/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-chernivtsi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264084,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "40f2e428-fbe3-4e49-83e4-b022206c76f6",
-      "jobId": 267115710,
-      "source": "workable",
-      "sourceKey": "wk:267115710",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/bePAkCyoXo9urJcUxQqbsK/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-khmelnytskyi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264082,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "8fd2b823-08e4-4770-a214-de8da257c8ab",
-      "jobId": 778708999,
-      "source": "workable",
-      "sourceKey": "wk:778708999",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/jhnqRheV3eHTq1jCAknVrX/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ternopil-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264081,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0e4146b4-5c46-4cee-8941-958ab4367762",
-      "jobId": 197854800,
-      "source": "workable",
-      "sourceKey": "wk:197854800",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/aZ5SgiefWBMFNP82kCCZ4r/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ivano-frankivsk-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264080,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "b4efb363-1f30-4331-8a7a-db18e82f9a9a",
-      "jobId": 795362867,
-      "source": "workable",
-      "sourceKey": "wk:795362867",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/gzQCdoDXbDG8nz45qR82eX/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-lviv-oblast-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264078,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6432a200-4b02-48f8-a3b5-38976dc94c35",
-      "jobId": 356298927,
-      "source": "workable",
-      "sourceKey": "wk:356298927",
-      "jobTitle": "1266 | Data Entry Specialist no experience - Night shift - 22:00-6:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/xzQbUVdE34uhYkV7p1RVZ7/remote-1266-%7C-data-entry-specialist-no-experience---night-shift---22%3A00-6%3A00-in-ukraine-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264077,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d83a5915-7e3a-493e-97dc-078b338b489b",
-      "jobId": 388228725,
-      "source": "workable",
-      "sourceKey": "wk:388228725",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/x66gFizB3bUpzs9kYuhMM5/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-khmelnytskyi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264076,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c65a566c-1583-459e-b13f-559d365407b8",
-      "jobId": 710511979,
-      "source": "workable",
-      "sourceKey": "wk:710511979",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/1tiGBvLdgbdaU5C9J1m7V9/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-chernivtsi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264075,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9aaa6051-7137-4c14-9120-666e66ea9e92",
-      "jobId": 259142308,
-      "source": "workable",
-      "sourceKey": "wk:259142308",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/ebQrJq6G8CCSDbLZzBEX5Y/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ivano-frankivsk-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264073,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0569393f-d89b-4818-b3a9-24c396a59de4",
-      "jobId": 494088008,
-      "source": "workable",
-      "sourceKey": "wk:494088008",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/whBwsgoshXHrHQRA63vbyk/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ternopil-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264072,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "2385b9e7-c9b9-4193-bc4d-0d6781fe5bf6",
+      "timestamp": 1798474992,
+      "source": "auto",
+      "fetchedCount": 2275,
+      "matchedCount": 445,
+      "newMatchesCount": 213,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "8b8a9d1c-5f45-4ff7-a4d3-c716f909494c",
       "timestamp": 1798474916,
@@ -4936,16 +4958,6 @@
       "fetchedCount": 2256,
       "matchedCount": 195,
       "newMatchesCount": 76,
-      "sentCount": 50,
-      "status": "ok"
-    },
-    {
-      "id": "1d4ad41a-c6b5-4e58-bbc8-98b4cbfbb13f",
-      "timestamp": 1798263892,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 195,
-      "newMatchesCount": 126,
       "sentCount": 50,
       "status": "ok"
     }
