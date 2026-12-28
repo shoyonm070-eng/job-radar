@@ -465,7 +465,11 @@
     40886788,
     40886794,
     40886671,
-    40886819
+    40886819,
+    40886831,
+    40886845,
+    40886850,
+    40886861
   ],
   "sentTruelancerIds": [
     655222,
@@ -597,6 +601,74 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "caac1bea-eadf-474f-aa72-df74c981c4b8",
+      "jobId": 40886861,
+      "source": "freelancer",
+      "sourceKey": "40886861",
+      "jobTitle": "Google & Meta Lead Generation Ads -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Meta-Lead-Generation-Ads",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798457073,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4094d702-c183-447e-9248-505e5d06b2ee",
+      "jobId": 40886850,
+      "source": "freelancer",
+      "sourceKey": "40886850",
+      "jobTitle": "Drive SaaS Paid Customer Growth",
+      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Customer-Growth",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798457072,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b51f0c74-6404-4789-b66c-a7de1c4815b9",
+      "jobId": 40886845,
+      "source": "freelancer",
+      "sourceKey": "40886845",
+      "jobTitle": "Grow B2B Leather Sales in united states",
+      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Grow-Leather-Sales-united-states",
+      "budgetLabel": "₹5,000–₹6,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798457071,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9e066741-e66d-4bd4-a1e1-f2d898629f7a",
+      "jobId": 40886831,
+      "source": "freelancer",
+      "sourceKey": "40886831",
+      "jobTitle": "Email search and otreach for web scraping business",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Email-search-otreach-for-web",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Mining",
+        "Lead Generation",
+        "web scraping",
+        "scraping",
+        "data mining"
+      ],
+      "sentAt": 1798457070,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "d151658f-c374-4ad2-9d84-c051f6263d65",
       "jobId": 40886819,
@@ -3840,73 +3912,19 @@
       "sentAt": 1798263877,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "46158482-2436-4b7b-b578-71286ffbdec6",
-      "jobId": 40883217,
-      "source": "freelancer",
-      "sourceKey": "40883217",
-      "jobTitle": "Commission Sales Agent for Software",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Commission-Sales-Agent-for-Software",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263876,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a93cf728-8b5c-4e71-b46b-b80c1d190b95",
-      "jobId": 40883108,
-      "source": "freelancer",
-      "sourceKey": "40883108",
-      "jobTitle": "Travel Packages Lead Generation Website",
-      "jobUrl": "https://www.freelancer.com/projects/web-design/Travel-Packages-Lead-Generation-Website",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263875,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "cd2c05e7-c522-4148-b377-3adf8eb5c92f",
-      "jobId": 40883045,
-      "source": "freelancer",
-      "sourceKey": "40883045",
-      "jobTitle": "WordPress Lead Generation Website",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/WordPress-Lead-Generation-Website",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263873,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "08880dca-4771-4b1e-8a85-8230ec8290f2",
-      "jobId": 40883037,
-      "source": "freelancer",
-      "sourceKey": "40883037",
-      "jobTitle": "Premium Solar Website & Lead Platform -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/web-development/Premium-Solar-Website-Lead-Platform",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263872,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3a846d62-b8f9-46a1-b2ba-0cb735cb21c4",
+      "timestamp": 1798457074,
+      "source": "auto",
+      "fetchedCount": 2168,
+      "matchedCount": 198,
+      "newMatchesCount": 4,
+      "sentCount": 4,
+      "status": "ok"
+    },
     {
       "id": "8722f419-ded0-4854-901e-f0476c3c971e",
       "timestamp": 1798454123,
@@ -4895,16 +4913,6 @@
       "matchedCount": 99,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "36463257-d930-4e96-bc44-b884c655a758",
-      "timestamp": 1798085360,
-      "source": "auto",
-      "fetchedCount": 369,
-      "matchedCount": 100,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
