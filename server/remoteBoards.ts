@@ -18,8 +18,10 @@ import type { DeliveryRecord, JobFilters, JobSource, MatchedJob } from '../src/t
 import {
   SOURCE_PREFIX,
   hasExcludedKeyword,
+  hasIrrelevantRoleNoise,
+  isStrictTargetJobMatch,
   isUpworkUrl,
-  matchIncludeKeywords,
+  isWithinMaxAge,
   matchSkillInTitle,
   normalizeForMatch,
   stableNumericId,
@@ -1109,25 +1111,27 @@ export async function fetchAndMatchRemoteBoardJobs(
   const jobs: MatchedJob[] = [];
 
   for (const item of rawItems) {
+    // ৭ দিনের আগের কোনো জব নেওয়া হবে না
+    if (!isWithinMaxAge(item.submittedAt)) continue;
+
     const fullHay = normalizeForMatch(`${item.title}\n${item.description}`);
     if (hasExcludedKeyword(fullHay, filters.excludeKeywords)) continue;
+    if (hasIrrelevantRoleNoise(item.title, item.description)) continue;
 
-    // রিমোট জব বোর্ডে শুধু জব টাইটেলেই কঠোরভাবে স্কিল ও কিওয়ার্ড মিলানো হয়,
-    // যাতে কাস্টমার সার্ভিস / ভিডিও এডিটর / সেলস টাইপের অপ্রাসঙ্গিক জব বাদ পড়ে।
-    const normTitle = normalizeForMatch(item.title);
-    const matchedKeywords =
-      filters.includeKeywords.length > 0
-        ? matchIncludeKeywords(normTitle, filters.includeKeywords)
-        : [];
+    // রিমোট জব বোর্ডে শুধু জব টাইটেলেই কঠোরভাবে নিশ ও কিওয়ার্ড মিলানো হয়,
+    // যাতে সফটওয়্যার ইঞ্জিনিয়ার / সেলস / কাস্টমার সার্ভিস টাইপের অপ্রাসঙ্গিক জব বাদ পড়ে।
+    const nicheMatch = isStrictTargetJobMatch(
+      item.title,
+      item.description,
+      filters.includeKeywords,
+      { titleOnly: true },
+    );
+    if (!nicheMatch.matched) continue;
+
+    const matchedKeywords = nicheMatch.matchedKeywords;
     const matchedSkills = filters.skills
       .filter((sk) => matchSkillInTitle(item.title, sk.name))
       .map((sk) => sk.name);
-
-    if (filters.includeKeywords.length > 0) {
-      if (matchedKeywords.length === 0) continue;
-    } else if (filters.skills.length > 0 && matchedSkills.length < Math.max(1, filters.minMatchedSkills)) {
-      continue;
-    }
 
     bySource[item.source].matched += 1;
 
