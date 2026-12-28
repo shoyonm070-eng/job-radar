@@ -802,7 +802,20 @@
     657062,
     657290,
     658607,
-    658610
+    658610,
+    632216,
+    637564,
+    638355,
+    638909,
+    642631,
+    643348,
+    643976,
+    644014,
+    644531,
+    644580,
+    644653,
+    644814,
+    644821
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -846,6 +859,215 @@
     "wk:138115769"
   ],
   "deliveryHistory": [
+    {
+      "id": "99ea528d-0c4a-407d-9c8d-dd3db0589e8e",
+      "jobId": 644821,
+      "source": "truelancer",
+      "sourceKey": "tl:644821",
+      "jobTitle": "B2B Sales Researcher for Maritime & Biobased Coatings Summits",
+      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-sales-researcher-for-maritime-biobased-coatings-summits-644821",
+      "budgetLabel": "₹3,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798476186,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "558c2d2e-65a3-4013-ab29-48be440205b2",
+      "jobId": 644814,
+      "source": "truelancer",
+      "sourceKey": "tl:644814",
+      "jobTitle": "Expert Level Advanced Python Online Assessment",
+      "jobUrl": "https://www.truelancer.com/freelance-project/expert-level-advanced-python-online-assessment-644814",
+      "budgetLabel": "$3 USD/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798476185,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "65fcce9f-716c-47a8-a0bc-70e8edf9084c",
+      "jobId": 644653,
+      "source": "truelancer",
+      "sourceKey": "tl:644653",
+      "jobTitle": "Telecaller for B2B Lead Generation in Agriculture & Plastic",
+      "jobUrl": "https://www.truelancer.com/freelance-project/telecaller-for-b2b-lead-generation-in-agriculture-plastic-644653",
+      "budgetLabel": "₹100 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798476183,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fc1c6b8f-1f08-4c6a-9345-ca8a6ce1bec5",
+      "jobId": 644580,
+      "source": "truelancer",
+      "sourceKey": "tl:644580",
+      "jobTitle": "B2B Lead Generation and CRM Automation for Industrial Sector",
+      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-lead-generation-and-crm-automation-for-industrial-sector-644580",
+      "budgetLabel": "₹12,000 INR",
+      "matchedSkills": [
+        "Automation",
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798476182,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "391a42b5-ea99-4e87-b478-59a58ef81559",
+      "jobId": 644531,
+      "source": "truelancer",
+      "sourceKey": "tl:644531",
+      "jobTitle": "To scan notebooks with production recipes into a digital format and upload to ERP software",
+      "jobUrl": "https://www.truelancer.com/freelance-project/to-scan-notebooks-with-production-recipes-into-a-digital-format-and-upload-to-erp-software-644531",
+      "budgetLabel": "₹30,000 INR",
+      "matchedSkills": [
+        "Python",
+        "data extraction"
+      ],
+      "sentAt": 1798476181,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4e7deac0-09bb-4c2e-b490-dfe22872d965",
+      "jobId": 644014,
+      "source": "truelancer",
+      "sourceKey": "tl:644014",
+      "jobTitle": "Fast Automated Booking Software for Telangana Sand Portal",
+      "jobUrl": "https://www.truelancer.com/freelance-project/fast-automated-booking-software-for-telangana-sand-portal-644014",
+      "budgetLabel": "₹30,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798476180,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "bccf5bd7-066d-4a67-852f-8f2cf8a7f45a",
+      "jobId": 643976,
+      "source": "truelancer",
+      "sourceKey": "tl:643976",
+      "jobTitle": "GoHighLevel + n8n + OpenRouter Automation Integrator Needed AI Marketing Agency Backend Stabilizatio",
+      "jobUrl": "https://www.truelancer.com/freelance-project/gohighlevel-n8n-openrouter-automation-integrator-needed-ai-marketing-agency-backend-stabilizatio-643976",
+      "budgetLabel": "$700 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798476179,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ac70f870-ec25-4f5e-8d17-822556a5691b",
+      "jobId": 643348,
+      "source": "truelancer",
+      "sourceKey": "tl:643348",
+      "jobTitle": "Lead Generation and B2B Prospect Conversion Expert",
+      "jobUrl": "https://www.truelancer.com/freelance-project/lead-generation-and-b2b-prospect-conversion-expert-643348",
+      "budgetLabel": "₹150 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798476178,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "944c2a9e-9678-4476-b208-0f87de3b835d",
+      "jobId": 642631,
+      "source": "truelancer",
+      "sourceKey": "tl:642631",
+      "jobTitle": "VICIdial and Amazon Polly TTS Integration Setup",
+      "jobUrl": "https://www.truelancer.com/freelance-project/vicidial-and-amazon-polly-tts-integration-setup-642631",
+      "budgetLabel": "₹5,000 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798476177,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "16ae61c0-377b-4c8e-ad7a-a903f0cec975",
+      "jobId": 638909,
+      "source": "truelancer",
+      "sourceKey": "tl:638909",
+      "jobTitle": "Python Developer for SaaS Platform Fix & Deployment",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-developer-for-saas-platform-fix-deployment-638909",
+      "budgetLabel": "$500 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798476175,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ddf068ca-612e-44e7-bb27-a6352603788d",
+      "jobId": 638355,
+      "source": "truelancer",
+      "sourceKey": "tl:638355",
+      "jobTitle": "Lead Generation and Email Outreach Assistant",
+      "jobUrl": "https://www.truelancer.com/freelance-project/lead-generation-and-email-outreach-assistant-638355",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "data entry",
+        "lead generation"
+      ],
+      "sentAt": 1798476174,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "aaf5efc9-1de1-45cf-b541-7cdbfa03c4f6",
+      "jobId": 637564,
+      "source": "truelancer",
+      "sourceKey": "tl:637564",
+      "jobTitle": "Virtual Assistant & Data Operator for Business Research",
+      "jobUrl": "https://www.truelancer.com/freelance-project/virtual-assistant-data-operator-for-business-research-637564",
+      "budgetLabel": "₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798476173,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b4500783-6aa5-4533-8337-19cf6ecc38e3",
+      "jobId": 632216,
+      "source": "truelancer",
+      "sourceKey": "tl:632216",
+      "jobTitle": "Python Developer for AI Automation in Finance Controlling",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-developer-for-ai-automation-in-finance-controlling-632216",
+      "budgetLabel": "₹25,000 INR",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798476172,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "757aa491-f783-4368-b981-881ff9e5c1bc",
       "jobId": 658610,
@@ -3864,217 +4086,19 @@
       "sentAt": 1798474984,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "47894b0e-194f-40c3-a647-90ec3b2412af",
-      "jobId": 40886318,
-      "source": "freelancer",
-      "sourceKey": "40886318",
-      "jobTitle": "AI Automation Strategy Partner",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-Strategy-Partner",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798474983,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e99436e6-3a51-4739-8843-b2eeed6c1d47",
-      "jobId": 40886305,
-      "source": "freelancer",
-      "sourceKey": "40886305",
-      "jobTitle": "Convert Scanned Images to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-Images-Word",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474982,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7e45640e-fff4-4427-82b9-55e4f26f6b8b",
-      "jobId": 40886307,
-      "source": "freelancer",
-      "sourceKey": "40886307",
-      "jobTitle": "Operations Coordinator for Home Services",
-      "jobUrl": "https://www.freelancer.com/projects/customer-service/Operations-Coordinator-for-Home-Services",
-      "budgetLabel": "$10–$25 AUD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474981,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6113b2a1-371c-4ed7-ab78-f5f2ffb508db",
-      "jobId": 40885954,
-      "source": "freelancer",
-      "sourceKey": "40885954",
-      "jobTitle": "AI Documentation Search Platform",
-      "jobUrl": "https://www.freelancer.com/projects/ai-development/Documentation-Search-Platform",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798474980,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fc4d8833-7734-400c-81cd-e80a5c12b1ba",
-      "jobId": 40886232,
-      "source": "freelancer",
-      "sourceKey": "40886232",
-      "jobTitle": "Commission Sales Rep for Video Clients",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Sales-Rep-for-Video-40886232",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474978,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e47837d3-1631-46b1-8571-6d8cd0209b12",
-      "jobId": 40886225,
-      "source": "freelancer",
-      "sourceKey": "40886225",
-      "jobTitle": "URGENT Immediate Start — Sales Representatives Wanted — Earn ¥20,000 Per AI Music Video Sold",
-      "jobUrl": "https://www.freelancer.com/projects/sales/URGENT-Immediate-Start-Sales",
-      "budgetLabel": "$124–$125 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474975,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "02bdedd6-01f3-46fa-a672-06c24a882a8e",
-      "jobId": 40882639,
-      "source": "freelancer",
-      "sourceKey": "40882639",
-      "jobTitle": "Edit DevOps Tutorial Videos",
-      "jobUrl": "https://www.freelancer.com/projects/devops/Edit-DevOps-Tutorial-Videos",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798474974,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "730f9f1f-df1f-4263-a5e4-023b730dfdf9",
-      "jobId": 40879921,
-      "source": "freelancer",
-      "sourceKey": "40879921",
-      "jobTitle": "US Freight Dispatch Cold Callers - $20 per Signed Carrier (Commission Only)",
-      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Freight-Dispatch-Cold-Callers-per-40879921",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474973,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "81ff6192-422c-46f0-9304-eb717e5968b9",
-      "jobId": 40886191,
-      "source": "freelancer",
-      "sourceKey": "40886191",
-      "jobTitle": "Adult Talent Research & Lead Gen",
-      "jobUrl": "https://www.freelancer.com/projects/social-media-marketing/Adult-Promotional-Talent-Research",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474972,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "00debd14-2c2d-44db-bab2-7a8518ae01d9",
-      "jobId": 40886151,
-      "source": "freelancer",
-      "sourceKey": "40886151",
-      "jobTitle": "Find Email Newsletter Affiliate Partners",
-      "jobUrl": "https://www.freelancer.com/projects/affiliate-marketing/Find-Email-Newsletter-Affiliate-Partners",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474971,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "3ad5ab70-6158-4e8b-9328-a5c944f9741f",
-      "jobId": 40886149,
-      "source": "freelancer",
-      "sourceKey": "40886149",
-      "jobTitle": "Options Trading Bot Development",
-      "jobUrl": "https://www.freelancer.com/projects/api-developmet/Options-Trading-Bot-Development",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "web scraping",
-        "python web scraping",
-        "python automation"
-      ],
-      "sentAt": 1798474970,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e83d4f9b-bc96-4d44-b9a5-2e017cdc38d4",
-      "jobId": 40886140,
-      "source": "freelancer",
-      "sourceKey": "40886140",
-      "jobTitle": "HNI Investor Acquisition for Unlisted NCDs",
-      "jobUrl": "https://www.freelancer.com/projects/sales/HNI-Investor-Acquisition-for-Unlisted",
-      "budgetLabel": "₹250,000–₹500,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474968,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e911fb7b-7178-41e1-8e1f-90f9c3195e8d",
-      "jobId": 40886123,
-      "source": "freelancer",
-      "sourceKey": "40886123",
-      "jobTitle": "Mental Health Program Sales Agent",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Mental-Health-Program-Sales-Agent",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474967,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "aede66cd-d00e-44b7-a56f-a753ef8c4a6e",
+      "timestamp": 1798476187,
+      "source": "auto",
+      "fetchedCount": 2273,
+      "matchedCount": 444,
+      "newMatchesCount": 13,
+      "sentCount": 13,
+      "status": "ok"
+    },
     {
       "id": "af801ae4-7650-4b6e-8de7-d85ba737d4a4",
       "timestamp": 1798476083,
@@ -5063,16 +5087,6 @@
       "matchedCount": 183,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "fa4f87b4-4615-4266-8f90-4dd08b407977",
-      "timestamp": 1798269078,
-      "source": "auto",
-      "fetchedCount": 2234,
-      "matchedCount": 198,
-      "newMatchesCount": 3,
-      "sentCount": 3,
       "status": "ok"
     }
   ]
