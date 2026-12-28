@@ -449,7 +449,8 @@
     40886126,
     40886138,
     40886144,
-    40886230
+    40886230,
+    40886372
   ],
   "sentTruelancerIds": [
     655222,
@@ -537,7 +538,8 @@
     593601,
     670379,
     670704,
-    592821
+    592821,
+    670766
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -580,6 +582,39 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "becc59e5-404a-4fb0-9e17-83f6fb64256d",
+      "jobId": 40886372,
+      "source": "freelancer",
+      "sourceKey": "40886372",
+      "jobTitle": "Data Entry From PDF Files",
+      "jobUrl": "https://www.freelancer.com/projects/pdf/Data-Entry-From-PDF-Files",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry",
+        "extract"
+      ],
+      "sentAt": 1798435916,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "125c0858-07ac-4b87-b614-459f17fc1710",
+      "jobId": 670766,
+      "source": "truelancer",
+      "sourceKey": "tl:670766",
+      "jobTitle": "Accurate Data Entry and Management Specialist",
+      "jobUrl": "https://www.truelancer.com/freelance-project/accurate-data-entry-and-management-specialist-670766",
+      "budgetLabel": "₹800 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798435915,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ba1ebfb3-b560-402c-b6ed-1d421662e7c8",
       "jobId": 40886230,
@@ -3853,45 +3888,19 @@
       "sentAt": 1798263853,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "368f5276-44d9-4cf8-9fd2-fc2a7c4cf9ed",
-      "jobId": 40882172,
-      "source": "freelancer",
-      "sourceKey": "40882172",
-      "jobTitle": "Data Entry and Copywriting Support",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882172",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263852,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "b1faccc1-f048-486c-aebb-b59062a86e4d",
-      "jobId": 40882151,
-      "source": "freelancer",
-      "sourceKey": "40882151",
-      "jobTitle": "Extract Website Contact Details",
-      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Website-Contact-Details",
-      "budgetLabel": "$10–$100 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Extraction",
-        "Python",
-        "Data Mining",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798263850,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "af6812fa-77b1-45d5-b8c0-04f7dc029cc3",
+      "timestamp": 1798435917,
+      "source": "auto",
+      "fetchedCount": 2198,
+      "matchedCount": 219,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "4100707b-ce6a-42b8-8218-4202d1c878cd",
       "timestamp": 1798431772,
@@ -4875,16 +4884,6 @@
     {
       "id": "cc37efa9-a8d9-46f2-8821-7bced3b13867",
       "timestamp": 1798084765,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "964a047c-ce9a-459c-a137-72bfdf2eda4f",
-      "timestamp": 1798084634,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
