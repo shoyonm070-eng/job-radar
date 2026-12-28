@@ -670,7 +670,8 @@
     40881838,
     40882583,
     40878068,
-    40878225
+    40878225,
+    40887371
   ],
   "sentTruelancerIds": [
     655222,
@@ -860,6 +861,23 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "b653d230-b6f3-4e88-8521-420026e945e0",
+      "jobId": 40887371,
+      "source": "freelancer",
+      "sourceKey": "40887371",
+      "jobTitle": "Bybit Trader Affiliate Outreach Partner",
+      "jobUrl": "https://www.freelancer.com/projects/affiliate-marketing/Bybit-Trader-Affiliate-Outreach-Partner",
+      "budgetLabel": "$1,500–$3,000 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "copy paste",
+        "data entry"
+      ],
+      "sentAt": 1798482060,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "dd7474fe-032b-4435-83cd-8413c780211d",
       "jobId": 30302871,
@@ -4072,25 +4090,19 @@
       "sentAt": 1798474986,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "08b28b0f-8a99-460d-b4fa-d86ccb1a3554",
-      "jobId": 40886358,
-      "source": "freelancer",
-      "sourceKey": "40886358",
-      "jobTitle": "Workbook-Wide Excel Date Validation",
-      "jobUrl": "https://www.freelancer.com/projects/excel-vba/Workbook-Wide-Excel-Date-Validation",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474985,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9c020f2a-6fa7-4396-881c-c4f6bb8ed5da",
+      "timestamp": 1798482060,
+      "source": "auto",
+      "fetchedCount": 2282,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "8c1cdd32-1ea7-479f-b8f7-f42edc8bab68",
       "timestamp": 1798481924,
@@ -5079,16 +5091,6 @@
       "matchedCount": 226,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "859d4ada-84a0-4fa0-afb3-381923519782",
-      "timestamp": 1798371610,
-      "source": "auto",
-      "fetchedCount": 2222,
-      "matchedCount": 226,
-      "newMatchesCount": 3,
-      "sentCount": 3,
       "status": "ok"
     }
   ]
