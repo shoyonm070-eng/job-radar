@@ -472,7 +472,9 @@
     40886861,
     40886909,
     40886920,
-    40886992
+    40886992,
+    40887033,
+    40887018
   ],
   "sentTruelancerIds": [
     655222,
@@ -604,6 +606,38 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "c8577a99-807a-4e69-9709-dcb90a88997c",
+      "jobId": 40887018,
+      "source": "freelancer",
+      "sourceKey": "40887018",
+      "jobTitle": "Data entry  - 28/12/2026 08:28 EST",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Data-entry-EST-40887018",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798466844,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0a086be5-2115-4719-ac55-dbaaf9241261",
+      "jobId": 40887033,
+      "source": "freelancer",
+      "sourceKey": "40887033",
+      "jobTitle": "Forex Lead Generation Campaign Setup",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Forex-Lead-Generation-Campaign-Setup",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798466843,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7919fb7e-a99e-450f-82ae-075530a9fd79",
       "jobId": 40886992,
@@ -3882,41 +3916,19 @@
       "sentAt": 1798263884,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "96be39af-7f37-4a45-ad30-bc380c79ee8e",
-      "jobId": 40883295,
-      "source": "freelancer",
-      "sourceKey": "40883295",
-      "jobTitle": "Cold Calling Startup Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Cold-Calling-Startup-Lead-Generation",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263882,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "32357c91-4b24-4d68-b70c-c198458c588e",
-      "jobId": 40883269,
-      "source": "freelancer",
-      "sourceKey": "40883269",
-      "jobTitle": "Rank and Rent Website SEO Specialist Needed/experience selling leads a Plus",
-      "jobUrl": "https://www.freelancer.com/projects/keyword-research/Rank-Rent-Website-SEO-Specialist",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263881,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "289b86a0-11ea-411c-81d9-e77e1ff1020a",
+      "timestamp": 1798466845,
+      "source": "auto",
+      "fetchedCount": 2178,
+      "matchedCount": 191,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "542848ce-a534-45f2-af2a-7b9ce07836b2",
       "timestamp": 1798463061,
@@ -4905,16 +4917,6 @@
       "matchedCount": 99,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3b8ed6ee-65b2-45cf-a60f-9febba84c446",
-      "timestamp": 1798085738,
-      "source": "auto",
-      "fetchedCount": 367,
-      "matchedCount": 99,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
