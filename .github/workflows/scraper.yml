@@ -2,7 +2,10 @@ name: Multi-Site Job Radar (24/7)
 
 on:
   schedule:
+    # GitHub-এর নিজস্ব ফ্রি cron সর্বনিম্ন প্রতি ৫ মিনিট সাপোর্ট করে (বাস্তবে ৩০–৫৫ মিনিট দেরি হতে পারে)।
+    # ঘড়ির কাঁটা ধরে ঠিক প্রতি ৩ মিনিটে চালাতে cron-job.org দিয়ে নিচের workflow_dispatch ট্রিগার করুন।
     - cron: '*/5 * * * *'
+  # cron-job.org (প্রতি ৩ মিনিট) এবং ম্যানুয়াল টেস্টের জন্য
   workflow_dispatch:
 
 permissions:
@@ -33,7 +36,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MAX_SEND_PER_CYCLE: '10'
+          MAX_SEND_PER_CYCLE: '20'
         run: npm run scraper:once
 
       - name: Save sent job IDs (prevent duplicates)
