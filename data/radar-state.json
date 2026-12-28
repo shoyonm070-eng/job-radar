@@ -610,7 +610,27 @@
     40884958,
     40884961,
     40884980,
-    40884973
+    40884973,
+    40883863,
+    40883880,
+    40883931,
+    40883982,
+    40884009,
+    40884067,
+    40884104,
+    40884138,
+    40884154,
+    40884187,
+    40884192,
+    40884209,
+    40884210,
+    40884271,
+    40884307,
+    40884374,
+    40884405,
+    40884421,
+    40884444,
+    40884472
   ],
   "sentTruelancerIds": [
     655222,
@@ -746,6 +766,323 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "c4d9a5ba-2ad6-4754-b8ab-ace213ecf5ff",
+      "jobId": 40884472,
+      "source": "freelancer",
+      "sourceKey": "40884472",
+      "jobTitle": "Convert Scanned PDF to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40884472",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475622,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c236920c-e19e-485a-a410-1737cd10e41e",
+      "jobId": 40884444,
+      "source": "freelancer",
+      "sourceKey": "40884444",
+      "jobTitle": "Contractor Partnership & Onboarding Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/project-management/Contractor-Partnership-Onboarding",
+      "budgetLabel": "$10–$20 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475621,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "696da126-69bf-46c9-b4e6-52537fcba2b1",
+      "jobId": 40884421,
+      "source": "freelancer",
+      "sourceKey": "40884421",
+      "jobTitle": "Create PDF From Scanned Notes",
+      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Create-PDF-From-Scanned-Notes",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475620,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "edd02e40-00ef-4646-a8bf-b2e2654476cf",
+      "jobId": 40884405,
+      "source": "freelancer",
+      "sourceKey": "40884405",
+      "jobTitle": "PLC Based Liquid Asphalt (Bitumen) Tank & Valve Control Software",
+      "jobUrl": "https://www.freelancer.com/projects/automation/PLC-Based-Liquid-Asphalt-Bitumen",
+      "budgetLabel": "$10,000–$20,000 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475618,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c4365aa7-dddb-441e-8233-a751e5ca31b7",
+      "jobId": 40884374,
+      "source": "freelancer",
+      "sourceKey": "40884374",
+      "jobTitle": "Integrated Business Management systems excel/google sheets based for civil contractors business in Kolkata",
+      "jobUrl": "https://www.freelancer.com/projects/mobile-app-development/Integrated-Business-Management-systems",
+      "budgetLabel": "₹100–₹1,000 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475617,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f89ef7d1-da08-47a7-8ade-cf5aaff452b5",
+      "jobId": 40884307,
+      "source": "freelancer",
+      "sourceKey": "40884307",
+      "jobTitle": "Convert PDF Tables and Forms",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Tables-Forms",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475616,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3f827114-7fe2-479a-aee4-0f680428a105",
+      "jobId": 40884271,
+      "source": "freelancer",
+      "sourceKey": "40884271",
+      "jobTitle": "B2B Broker for Luxury Platform Sale",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Broker-for-Luxury-Platform-Sale",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475615,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "200ffd66-b6f2-482b-ad7f-9b50418cba5b",
+      "jobId": 40884210,
+      "source": "freelancer",
+      "sourceKey": "40884210",
+      "jobTitle": "US B2B Cold Caller for AI Leads",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Leads-40884210",
+      "budgetLabel": "$750–$1,500 AUD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475614,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "22481c77-cf90-40db-a1f1-26a42a96dc23",
+      "jobId": 40884209,
+      "source": "freelancer",
+      "sourceKey": "40884209",
+      "jobTitle": "Luxury Real Estate WordPress Website",
+      "jobUrl": "https://www.freelancer.com/projects/web-design/Luxury-Real-Estate-WordPress-Website",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475612,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c2f0b5d9-5796-49a0-9e85-539cb3b58f66",
+      "jobId": 40884192,
+      "source": "freelancer",
+      "sourceKey": "40884192",
+      "jobTitle": "Contractor Partnership & Onboarding Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Contractor-Partnership-Onboarding",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475611,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a93278ec-9a77-4fd5-b753-e985bf678135",
+      "jobId": 40884187,
+      "source": "freelancer",
+      "sourceKey": "40884187",
+      "jobTitle": "Enter 100+ Google Form Responses",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Google-Form-Responses",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475610,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cba6c9fa-a28a-4a82-a985-50c09a112346",
+      "jobId": 40884154,
+      "source": "freelancer",
+      "sourceKey": "40884154",
+      "jobTitle": "Authorized Vehicle Records Investigation",
+      "jobUrl": "https://www.freelancer.com/projects/research/Authorized-Vehicle-Records-Investigation",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475609,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "22ba71d6-8d5a-4289-bffc-2e2706c1b1fa",
+      "jobId": 40884138,
+      "source": "freelancer",
+      "sourceKey": "40884138",
+      "jobTitle": "Clean and Consolidate Excel Data",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Clean-Consolidate-Excel-Data",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475608,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "61efdd37-204d-42fe-a5e7-d4dae98d5aa1",
+      "jobId": 40884104,
+      "source": "freelancer",
+      "sourceKey": "40884104",
+      "jobTitle": "Indeed Job Posting Support",
+      "jobUrl": "https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Support-40884104",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475606,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d2c9c569-4e5a-4b15-a98f-cf0bb8e125f8",
+      "jobId": 40884067,
+      "source": "freelancer",
+      "sourceKey": "40884067",
+      "jobTitle": "Convert English PDFs to Word",
+      "jobUrl": "https://www.freelancer.com/projects/indesign/Convert-English-PDFs-Word",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475605,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "eda2a9e7-baa2-450b-ae39-865c96ca5524",
+      "jobId": 40884009,
+      "source": "freelancer",
+      "sourceKey": "40884009",
+      "jobTitle": "Fix Python Desktop Script",
+      "jobUrl": "https://www.freelancer.com/projects/debugging/Fix-Python-Desktop-Script",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475604,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "98ae7d0b-8b5e-4342-8f7a-05153b8322b6",
+      "jobId": 40883982,
+      "source": "freelancer",
+      "sourceKey": "40883982",
+      "jobTitle": "Motorized MK7 Iron Man Suit",
+      "jobUrl": "https://www.freelancer.com/projects/robotics/Motorized-Iron-Man-Suit",
+      "budgetLabel": "$10–$100,000 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475603,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "75f0ef4d-ef2c-4adb-bbdd-9d6b33ce26cc",
+      "jobId": 40883931,
+      "source": "freelancer",
+      "sourceKey": "40883931",
+      "jobTitle": "General Public Survey Participants Needed",
+      "jobUrl": "https://www.freelancer.com/projects/survey-research/General-Public-Survey-Participants",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475602,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4a074915-3993-4afc-9ac6-8e5915805720",
+      "jobId": 40883880,
+      "source": "freelancer",
+      "sourceKey": "40883880",
+      "jobTitle": "Convert Scanned PDF to Word",
+      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Convert-Scanned-PDF-Word-40883880",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475600,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "51d705bd-e1cf-4798-80bc-6720aa2691c9",
+      "jobId": 40883863,
+      "source": "freelancer",
+      "sourceKey": "40883863",
+      "jobTitle": "Clean Sales Data Power BI Dashboard",
+      "jobUrl": "https://www.freelancer.com/projects/power-bi/Clean-Sales-Data-Power-Dashboard",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475599,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ff44a936-659e-4dff-9c03-971c82ca2ef6",
       "jobId": 40884973,
@@ -3646,348 +3983,19 @@
       "sentAt": 1798388527,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "7dea5baf-90f8-4360-8969-03471b1cd6b1",
-      "jobId": 40885678,
-      "source": "freelancer",
-      "sourceKey": "40885678",
-      "jobTitle": "Automate EMI Payment Monitoring",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-EMI-Payment-Monitoring",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Automation",
-        "Data Entry",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798386818,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2d251a87-f6c5-4e6b-a761-429bb74fb6b8",
-      "jobId": 40885663,
-      "source": "freelancer",
-      "sourceKey": "40885663",
-      "jobTitle": "Freight File Opening and AP Entry",
-      "jobUrl": "https://www.freelancer.com/projects/logistics-shipping/Freight-File-Opening-Entry",
-      "budgetLabel": "$8–$15 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798384740,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ef891b5d-78b8-4120-944c-e3b46ddaf2ad",
-      "jobId": 40885605,
-      "source": "freelancer",
-      "sourceKey": "40885605",
-      "jobTitle": "PDF to word typing and data entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/PDF-word-typing-data-entry-40885605",
-      "budgetLabel": "£250–£750 GBP",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798383124,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "b12be0ac-4493-47dd-866e-71bcffdbf1e3",
-      "jobId": 40883699,
-      "source": "freelancer",
-      "sourceKey": "40883699",
-      "jobTitle": "PDF Data Entry to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/PDF-Data-Entry-Excel-40883699",
-      "budgetLabel": "₹400–₹750 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798383123,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "087fc7a4-e7a7-46e0-ba90-def21a184e8c",
-      "jobId": 40885539,
-      "source": "freelancer",
-      "sourceKey": "40885539",
-      "jobTitle": "Bengaluru FMCG Supermarket Listing Specialist",
-      "jobUrl": "https://www.freelancer.com/projects/retail-sales/Bengaluru-FMCG-Supermarket-Listing",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798378938,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "5a1e1e01-062d-478a-bb30-0e6ea758a8c2",
-      "jobId": 40885504,
-      "source": "freelancer",
-      "sourceKey": "40885504",
-      "jobTitle": "Data Entry Specialist Needed",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Data-Entry-Specialist-Needed-40885504",
-      "budgetLabel": "$250–$750 CAD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798376364,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "760becf5-7006-4488-9853-509c73f50276",
-      "jobId": 40885425,
-      "source": "freelancer",
-      "sourceKey": "40885425",
-      "jobTitle": "Automate Zoom Recording Downloads",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-Zoom-Recording-Downloads",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "Automation",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798371610,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "25c94372-c037-4a32-af2c-1d87456f9705",
-      "jobId": 40885408,
-      "source": "freelancer",
-      "sourceKey": "40885408",
-      "jobTitle": "Freelance Wedding Photography Client Acquisition Specialist -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/photography/Freelance-Wedding-Photography-Client",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798371608,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2351cc8d-955e-48ac-ab66-ebff847ff2f4",
-      "jobId": 40885407,
-      "source": "freelancer",
-      "sourceKey": "40885407",
-      "jobTitle": "Market Research, B2B Customer Acquisition & UK Innovator Founder Business Plan for a SaaS Startup",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Market-Research-Customer-Acquisition",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798371607,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "43c54785-e093-4aa5-911b-9b2883ea63c0",
-      "jobId": 40885379,
-      "source": "freelancer",
-      "sourceKey": "40885379",
-      "jobTitle": "Creating Romanian Company Database -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Scraping",
-        "Data Mining",
-        "Data Entry",
-        "web scraping",
-        "data scraping",
-        "scraping",
-        "data mining"
-      ],
-      "sentAt": 1798369401,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "66fc3af3-88b4-4f71-b4dd-44f0823a0739",
-      "jobId": 592821,
-      "source": "truelancer",
-      "sourceKey": "tl:592821",
-      "jobTitle": "AI Enabled Automation Specialist Excel–Word + GPT Integration",
-      "jobUrl": "https://www.truelancer.com/freelance-project/ai-enabled-automation-specialist-excel-word-gpt-integration-592821",
-      "budgetLabel": "₹8,000 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "Automation",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798367445,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e6769d66-48db-4705-81f9-3bb1e386b3db",
-      "jobId": 40885338,
-      "source": "freelancer",
-      "sourceKey": "40885338",
-      "jobTitle": "Creating Romanian Company Database",
-      "jobUrl": "https://www.freelancer.com/projects/data-collection/Creating-Romanian-Company-Database",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Data Scraping",
-        "Data Entry",
-        "data scraping",
-        "scraping"
-      ],
-      "sentAt": 1798365648,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "cc7a5459-43d6-4f1f-b860-8f331a76e147",
-      "jobId": 40885295,
-      "source": "freelancer",
-      "sourceKey": "40885295",
-      "jobTitle": "Clean Australian Banking Transaction Data",
-      "jobUrl": "https://www.freelancer.com/projects/data-cleansing/Clean-Australian-Banking-Transaction",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798363417,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "da3e0562-8c18-4cc2-a4d4-e079ae8b0d0a",
-      "jobId": 40885285,
-      "source": "freelancer",
-      "sourceKey": "40885285",
-      "jobTitle": "Meta Ads Appointment Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Meta-Ads-Appointment-Lead-Generation",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798363416,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0751e140-f9f0-45aa-b7c1-c5f34f858f25",
-      "jobId": 40885279,
-      "source": "freelancer",
-      "sourceKey": "40885279",
-      "jobTitle": "Typing Project Completion",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Typing-Project-Completion",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798361554,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "e3c8c72d-5ebb-4d4f-963b-512794b1b974",
-      "jobId": 40885111,
-      "source": "freelancer",
-      "sourceKey": "40885111",
-      "jobTitle": "Meta Ads Lead Generation Expert",
-      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40885111",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798356405,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "bc92ad11-e9f6-441c-aa6c-913f97927514",
-      "jobId": 40885072,
-      "source": "freelancer",
-      "sourceKey": "40885072",
-      "jobTitle": "Product Inventory Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Product-Inventory-Data-Entry-40885072",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798352495,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7f2803fb-2828-438b-86ca-b08894d4cb05",
-      "jobId": 40885064,
-      "source": "freelancer",
-      "sourceKey": "40885064",
-      "jobTitle": "Update Product Information Spreadsheet",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Update-Product-Information-Spreadsheet",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798350267,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "86b760e6-fd3b-40fa-a514-640b4e13df1b",
-      "jobId": 40885005,
-      "source": "freelancer",
-      "sourceKey": "40885005",
-      "jobTitle": "Data Entry and Website Copywriting",
-      "jobUrl": "https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40885005",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798347842,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a74784c2-3046-4d23-9ab7-c0a034a686ef",
-      "jobId": 40884939,
-      "source": "freelancer",
-      "sourceKey": "40884939",
-      "jobTitle": "South Korea Survey Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/South-Korea-Survey-Data-Entry",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798341884,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b956673e-348d-4b55-ad93-15fa910ded08",
+      "timestamp": 1798475623,
+      "source": "auto",
+      "fetchedCount": 2262,
+      "matchedCount": 445,
+      "newMatchesCount": 114,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "1e521657-83c5-4173-8229-260c4e945869",
       "timestamp": 1798475449,
@@ -4971,16 +4979,6 @@
     {
       "id": "33d1dcab-d1a0-461c-b802-34ae74c2e11a",
       "timestamp": 1798264780,
-      "source": "auto",
-      "fetchedCount": 2255,
-      "matchedCount": 195,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "31419548-881c-4ec6-8199-ffe813235469",
-      "timestamp": 1798264646,
       "source": "auto",
       "fetchedCount": 2255,
       "matchedCount": 195,
