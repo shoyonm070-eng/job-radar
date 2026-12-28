@@ -289,6 +289,579 @@ export function isUpworkUrl(url: string): boolean {
   return /(^|[./])upwork\.com\b/i.test(url);
 }
 
+/** সর্বোচ্চ ৭ দিনের পুরোনো জব নেওয়া হবে (৭ দিনের আগের সব জব বাদ) */
+export const MAX_JOB_AGE_SECONDS = 7 * 24 * 60 * 60;
+
+/** জবটি ৭ দিনের ভেতরে পোস্ট করা হয়েছে কিনা তা যাচাই করে */
+export function isWithinMaxAge(
+  submittedAtUnix: number,
+  maxAgeSeconds: number = MAX_JOB_AGE_SECONDS,
+): boolean {
+  if (!Number.isFinite(submittedAtUnix) || submittedAtUnix <= 0) return false;
+  const nowSec = Math.floor(Date.now() / 1000);
+  // ভবিষ্যতের ঘড়িজনিত সামান্য পার্থক্য সহ্য করে, কিন্তু ৭ দিনের বেশি পুরোনো হলে বাদ দেয়
+  return nowSec - submittedAtUnix <= maxAgeSeconds;
+}
+
+// যেসব পদবি বা কাজ ইউজারের নিশ নয় (কোল্ড ইমেইল/কোল্ড কলিং/আউটরিচ/সেলস) — টাইটেল বা বিবরণে থাকলে কঠোরভাবে বাদ
+const COLD_OUTREACH_PHRASES = [
+  'cold email',
+  'cold emails',
+  'cold emailing',
+  'cold emailer',
+  'cold outreach',
+  'cold lead',
+  'cold leads',
+  'cold call',
+  'cold calling',
+  'cold caller',
+  'cold calls',
+  'cold dm',
+  'cold dms',
+  'cold messaging',
+  'email outreach',
+  'linkedin outreach',
+  'dm outreach',
+  'sales outreach',
+  'b2b outreach',
+  'outbound sales',
+  'outbound calling',
+  'outbound calls',
+  'outbound email',
+  'telemarketing',
+  'telemarketer',
+  'appointment setter',
+  'appointment setting',
+  'sales closer',
+  'door to door',
+  'commission only',
+  'call center',
+  'calling clients',
+  'call prospects',
+  'make calls',
+  'phone sales',
+  'telesales',
+  'commission based',
+  'per closed deal',
+  'per successful deal',
+  'per sale',
+  'revenue share',
+  'meta ads',
+  'facebook ads',
+  'google ads campaign',
+  'paid ads',
+  'ad spend',
+  'roas',
+  'media buyer',
+];
+
+// টাইটেলে এ ধরনের সফটওয়্যার ইঞ্জিনিয়ারিং/ডেভ/ডিজাইন/ভিডিও/সেলস-অ্যাডস রোল থাকলে বাদ (যদি না টাইটেলে স্পষ্টভাবে স্ক্র্যাপিং/ডাটা এন্ট্রি/ইমেইল কালেকশন থাকে)
+const IRRELEVANT_TITLE_ROLES = [
+  'sales partner',
+  'sales agent',
+  'sales agents',
+  'commission based',
+  'commission only',
+  'business development partner',
+  'performance marketing',
+  'lead generation ads',
+  'lead generation campaign',
+  'campaign setup',
+  'ads expert',
+  'ads leads',
+  'client acquisition',
+  'franchise partners',
+  'recruiter',
+  'resume design',
+  'ats friendly resume',
+  'backlink',
+  'adult talent',
+  'sales support specialist',
+  'software engineer',
+  'software engineering',
+  'software developer',
+  'senior software',
+  'staff engineer',
+  'principal engineer',
+  'full stack',
+  'fullstack',
+  'frontend developer',
+  'front end developer',
+  'frontend engineer',
+  'front end engineer',
+  'backend developer',
+  'back end developer',
+  'backend engineer',
+  'back end engineer',
+  'devops',
+  'site reliability',
+  'sre engineer',
+  'ml engineer',
+  'machine learning engineer',
+  'ai engineer',
+  'llm engineer',
+  'deep learning engineer',
+  'computer vision engineer',
+  'data scientist',
+  'mobile app developer',
+  'ios developer',
+  'android developer',
+  'flutter developer',
+  'react native developer',
+  'react developer',
+  'angular developer',
+  'vue developer',
+  'next js developer',
+  'nextjs developer',
+  'node js developer',
+  'nodejs developer',
+  'django developer',
+  'flask developer',
+  'fastapi developer',
+  'java developer',
+  'golang developer',
+  'rust developer',
+  'c++ developer',
+  'dotnet developer',
+  'net developer',
+  'unity developer',
+  'game developer',
+  'blockchain developer',
+  'smart contract',
+  'solidity developer',
+  'web3 developer',
+  'security engineer',
+  'cybersecurity',
+  'cloud architect',
+  'solutions architect',
+  'solution architect',
+  'platform engineer',
+  'embedded engineer',
+  'firmware engineer',
+  'qa engineer',
+  'test engineer',
+  'video editor',
+  'video editing',
+  'tutorial video',
+  'tutorial videos',
+  'edit videos',
+  'graphic designer',
+  'logo design',
+  'ui ux designer',
+  'ux designer',
+  'ui designer',
+  'wordpress developer',
+  'shopify developer',
+  'seo specialist',
+  'seo manager',
+  'social media manager',
+  'content writer',
+  'copywriter',
+  'business development manager',
+  'business development representative',
+  'account executive',
+  'sales representative',
+  'sales executive',
+  'sales manager',
+  'sales development representative',
+  'sdr ',
+  'bdr ',
+];
+
+// স্পষ্ট স্ক্র্যাপিং/এক্সট্র্যাকশন/ইমেইল কালেকশন/ওয়েব অটোমেশন/ডাটা এন্ট্রি ফ্রেজ (বিবরণ বা টাইটেলে মিলতে হবে)
+const CATEGORY_SCRAPING_PHRASES = [
+  'web scraping',
+  'website scraping',
+  'web scraper',
+  'web scrape',
+  'site scraping',
+  'site scraper',
+  'data scraping',
+  'data scraper',
+  'data scrape',
+  'scrape website',
+  'scrape websites',
+  'scrape data',
+  'scrape product',
+  'scrape products',
+  'scrape price',
+  'scrape prices',
+  'scrape listing',
+  'scrape listings',
+  'scrape directory',
+  'scrape directories',
+  'scrape google',
+  'scrape maps',
+  'scrape linkedin',
+  'scrape yellow pages',
+  'scrape ecommerce',
+  'scrape amazon',
+  'scrape ebay',
+  'scrape shopify',
+  'scrape page',
+  'scrape pages',
+  'scrape url',
+  'scrape urls',
+  'scrape table',
+  'scrape tables',
+  'scrape email',
+  'scrape emails',
+  'scrape contact',
+  'scrape contacts',
+  'scrape leads',
+  'scraping script',
+  'scraping tool',
+  'scraping bot',
+  'scraping project',
+  'scraping job',
+  'scraper script',
+  'scraper bot',
+  'scraper tool',
+  'scrapper',
+  'scrapping',
+  'web crawling',
+  'web crawler',
+  'site crawler',
+  'crawl website',
+  'crawl data',
+  'scrapy',
+  'beautifulsoup',
+  'bs4',
+  'cheerio',
+  'data extraction',
+  'extract data',
+  'extracting data',
+  'extract website',
+  'extract product',
+  'extract products',
+  'extract price',
+  'extract prices',
+  'extract listing',
+  'extract listings',
+  'extract table',
+  'extract tables',
+  'extract info',
+  'extract information',
+  'extract details',
+  'extract email',
+  'extract emails',
+  'extract contact',
+  'extract contacts',
+  'python scraping',
+  'python scraper',
+  'python scrape',
+  'python web scraping',
+  'data mining',
+  'mine data',
+];
+
+const CATEGORY_AUTOMATION_PHRASES = [
+  'python automation',
+  'web automation',
+  'website automation',
+  'browser automation',
+  'automate website',
+  'automate web',
+  'automate browser',
+  'automate scraping',
+  'automate data',
+  'automate form',
+  'automate forms',
+  'automate login',
+  'automate excel',
+  'automate spreadsheet',
+  'automate google sheet',
+  'automate google sheets',
+  'automate download',
+  'automate upload',
+  'automate listing',
+  'automate booking',
+  'automate checkout',
+  'automation script',
+  'automation bot',
+  'scraping bot',
+  'checkout bot',
+  'listing bot',
+  'booking bot',
+  'selenium',
+  'selenium webdriver',
+  'playwright',
+  'puppeteer',
+  'python script to scrape',
+  'python script to extract',
+  'python script to automate',
+  'python script to collect',
+  'python bot',
+  'script to scrape',
+  'script to extract',
+  'bot to scrape',
+  'bot to automate',
+];
+
+const CATEGORY_DATA_ENTRY_PHRASES = [
+  'data entry',
+  'excel entry',
+  'spreadsheet entry',
+  'google sheet entry',
+  'google sheets entry',
+  'enter data',
+  'entering data',
+  'input data',
+  'inputting data',
+  'data typing',
+  'type data',
+  'pdf to excel',
+  'pdf to csv',
+  'pdf to word',
+  'pdf to google sheet',
+  'pdf to google sheets',
+  'image to excel',
+  'tables to excel',
+  'table to excel',
+  'into excel',
+  'to excel',
+  'into google sheet',
+  'into google sheets',
+  'to google sheets',
+  'to csv',
+  'into csv',
+  'into spreadsheet',
+  'copy paste',
+  'copy and paste',
+  'data collection',
+  'collect data',
+  'collecting data',
+  'product upload',
+  'product listing',
+  'bulk upload',
+  'upload products',
+  'data cleaning',
+  'data formatting',
+  'manual data',
+  'intuit quickbooks',
+  'quickbooks',
+  'quick books',
+];
+
+const CATEGORY_EMAIL_LEAD_PHRASES = [
+  'email collection',
+  'collect email',
+  'collect emails',
+  'collecting email',
+  'collecting emails',
+  'email scraping',
+  'email scraper',
+  'email extraction',
+  'extract email',
+  'extract emails',
+  'email finding',
+  'email finder',
+  'find email',
+  'find emails',
+  'finding email',
+  'finding emails',
+  'company email',
+  'company emails',
+  'business email',
+  'business emails',
+  'corporate email',
+  'corporate emails',
+  'person email',
+  'personal email',
+  'verified email',
+  'verified emails',
+  'valid email',
+  'valid emails',
+  'email list',
+  'email lists',
+  'email database',
+  'email harvesting',
+  'email harvest',
+  'contact list',
+  'contact lists',
+  'contact email',
+  'contact emails',
+  'contact extraction',
+  'contact scraping',
+  'contact research',
+  'collect contacts',
+  'find contacts',
+  'b2b lead',
+  'b2b leads',
+  'b2b lead generation',
+  'b2b list',
+  'lead list',
+  'leads list',
+  'lead scraping',
+  'lead research',
+  'lead collection',
+  'lead mining',
+  'lead data',
+  'prospect list',
+  'prospects list',
+  'prospecting list',
+  'build a list',
+  'list building',
+  'linkedin leads',
+  'linkedin scraping',
+  'apollo io',
+  'zoominfo',
+  'skip tracing',
+  'data research',
+  'online research',
+  'web research',
+];
+
+// শুধু প্রকৃত কোম্পানি/ব্যক্তির ইমেইল কালেকশন ও B2B লিড লিস্ট তৈরির স্পষ্ট ফ্রেজ (কোল্ড আউটরিচ, অ্যাডস বা কমিশন সেলস নয়)
+const CORE_TITLE_OVERRIDE_PHRASES = [
+  'web scraping',
+  'data scraping',
+  'scrape',
+  'scraper',
+  'scrapping',
+  'scrapper',
+  'data extraction',
+  'extract data',
+  'web crawler',
+  'web crawling',
+  'scrapy',
+  'beautifulsoup',
+  'selenium',
+  'playwright',
+  'puppeteer',
+  'web automation',
+  'browser automation',
+  'python automation',
+  'data entry',
+  'email collection',
+  'email scraping',
+  'email list',
+  'company email',
+  'b2b lead',
+  'b2b leads',
+  'lead list',
+  'prospect list',
+  'quickbooks',
+];
+
+function containsAnyPhrase(paddedNorm: string, phrases: string[]): string | null {
+  for (const p of phrases) {
+    if (paddedNorm.includes(` ${p} `)) return p;
+  }
+  return null;
+}
+
+/**
+ * অপ্রাসঙ্গিক জব বাদ দেয়:
+ * - কোল্ড ইমেইল / কোল্ড কলিং / কোল্ড আউটরিচ / টেলিমার্কেটিং / অ্যাপয়েন্টমেন্ট সেটার / সেলস ক্লোজার
+ * - সফটওয়্যার ইঞ্জিনিয়ার / ফুল-স্ট্যাক / ফ্রন্টএন্ড / ব্যাকএন্ড / DevOps / মোবাইল অ্যাপ / ভিডিও এডিটর ইত্যাদি
+ *   (যদি টাইটেলেই স্পষ্টভাবে স্ক্র্যাপিং / ডাটা এন্ট্রি / ইমেইল কালেকশন / ওয়েব অটোমেশন না থাকে)
+ */
+export function hasIrrelevantRoleNoise(title: string, description: string): boolean {
+  const normTitle = ` ${normalizeForMatch(title)} `;
+  const normFull = ` ${normalizeForMatch(`${title}\n${description}`)} `;
+
+  // ১. কোল্ড ইমেইল / কোল্ড আউটরিচ / কোল্ড কলিং সবসময় বাদ
+  if (containsAnyPhrase(normFull, COLD_OUTREACH_PHRASES)) return true;
+
+  // ২. টাইটেলে যদি সরাসরি ইউজারের কোর কাজ লেখা থাকে (যেমন "Scrape Product Prices", "B2B Email List") তবে রোল ফিল্টার দিয়ে বাদ দেওয়া হবে না
+  if (containsAnyPhrase(normTitle, CORE_TITLE_OVERRIDE_PHRASES)) return false;
+
+  // ৩. সফটওয়্যার ইঞ্জিনিয়ার / ফুল-স্ট্যাক / DevOps / ভিডিও এডিটর / সেলস ইত্যাদি টাইটেল বাদ
+  for (const role of IRRELEVANT_TITLE_ROLES) {
+    const cleanRole = role.trim();
+    if (normTitle.includes(` ${cleanRole} `)) return true;
+  }
+
+  return false;
+}
+
+/**
+ * কঠোর, ডেসক্রিপশন-ভিত্তিক নিশ ম্যাচিং:
+ * শুধুমাত্র `Python` বা `Automation` ট্যাগ থাকলেই কখনো জব পাস করা হবে না।
+ * জবের আসল টাইটেল ও ডেসক্রিপশন পড়ে যাচাই করবে:
+ *   - ওয়েব স্ক্র্যাপিং / ডাটা স্ক্র্যাপিং / ডাটা এক্সট্র্যাকশন / ক্রলিং
+ *   - ওয়েবসাইট / ব্রাউজার / পাইথন অটোমেশন (Selenium, Playwright, Puppeteer ইত্যাদি)
+ *   - ডাটা এন্ট্রি / Excel / Google Sheets / Copy-Paste / QuickBooks
+ *   - কোম্পানি বা ব্যক্তির ইমেইল কালেকশন / B2B লিড লিস্ট (কোল্ড আউটরিচ ছাড়া)
+ */
+export function isStrictTargetJobMatch(
+  title: string,
+  description: string,
+  includeKeywords: string[],
+  options?: { titleOnly?: boolean },
+): { matched: boolean; matchedKeywords: string[]; category: string | null } {
+  const normTitle = normalizeForMatch(title);
+  const normDesc = options?.titleOnly ? '' : normalizeForMatch(description);
+  const normText = options?.titleOnly ? normTitle : `${normTitle} ${normDesc}`.trim();
+  const padded = ` ${normText} `;
+
+  const hits = new Set<string>();
+  let category: string | null = null;
+
+  // ক্যাটাগরি ১: ওয়েব স্ক্র্যাপিং / ডাটা স্ক্র্যাপিং / এক্সট্র্যাকশন / ক্রলিং
+  const scrapingHit = containsAnyPhrase(padded, CATEGORY_SCRAPING_PHRASES);
+  const bareScrapeHit =
+    padded.includes(' scrape ') ||
+    padded.includes(' scraper ') ||
+    padded.includes(' scrapers ') ||
+    padded.includes(' scraping ') ||
+    padded.includes(' scraped ') ||
+    padded.includes(' scrapping ') ||
+    padded.includes(' scrapper ');
+  if (scrapingHit || bareScrapeHit) {
+    category = 'scraping';
+    hits.add(scrapingHit || 'scraping');
+  }
+
+  // ক্যাটাগরি ২: ওয়েবসাইট / ব্রাউজার / পাইথন অটোমেশন
+  const autoHit = containsAnyPhrase(padded, CATEGORY_AUTOMATION_PHRASES);
+  if (autoHit) {
+    if (!category) category = 'automation';
+    hits.add(autoHit);
+  }
+
+  // ক্যাটাগরি ৩: কোম্পানি/ব্যক্তির ইমেইল কালেকশন ও B2B লিড লিস্ট (কোল্ড আউটরিচ নয়)
+  const emailLeadHit = containsAnyPhrase(padded, CATEGORY_EMAIL_LEAD_PHRASES);
+  if (emailLeadHit) {
+    if (!category) category = 'lead_email';
+    hits.add(emailLeadHit);
+  }
+
+  // ক্যাটাগরি ৪: ডাটা এন্ট্রি / Excel / Google Sheets / QuickBooks
+  const dataEntryHit = containsAnyPhrase(padded, CATEGORY_DATA_ENTRY_PHRASES);
+  if (dataEntryHit) {
+    if (!category) category = 'data_entry';
+    hits.add(dataEntryHit);
+  }
+
+  // সাধারণ "lead generation" (যেমন অ্যাডস ক্যাম্পেইন বা সেলস পার্টনার) আর একা পাস করবে না।
+  // উপরের CATEGORY_EMAIL_LEAD_PHRASES (email collection, company email, verified email,
+  // b2b lead list, prospect list, contact list, email scraping ইত্যাদি) থাকতে হবে।
+
+  // ইউজারের কাস্টম includeKeywords থেকে আসল টাইটেল+ডেসক্রিপশনে ম্যাচ করা কিওয়ার্ডগুলো সংগ্রহ
+  // (python, automation, lead generation এককভাবে ব্রড হওয়ায় সেগুলো উপরের কঠোর যাচাই ছাড়া একা পাস করতে পারবে না)
+  const userKwHits = matchIncludeKeywords(normText, includeKeywords).filter((kw) => {
+    const n = normalizeForMatch(kw);
+    return n !== 'python' && n !== 'automation' && n !== 'lead generation' && n !== 'leads generation';
+  });
+  for (const kw of userKwHits) {
+    hits.add(kw);
+    if (!category) category = 'custom_keyword';
+  }
+
+  // যদি এখনো কোনো সুস্পষ্ট কাজের প্রমাণ না থাকে — বাদ!
+  if (!category || hits.size === 0) {
+    return { matched: false, matchedKeywords: [], category: null };
+  }
+
+  return {
+    matched: true,
+    matchedKeywords: Array.from(hits),
+    category,
+  };
+}
+
 /** স্ট্রিং থেকে স্থিতিশীল পজিটিভ ইন্টিজার হ্যাশ তৈরি করে (RSS/URL-ভিত্তিক জব ID এর জন্য) */
 export function stableNumericId(input: string): number {
   let hash = 2166136261;
@@ -298,3 +871,4 @@ export function stableNumericId(input: string): number {
   }
   return (Math.abs(hash) % 900_000_000) + 1;
 }
+
