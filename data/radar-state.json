@@ -451,7 +451,8 @@
     40886144,
     40886230,
     40886372,
-    40886444
+    40886444,
+    40886510
   ],
   "sentTruelancerIds": [
     655222,
@@ -583,6 +584,23 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "1476bd25-c12d-45aa-ab70-29ef34c3fd27",
+      "jobId": 40886510,
+      "source": "freelancer",
+      "sourceKey": "40886510",
+      "jobTitle": "Convert PDF Tables to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40886510",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798444584,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "02a80ea4-37eb-4e2c-91f9-1a85e0f93a6b",
       "jobId": 40886444,
@@ -3873,25 +3891,19 @@
       "sentAt": 1798263855,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "fa4a9a78-14b5-49c6-a460-c11e3320161e",
-      "jobId": 40882232,
-      "source": "freelancer",
-      "sourceKey": "40882232",
-      "jobTitle": "Data Entry and Copywriting Support -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882232",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263854,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b29d6c60-08dd-4dc7-80d3-3d67b15210ae",
+      "timestamp": 1798444585,
+      "source": "auto",
+      "fetchedCount": 2183,
+      "matchedCount": 205,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "f9037e3b-5a59-430a-b3de-95c4553a698f",
       "timestamp": 1798439240,
@@ -4875,16 +4887,6 @@
     {
       "id": "758e8740-88d6-418e-9b80-bf649b52707b",
       "timestamp": 1798085000,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7a61ee31-9714-4ebb-a892-a5cd2d0cf701",
-      "timestamp": 1798084886,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
