@@ -452,7 +452,11 @@
     40886230,
     40886372,
     40886444,
-    40886510
+    40886510,
+    40886605,
+    40886623,
+    40886644,
+    40886665
   ],
   "sentTruelancerIds": [
     655222,
@@ -584,6 +588,70 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "472e9b18-e165-47e3-9b75-4693ca7eb656",
+      "jobId": 40886665,
+      "source": "freelancer",
+      "sourceKey": "40886665",
+      "jobTitle": "Looking for a Lead Generation / Business Development Manager for Long-Term Cooperation",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Looking-for-Lead-Generation-Business",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798447970,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cfab0457-0ee1-43ea-bfb3-0aab77f2ecc3",
+      "jobId": 40886644,
+      "source": "freelancer",
+      "sourceKey": "40886644",
+      "jobTitle": "NVivo Qualitative Data Analysis – Scope of Work and Required Deliverables",
+      "jobUrl": "https://www.freelancer.com/projects/qualitative-research/NVivo-Qualitative-Data-Analysis-Scope",
+      "budgetLabel": "$200–$300 USD",
+      "matchedSkills": [
+        "Data Mining",
+        "data mining"
+      ],
+      "sentAt": 1798447969,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8bbe2074-10d3-437f-be81-3468508d9f57",
+      "jobId": 40886623,
+      "source": "freelancer",
+      "sourceKey": "40886623",
+      "jobTitle": "Manual Product Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Manual-Product-Data-Entry-40886623",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798447968,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a0196391-6582-4ff1-a935-7ff419c4fc21",
+      "jobId": 40886605,
+      "source": "freelancer",
+      "sourceKey": "40886605",
+      "jobTitle": "Recover Files From Formatted Drive",
+      "jobUrl": "https://www.freelancer.com/projects/data-recovery/Recover-Files-From-Formatted-Drive",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data extraction"
+      ],
+      "sentAt": 1798447967,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "1476bd25-c12d-45aa-ab70-29ef34c3fd27",
       "jobId": 40886510,
@@ -3823,77 +3891,19 @@
       "sentAt": 1798263860,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "01aeddc3-27f8-42b4-8a3d-80fbc1bf4433",
-      "jobId": 40882642,
-      "source": "freelancer",
-      "sourceKey": "40882642",
-      "jobTitle": "Outbound US Lead Generation Caller -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/telemarketing/Outbound-Lead-Generation-Caller",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263859,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7f07d5a3-d47f-484f-9982-d3cd69d728e6",
-      "jobId": 40882623,
-      "source": "freelancer",
-      "sourceKey": "40882623",
-      "jobTitle": "Organize Financial Records",
-      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263858,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1b3eecea-bd7f-44a7-9893-fa7cc66f4ac3",
-      "jobId": 40882388,
-      "source": "freelancer",
-      "sourceKey": "40882388",
-      "jobTitle": "Google Ads Lead Generation Setup",
-      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Setup-40882388",
-      "budgetLabel": "£250–£750 GBP",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263857,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "de35fa71-2a2c-401e-9e15-00f95f5de7de",
-      "jobId": 40882294,
-      "source": "freelancer",
-      "sourceKey": "40882294",
-      "jobTitle": "Egypt Market Researcher (Arabic & English): Tile Importers & Distributors List",
-      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Egypt-Market-Researcher-Arabic-English",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Scraping",
-        "Data Entry",
-        "Lead Generation",
-        "data scraping",
-        "scraping",
-        "lead generation"
-      ],
-      "sentAt": 1798263855,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3f187aff-7832-4d7a-9dd5-83eed331f0e0",
+      "timestamp": 1798447971,
+      "source": "auto",
+      "fetchedCount": 2179,
+      "matchedCount": 204,
+      "newMatchesCount": 4,
+      "sentCount": 4,
+      "status": "ok"
+    },
     {
       "id": "b29d6c60-08dd-4dc7-80d3-3d67b15210ae",
       "timestamp": 1798444585,
@@ -4877,16 +4887,6 @@
     {
       "id": "495924d8-0524-470b-95c5-1c2376291f15",
       "timestamp": 1798085125,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "758e8740-88d6-418e-9b80-bf649b52707b",
-      "timestamp": 1798085000,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
