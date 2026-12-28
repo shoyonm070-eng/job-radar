@@ -630,7 +630,26 @@
     40884405,
     40884421,
     40884444,
-    40884472
+    40884472,
+    40882653,
+    40882882,
+    40883134,
+    40883149,
+    40883302,
+    40883409,
+    40883559,
+    40883561,
+    40883613,
+    40883614,
+    40883640,
+    40883646,
+    40883750,
+    40883752,
+    40883774,
+    40883775,
+    40883766,
+    40883810,
+    40883840
   ],
   "sentTruelancerIds": [
     655222,
@@ -723,7 +742,8 @@
     670792,
     670799,
     670713,
-    670726
+    670726,
+    670506
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -766,6 +786,317 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "cb08a8d0-8a5a-4964-924d-4ccc37d47eb9",
+      "jobId": 40883840,
+      "source": "freelancer",
+      "sourceKey": "40883840",
+      "jobTitle": "Field Sales Executive (Doctor-to-Doctor / Clinics & Hospitals) – Fixed Monthly Pay + Incentives",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Field-Sales-Executive-Doctor-Doctor",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475717,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cda38428-fb80-46a6-8fe2-3b51a3bfc0a3",
+      "jobId": 40883810,
+      "source": "freelancer",
+      "sourceKey": "40883810",
+      "jobTitle": "Find Australian clients for Dynamic Soft web and software projects",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Find-Australian-clients-for-Dynamic",
+      "budgetLabel": "$250–$1,500 AUD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475716,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7e8fc72c-d7dc-4686-b34b-09c4b9c74dd3",
+      "jobId": 40883766,
+      "source": "freelancer",
+      "sourceKey": "40883766",
+      "jobTitle": "Transcribe Handwritten PDFs to Word",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Transcribe-Handwritten-PDFs-Word",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475715,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "701e6c37-13ff-4b84-869b-b2d32b83ed69",
+      "jobId": 40883775,
+      "source": "freelancer",
+      "sourceKey": "40883775",
+      "jobTitle": "URGENT — Needed Now! Sales Representatives Wanted — Earn ¥20,000 Per AI Music Video Sold",
+      "jobUrl": "https://www.freelancer.com/projects/sales/URGENT-Needed-Now-Sales-Representatives",
+      "budgetLabel": "$124–$125 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475714,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5efaf575-3d51-4070-bd28-15a4ef9b483e",
+      "jobId": 40883774,
+      "source": "freelancer",
+      "sourceKey": "40883774",
+      "jobTitle": "Sales Executive for Web Development Leads",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Sales-Executive-for-Web-Development-40883774",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475713,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "60674729-18ea-4167-9616-4fc080cac791",
+      "jobId": 40883752,
+      "source": "freelancer",
+      "sourceKey": "40883752",
+      "jobTitle": "Research and Organize Contact Records",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Research-Organize-Contact-Records",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475711,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "586dd33d-3be1-4eeb-8863-264602284866",
+      "jobId": 40883750,
+      "source": "freelancer",
+      "sourceKey": "40883750",
+      "jobTitle": "Commission Sales Partner for AI Automation",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Automation",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Automation",
+        "python automation",
+        "data entry"
+      ],
+      "sentAt": 1798475710,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9720152c-1d6f-4246-a369-f1ff7c9cb96c",
+      "jobId": 40883646,
+      "source": "freelancer",
+      "sourceKey": "40883646",
+      "jobTitle": "Sales Data Trends Analysis",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Sales-Data-Trends-Analysis",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475709,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8b88c150-3f39-4cc6-ae82-6daf08c1ae96",
+      "jobId": 40883640,
+      "source": "freelancer",
+      "sourceKey": "40883640",
+      "jobTitle": "Build WhatsApp Automation",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Build-WhatsApp-Automation",
+      "budgetLabel": "£10–£20 GBP",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475708,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5dcc175c-1c73-4c5f-a270-586d2dd6fb00",
+      "jobId": 40883614,
+      "source": "freelancer",
+      "sourceKey": "40883614",
+      "jobTitle": "Convert Scanned PDFs to Word",
+      "jobUrl": "https://www.freelancer.com/projects/content-writing/Convert-Scanned-PDFs-Word",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475707,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "00be66b2-274a-49a3-9568-6773f85cdbfd",
+      "jobId": 40883613,
+      "source": "freelancer",
+      "sourceKey": "40883613",
+      "jobTitle": "CAN bus, CAN FD, LIN, CANoe, CANalyzer, Vector, ECU diagnostics, UDS, OBD-II, J1939, DBC, LDF, CAN log analysis, CAN decoding, reverse engineering, automotive diagnostics, embedded systems, Python, remote, freelance.",
+      "jobUrl": "https://www.freelancer.com/projects/automotive/CAN-bus-CAN-LIN-CANoe",
+      "budgetLabel": "€8–€30 EUR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475706,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9df17d4c-cf07-4a84-bcbb-f2e584c1bade",
+      "jobId": 40883561,
+      "source": "freelancer",
+      "sourceKey": "40883561",
+      "jobTitle": "Python Developer",
+      "jobUrl": "https://www.freelancer.com/projects/fastapi/Python-Developer-40883561",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475704,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "279fbb7b-13c4-4e12-8254-d3f46fba14de",
+      "jobId": 40883559,
+      "source": "freelancer",
+      "sourceKey": "40883559",
+      "jobTitle": "Software Engineering Technical Consultant",
+      "jobUrl": "https://www.freelancer.com/projects/software-development/Software-Engineering-Technical",
+      "budgetLabel": "$22–$25 USD/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475703,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "8dbb400e-88a7-456b-9fde-564a05e27bcb",
+      "jobId": 40883409,
+      "source": "freelancer",
+      "sourceKey": "40883409",
+      "jobTitle": "Lead Ethereum-to-Arbitrum Migration",
+      "jobUrl": "https://www.freelancer.com/projects/blockchain/Lead-Ethereum-Arbitrum-Migration",
+      "budgetLabel": "£10–£15 GBP/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475702,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d5e15992-7925-473f-91a6-4268de149e91",
+      "jobId": 40883302,
+      "source": "freelancer",
+      "sourceKey": "40883302",
+      "jobTitle": "Python + Android app, Junior Developer needed From Pakistan",
+      "jobUrl": "https://www.freelancer.com/projects/python/Python-Android-app-Junior-Developer",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475701,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "818baf26-c235-478d-9aa8-082a7f7769ce",
+      "jobId": 40883149,
+      "source": "freelancer",
+      "sourceKey": "40883149",
+      "jobTitle": "Teach Python Through Small Projects",
+      "jobUrl": "https://www.freelancer.com/projects/teaching-lecturing/Teach-Python-Through-Small-Projects",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475700,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "642b46b9-e317-4bd3-9205-769430dfa64a",
+      "jobId": 40883134,
+      "source": "freelancer",
+      "sourceKey": "40883134",
+      "jobTitle": "Senior Security Engineer – Zero Trust, Auth0, JWT, Python, AWS & Terraform",
+      "jobUrl": "https://www.freelancer.com/projects/oauth/Senior-Security-Engineer-Zero-Trust",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475699,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3f0e9d40-feea-4a3f-9c60-5c653804ee45",
+      "jobId": 670506,
+      "source": "truelancer",
+      "sourceKey": "tl:670506",
+      "jobTitle": "AI Powered Multi Language Exam & Interview System Development",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-powered-multi-language-exam-interview-system-development-670506",
+      "budgetLabel": "₹25,000 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475698,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5d4adfb6-4c42-46f8-9fa4-4109fb3daa2f",
+      "jobId": 40882882,
+      "source": "freelancer",
+      "sourceKey": "40882882",
+      "jobTitle": "Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation",
+      "jobUrl": "https://www.freelancer.com/projects/quantum/Quantum-Optics-Multiphoton-Entanglement",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475696,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "96fec880-de20-4362-8be5-a81ce3073440",
+      "jobId": 40882653,
+      "source": "freelancer",
+      "sourceKey": "40882653",
+      "jobTitle": "Set Up Hostinger VPS Hosting",
+      "jobUrl": "https://www.freelancer.com/projects/virtual-private-server/Set-Hostinger-VPS-Hosting",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475695,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c4d9a5ba-2ad6-4754-b8ab-ace213ecf5ff",
       "jobId": 40884472,
@@ -3652,340 +3983,19 @@
       "sentAt": 1798447969,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "8bbe2074-10d3-437f-be81-3468508d9f57",
-      "jobId": 40886623,
-      "source": "freelancer",
-      "sourceKey": "40886623",
-      "jobTitle": "Manual Product Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Manual-Product-Data-Entry-40886623",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798447968,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a0196391-6582-4ff1-a935-7ff419c4fc21",
-      "jobId": 40886605,
-      "source": "freelancer",
-      "sourceKey": "40886605",
-      "jobTitle": "Recover Files From Formatted Drive",
-      "jobUrl": "https://www.freelancer.com/projects/data-recovery/Recover-Files-From-Formatted-Drive",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Data Extraction",
-        "data extraction"
-      ],
-      "sentAt": 1798447967,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1476bd25-c12d-45aa-ab70-29ef34c3fd27",
-      "jobId": 40886510,
-      "source": "freelancer",
-      "sourceKey": "40886510",
-      "jobTitle": "Convert PDF Tables to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40886510",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798444584,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "02a80ea4-37eb-4e2c-91f9-1a85e0f93a6b",
-      "jobId": 40886444,
-      "source": "freelancer",
-      "sourceKey": "40886444",
-      "jobTitle": "Elementor Lead Generation Website",
-      "jobUrl": "https://www.freelancer.com/projects/elementor/Elementor-Lead-Generation-Website-40886444",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798439239,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "becc59e5-404a-4fb0-9e17-83f6fb64256d",
-      "jobId": 40886372,
-      "source": "freelancer",
-      "sourceKey": "40886372",
-      "jobTitle": "Data Entry From PDF Files",
-      "jobUrl": "https://www.freelancer.com/projects/pdf/Data-Entry-From-PDF-Files",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry",
-        "extract"
-      ],
-      "sentAt": 1798435916,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "125c0858-07ac-4b87-b614-459f17fc1710",
-      "jobId": 670766,
-      "source": "truelancer",
-      "sourceKey": "tl:670766",
-      "jobTitle": "Accurate Data Entry and Management Specialist",
-      "jobUrl": "https://www.truelancer.com/freelance-project/accurate-data-entry-and-management-specialist-670766",
-      "budgetLabel": "₹800 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798435915,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ba1ebfb3-b560-402c-b6ed-1d421662e7c8",
-      "jobId": 40886230,
-      "source": "freelancer",
-      "sourceKey": "40886230",
-      "jobTitle": "Sales Partner for SME Growth",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Sales-Partner-for-SME-Growth",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798424952,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "60fa9847-09b6-4282-ba4d-0f538e47006e",
-      "jobId": 40886144,
-      "source": "freelancer",
-      "sourceKey": "40886144",
-      "jobTitle": "Telecaller / Sales Caller for International Clients (Work From Home, Commission Based) -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Telecaller-Sales-Caller-for",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798417205,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "004e0c83-0f6e-496e-9ea7-485ac45b039f",
-      "jobId": 40886138,
-      "source": "freelancer",
-      "sourceKey": "40886138",
-      "jobTitle": "SA Junk Haul Website SEO Overhaul",
-      "jobUrl": "https://www.freelancer.com/projects/content-writing/Junk-Haul-Website-SEO-Overhaul",
-      "budgetLabel": "$8–$15 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798417204,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "298c5733-2039-4c8c-b6b4-6a039646abec",
-      "jobId": 40886126,
-      "source": "freelancer",
-      "sourceKey": "40886126",
-      "jobTitle": "Telecaller / Sales Caller for International Clients (Work From Home, Commission Based)",
-      "jobUrl": "https://www.freelancer.com/projects/communications/Telecaller-Sales-Caller-for",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798415282,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "74117f3f-4108-4484-a84a-63c32235e330",
-      "jobId": 40886078,
-      "source": "freelancer",
-      "sourceKey": "40886078",
-      "jobTitle": "Fix Python Appointment Bot Errors",
-      "jobUrl": "https://www.freelancer.com/projects/python/Fix-Python-Appointment-Bot-Errors",
-      "budgetLabel": "$30–$250 CAD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798411848,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fdf4706b-4c74-4eb9-8c61-9a4330aa273f",
-      "jobId": 40886065,
-      "source": "freelancer",
-      "sourceKey": "40886065",
-      "jobTitle": "B2B Software Sales Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Software-Sales-Lead-Generation",
-      "budgetLabel": "$5,000–$10,000 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798409784,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ec3fb998-e503-475e-8fc4-d05867b3f57b",
-      "jobId": 40885969,
-      "source": "freelancer",
-      "sourceKey": "40885969",
-      "jobTitle": "Web Development Sales Partner – Earn Up to 50% Commission | Long-Term Opportunity",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Web-Development-Sales-Partner-Earn",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798402260,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "55733da8-7462-4587-822f-138ae5c5fa97",
-      "jobId": 40885909,
-      "source": "freelancer",
-      "sourceKey": "40885909",
-      "jobTitle": "Tally Sales Invoice Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Tally-Sales-Invoice-Data-Entry",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry",
-        "quickbooks"
-      ],
-      "sentAt": 1798398498,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "70c1abe3-e746-4bec-bc3c-d66012c871fb",
-      "jobId": 40885890,
-      "source": "freelancer",
-      "sourceKey": "40885890",
-      "jobTitle": "Lawn Service Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lawn-Service-Lead-Generation",
-      "budgetLabel": "€12–€18 EUR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798398497,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "df3090ae-c0ca-4c0b-80a9-7f4e76fefc00",
-      "jobId": 40885886,
-      "source": "freelancer",
-      "sourceKey": "40885886",
-      "jobTitle": "Analyze Historical Personal Records",
-      "jobUrl": "https://www.freelancer.com/projects/research/Analyze-Historical-Personal-Records",
-      "budgetLabel": "£5–£10 GBP/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "data extraction",
-        "extract"
-      ],
-      "sentAt": 1798398496,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "df21d583-a8e4-4c9a-a3f9-c9c4f62b7bee",
-      "jobId": 40885843,
-      "source": "freelancer",
-      "sourceKey": "40885843",
-      "jobTitle": "PDF Data Entry Into Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40885843",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction",
-        "data entry"
-      ],
-      "sentAt": 1798394064,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "08e3fe49-b44e-4d3d-b4b5-eab78797b844",
-      "jobId": 40885841,
-      "source": "freelancer",
-      "sourceKey": "40885841",
-      "jobTitle": "US B2B Software Lead Generation Specialist",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Software-Lead-Generation-Specialist",
-      "budgetLabel": "$3,000–$5,000 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798394063,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "70d5cb89-56b7-4233-8b76-58025f850cd1",
-      "jobId": 40885748,
-      "source": "freelancer",
-      "sourceKey": "40885748",
-      "jobTitle": "Colombia Asset Owner Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Colombia-Asset-Owner-Lead-Generation",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798390633,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "68c06e4f-cf02-4adc-ae75-5d7ce72cd604",
-      "jobId": 40885710,
-      "source": "freelancer",
-      "sourceKey": "40885710",
-      "jobTitle": "Excel Data Entry from Scans",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Data-Entry-from-Scans-40885710",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction",
-        "data entry"
-      ],
-      "sentAt": 1798388527,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e943230d-0ffe-400c-be53-46d306e0c2e2",
+      "timestamp": 1798475718,
+      "source": "auto",
+      "fetchedCount": 2277,
+      "matchedCount": 445,
+      "newMatchesCount": 93,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "b956673e-348d-4b55-ad93-15fa910ded08",
       "timestamp": 1798475623,
@@ -4971,16 +4981,6 @@
       "timestamp": 1798264917,
       "source": "auto",
       "fetchedCount": 2214,
-      "matchedCount": 195,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "33d1dcab-d1a0-461c-b802-34ae74c2e11a",
-      "timestamp": 1798264780,
-      "source": "auto",
-      "fetchedCount": 2255,
       "matchedCount": 195,
       "newMatchesCount": 0,
       "sentCount": 0,
