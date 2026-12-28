@@ -446,7 +446,9 @@
     40885969,
     40886065,
     40886078,
-    40886126
+    40886126,
+    40886138,
+    40886144
   ],
   "sentTruelancerIds": [
     655222,
@@ -577,6 +579,38 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "60fa9847-09b6-4282-ba4d-0f538e47006e",
+      "jobId": 40886144,
+      "source": "freelancer",
+      "sourceKey": "40886144",
+      "jobTitle": "Telecaller / Sales Caller for International Clients (Work From Home, Commission Based) -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Telecaller-Sales-Caller-for",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798417205,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "004e0c83-0f6e-496e-9ea7-485ac45b039f",
+      "jobId": 40886138,
+      "source": "freelancer",
+      "sourceKey": "40886138",
+      "jobTitle": "SA Junk Haul Website SEO Overhaul",
+      "jobUrl": "https://www.freelancer.com/projects/content-writing/Junk-Haul-Website-SEO-Overhaul",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798417204,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "298c5733-2039-4c8c-b6b4-6a039646abec",
       "jobId": 40886126,
@@ -3858,41 +3892,19 @@
       "sentAt": 1798263849,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f0836b61-6cfa-4a04-b57d-9b8ab20e4d7e",
-      "jobId": 40882003,
-      "source": "freelancer",
-      "sourceKey": "40882003",
-      "jobTitle": "B2B Export Lead Generation",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Export-Lead-Generation",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263848,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "852d1781-e2a5-4623-be3b-00e0aa64778c",
-      "jobId": 40881966,
-      "source": "freelancer",
-      "sourceKey": "40881966",
-      "jobTitle": "PDF Data Entry to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40881966",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263846,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b2c730ab-8ff9-4aba-a81e-9c28d7fd3999",
+      "timestamp": 1798417206,
+      "source": "auto",
+      "fetchedCount": 2195,
+      "matchedCount": 223,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "92ed7574-83b6-4655-a9c0-ead773c6f425",
       "timestamp": 1798415283,
@@ -4878,16 +4890,6 @@
       "timestamp": 1798084123,
       "source": "auto",
       "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c7fcabb0-bbbf-429a-80d1-3c2746d204ed",
-      "timestamp": 1798083368,
-      "source": "auto",
-      "fetchedCount": 370,
       "matchedCount": 99,
       "newMatchesCount": 0,
       "sentCount": 0,
