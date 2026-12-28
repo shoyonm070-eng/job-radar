@@ -494,7 +494,27 @@
     40884959,
     40887205,
     40887231,
-    40887223
+    40887223,
+    40886457,
+    40886452,
+    40886480,
+    40886484,
+    40886494,
+    40886545,
+    40886601,
+    40886666,
+    40886682,
+    40886684,
+    40886687,
+    40886756,
+    40886790,
+    40886807,
+    40886820,
+    40886830,
+    40886833,
+    40886884,
+    40886897,
+    40886904
   ],
   "sentTruelancerIds": [
     655222,
@@ -626,6 +646,327 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "44d3fb16-07fb-4569-a251-8590aa52f0c4",
+      "jobId": 40886904,
+      "source": "freelancer",
+      "sourceKey": "40886904",
+      "jobTitle": "B2B Cold Caller for Roofing Leads",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Roofing-Leads",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474915,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "92f87dcc-e122-413c-9c40-66eb7cfe15f5",
+      "jobId": 40886897,
+      "source": "freelancer",
+      "sourceKey": "40886897",
+      "jobTitle": "Research Targeted Instagram Influencer Leads",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Research-Targeted-Instagram-Influencer",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "data entry",
+        "lead generation"
+      ],
+      "sentAt": 1798474914,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cc1f62bf-6bfd-4465-9cc6-77e1ce575db3",
+      "jobId": 40886884,
+      "source": "freelancer",
+      "sourceKey": "40886884",
+      "jobTitle": "Book 10 Local Business Appointments",
+      "jobUrl": "https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474913,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4aaad2e4-5a84-40d3-b5f7-c7f9363bdf6b",
+      "jobId": 40886833,
+      "source": "freelancer",
+      "sourceKey": "40886833",
+      "jobTitle": "Review Game Automation Source Code",
+      "jobUrl": "https://www.freelancer.com/projects/game-development/Review-Game-Automation-Source-Code",
+      "budgetLabel": "$250–$750 AUD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798474912,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "29adc60a-bda4-41ad-a2fa-abdf957fa5cf",
+      "jobId": 40886830,
+      "source": "freelancer",
+      "sourceKey": "40886830",
+      "jobTitle": "AWS DevOps Infrastructure Automation",
+      "jobUrl": "https://www.freelancer.com/projects/devops/AWS-DevOps-Infrastructure-Automation",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798474910,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ddc11ebe-5a4d-4e97-8c0e-6b92df1af5cd",
+      "jobId": 40886820,
+      "source": "freelancer",
+      "sourceKey": "40886820",
+      "jobTitle": "Type Printed Letters and Reports",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Type-Printed-Letters-Reports",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474909,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2bf03021-560c-4016-9f52-ee480f26bf30",
+      "jobId": 40886807,
+      "source": "freelancer",
+      "sourceKey": "40886807",
+      "jobTitle": "Commission-Only Sales Partners Worldwide: 15-20% Recurring on Software Subscriptions",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Only-Sales-Partners-Worldwide",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474908,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b355687d-06b9-4b05-8791-f911917c9489",
+      "jobId": 40886790,
+      "source": "freelancer",
+      "sourceKey": "40886790",
+      "jobTitle": "Verify Professional Certificate Authenticity-Dearborn, USA",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Verify-Professional-Certificate",
+      "budgetLabel": "$10–$100 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474907,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9034c2c7-fd4c-4912-836f-dbd2ae124749",
+      "jobId": 40886756,
+      "source": "freelancer",
+      "sourceKey": "40886756",
+      "jobTitle": "Enter Sales Invoices in Tally",
+      "jobUrl": "https://www.freelancer.com/projects/bookkeeping/Enter-Sales-Invoices-Tally",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474906,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f3f9b440-88be-4493-a0f1-b90e6e65c411",
+      "jobId": 40886687,
+      "source": "freelancer",
+      "sourceKey": "40886687",
+      "jobTitle": "Enter Invoice and Receipt Data",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Invoice-Receipt-Data",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474905,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0d0d9f75-0b69-4c4f-9b69-1f5da878d169",
+      "jobId": 40886684,
+      "source": "freelancer",
+      "sourceKey": "40886684",
+      "jobTitle": "Improve Website Business Content",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Improve-Website-Business-Content",
+      "budgetLabel": "$3,000–$5,000 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474903,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e541ebc3-b2d2-4829-b032-4f9ac1ca85d2",
+      "jobId": 40886682,
+      "source": "freelancer",
+      "sourceKey": "40886682",
+      "jobTitle": "Business Development Partner, 50% Commission",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40886682",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474902,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "be1c810b-561c-4fc4-8af3-e02f163745bb",
+      "jobId": 40886666,
+      "source": "freelancer",
+      "sourceKey": "40886666",
+      "jobTitle": "India Phone Call Verification",
+      "jobUrl": "https://www.freelancer.com/projects/telemarketing/India-Phone-Call-Verification",
+      "budgetLabel": "$80–$240 HKD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474901,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c2fcf2d9-e1fc-4484-9675-f0dbfed01612",
+      "jobId": 40886601,
+      "source": "freelancer",
+      "sourceKey": "40886601",
+      "jobTitle": "Telesales Team to Acquire New SMB Clients",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Telesales-Team-Acquire-New-SMB",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474900,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5635948a-307c-4ec2-8a5b-abd3c7859fa7",
+      "jobId": 40886545,
+      "source": "freelancer",
+      "sourceKey": "40886545",
+      "jobTitle": "Bangalore B2B Snack Sales Representative",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Bangalore-Snack-Sales-Representative",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474899,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7436ef6a-da28-450f-872d-0539fd382214",
+      "jobId": 40886494,
+      "source": "freelancer",
+      "sourceKey": "40886494",
+      "jobTitle": "Car Detailing CRM Development",
+      "jobUrl": "https://www.freelancer.com/projects/web-development/Car-Detailing-CRM-Development",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798474897,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dacbc2f7-81da-4a49-bac8-6b1d1e0553c7",
+      "jobId": 40886484,
+      "source": "freelancer",
+      "sourceKey": "40886484",
+      "jobTitle": "Hunt Clients and Close Deals",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Hunt-Clients-Close-Deals",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474896,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0f77c0f0-c9ae-42b1-b170-48f0e791248e",
+      "jobId": 40886480,
+      "source": "freelancer",
+      "sourceKey": "40886480",
+      "jobTitle": "Virtual Assistant – Reaching Out to Potential Clients",
+      "jobUrl": "https://www.freelancer.com/projects/customer-service/Virtual-Assistant-Reaching-Out-Potential",
+      "budgetLabel": "$3–$10 NZD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "data entry",
+        "lead generation"
+      ],
+      "sentAt": 1798474895,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2b79d0e2-c5b4-410c-bf2e-d68611333564",
+      "jobId": 40886452,
+      "source": "freelancer",
+      "sourceKey": "40886452",
+      "jobTitle": "Excel DD/MM/YYYY Date Validation",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Excel-YYYY-Date-Validation",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798474894,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "bdb2b27e-0dcc-4628-9016-16e597793bff",
+      "jobId": 40886457,
+      "source": "freelancer",
+      "sourceKey": "40886457",
+      "jobTitle": "Instagram Outreach for Fitness Creators -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators-40886457",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798474893,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "106818c0-c03f-4651-8e21-85429f84038e",
       "jobId": 40887223,
@@ -3605,329 +3946,19 @@
       "sentAt": 1798264072,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "0c5b528f-631b-4470-9e1b-534479dc0733",
-      "jobId": 119618870,
-      "source": "workable",
-      "sourceKey": "wk:119618870",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/gTCABS7VVdQwWWfhWfL2fB/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-lviv-oblast-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264071,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "873bebbf-4041-4986-86d4-a5e41fd4f668",
-      "jobId": 187080631,
-      "source": "workable",
-      "sourceKey": "wk:187080631",
-      "jobTitle": "1265 | Data Entry Specialist no experience - Day shift - 12:00-20:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/huDjsRrMxbdhfp1YKPUvRM/remote-1265-%7C-data-entry-specialist-no-experience---day-shift---12%3A00-20%3A00-in-ukraine-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264070,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "5898b50a-2419-4fa7-898b-e10293bc9223",
-      "jobId": 673624557,
-      "source": "workable",
-      "sourceKey": "wk:673624557",
-      "jobTitle": "1264 | Data Entry Specialist no experience Part time 11:00-16:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/vppbkHSj7oJ4WUpXhk3Fps/remote-1264-%7C-data-entry-specialist-no-experience-part-time-11%3A00-16%3A00-in-chernivtsi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264068,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "f86084a0-1cc5-48e3-92e0-dc121af58528",
-      "jobId": 647232247,
-      "source": "workable",
-      "sourceKey": "wk:647232247",
-      "jobTitle": "1264 | Data Entry Specialist no experience Part time 11:00-16:00 — Intetics",
-      "jobUrl": "https://jobs.workable.com/view/4fhpcYStQqjdR4TD2CCZ7P/remote-1264-%7C-data-entry-specialist-no-experience-part-time-11%3A00-16%3A00-in-khmelnytskyi-at-intetics",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264067,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7952b879-aedb-4fd6-9110-7af39d9138c8",
-      "jobId": 412003012,
-      "source": "weworkremotely",
-      "sourceKey": "wwr:412003012",
-      "jobTitle": "APAC Lead Generation Manager – E-commerce & Digital Platforms — Pulse iD",
-      "jobUrl": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264066,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c854195d-dc5e-46d3-a437-e19ee6073a2b",
-      "jobId": 803981993,
-      "source": "workable",
-      "sourceKey": "wk:803981993",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/dUUPA1SBvrUWqk3X1maAG5/remote-quickbooks-online-bookkeeper-in-arizona-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264064,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1aa7787a-6f50-4325-b4e9-ac98ec79224b",
-      "jobId": 54390981,
-      "source": "workable",
-      "sourceKey": "wk:54390981",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/gNHcC9XY5EoZAiYbJRFN4r/remote-quickbooks-online-bookkeeper-in-florida-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264063,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0b06f58d-098e-4b68-a88b-085f7bf86b8a",
-      "jobId": 786656634,
-      "source": "workable",
-      "sourceKey": "wk:786656634",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/pLT6t7gwozBUBqncxbVnFT/remote-quickbooks-online-bookkeeper-in-idaho-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264062,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "49016d4e-8555-4d54-919c-c4d1d17ebc12",
-      "jobId": 898221248,
-      "source": "workable",
-      "sourceKey": "wk:898221248",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/9uzV6dGrwgaRLdQQ9Nzxvk/remote-quickbooks-online-bookkeeper-in-utah-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264061,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ee411d91-8c52-46ad-9644-1489ee9bd41d",
-      "jobId": 804960760,
-      "source": "workable",
-      "sourceKey": "wk:804960760",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/9hWeQEaShUPJTQt4W6fNN3/remote-quickbooks-online-bookkeeper-in-wisconsin-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264059,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "f4586b2c-0e35-4609-87a5-993ec039c12a",
-      "jobId": 239162574,
-      "source": "workable",
-      "sourceKey": "wk:239162574",
-      "jobTitle": "QuickBooks Online Bookkeeper — Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity",
-      "jobUrl": "https://jobs.workable.com/view/kW5PhwnWDjWJAtbzE6QU4f/remote-quickbooks-online-bookkeeper-in-texas-at-paul-w-carlson%2C-cpa-llc---law-firm-velocity---ae-velocity",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264058,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "bed3bb85-1819-4614-b6e3-b7fe05f3b482",
-      "jobId": 665034,
-      "source": "truelancer",
-      "sourceKey": "tl:665034",
-      "jobTitle": "Data Entry Specialist for WhatsApp Contacts",
-      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-specialist-for-whatsapp-contacts-665034",
-      "budgetLabel": "₹5,999 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264057,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "add0bb8d-a98c-4992-a316-0e81714c7250",
-      "jobId": 664637,
-      "source": "truelancer",
-      "sourceKey": "tl:664637",
-      "jobTitle": "Data Entry Expert for Hindi & English Typing",
-      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-expert-for-hindi-english-typing-664637",
-      "budgetLabel": "₹100 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264056,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6a8cb36d-8efb-436f-b5c7-b0ef9e7646eb",
-      "jobId": 664385,
-      "source": "truelancer",
-      "sourceKey": "tl:664385",
-      "jobTitle": "Copywriting and Hindi English Translation with Data Entry",
-      "jobUrl": "https://www.truelancer.com/freelance-project/copywriting-and-hindi-english-translation-with-data-entry-664385",
-      "budgetLabel": "₹2,000 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264054,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "903cd5fb-c59c-4f09-9e46-cc747d2380bf",
-      "jobId": 664085,
-      "source": "truelancer",
-      "sourceKey": "tl:664085",
-      "jobTitle": "Data Entry Operator Required for Excel and PDF Work",
-      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-operator-required-for-excel-and-pdf-work-664085",
-      "budgetLabel": "₹149 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264053,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fe2176bf-ba87-4c8d-a4d2-22f2bbd3811e",
-      "jobId": 663654,
-      "source": "truelancer",
-      "sourceKey": "tl:663654",
-      "jobTitle": "Remote Sales Executive for Digital Services",
-      "jobUrl": "https://www.truelancer.com/freelance-project/remote-sales-executive-for-digital-services-663654",
-      "budgetLabel": "₹10,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264052,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "378b382e-cb8c-4f3a-89cc-71b94d5e24ab",
-      "jobId": 663634,
-      "source": "truelancer",
-      "sourceKey": "tl:663634",
-      "jobTitle": "Accurate Data Entry and PDF to Word Conversion",
-      "jobUrl": "https://www.truelancer.com/freelance-project/accurate-data-entry-and-pdf-to-word-conversion-663634",
-      "budgetLabel": "₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264051,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ddea5990-4039-464b-b59f-88bb5496cfd3",
-      "jobId": 663586,
-      "source": "truelancer",
-      "sourceKey": "tl:663586",
-      "jobTitle": "Outbound Sales Professional for Lead Generation",
-      "jobUrl": "https://www.truelancer.com/freelance-project/outbound-sales-professional-for-lead-generation-663586",
-      "budgetLabel": "₹20,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264049,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "037bc119-fdb6-4aeb-9270-b44f1cf4f551",
-      "jobId": 663317,
-      "source": "truelancer",
-      "sourceKey": "tl:663317",
-      "jobTitle": "Digital Marketing and Lead Generation",
-      "jobUrl": "https://www.truelancer.com/freelance-project/digital-marketing-and-lead-generation-663317",
-      "budgetLabel": "₹100,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264048,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "8be6b923-ff8e-4b54-b44a-5f987ef1bf42",
-      "jobId": 662004,
-      "source": "truelancer",
-      "sourceKey": "tl:662004",
-      "jobTitle": "Google Sheets Users Needed for Chrome Extension Testing",
-      "jobUrl": "https://www.truelancer.com/freelance-project/google-sheets-users-needed-for-chrome-extension-testing-662004",
-      "budgetLabel": "$10 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264047,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "8b8a9d1c-5f45-4ff7-a4d3-c716f909494c",
+      "timestamp": 1798474916,
+      "source": "auto",
+      "fetchedCount": 2235,
+      "matchedCount": 446,
+      "newMatchesCount": 233,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "752c26dc-57a7-4217-9a8c-58777e5ece74",
       "timestamp": 1798474786,
@@ -4916,16 +4947,6 @@
       "matchedCount": 195,
       "newMatchesCount": 126,
       "sentCount": 50,
-      "status": "ok"
-    },
-    {
-      "id": "53bbc76f-fa21-4a88-8de9-e92aab591925",
-      "timestamp": 1798086220,
-      "source": "auto",
-      "fetchedCount": 366,
-      "matchedCount": 98,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
