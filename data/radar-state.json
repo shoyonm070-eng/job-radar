@@ -456,7 +456,12 @@
     40886605,
     40886623,
     40886644,
-    40886665
+    40886665,
+    40886709,
+    40886727,
+    40886739,
+    40886740,
+    40886742
   ],
   "sentTruelancerIds": [
     655222,
@@ -588,6 +593,91 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "a99bf632-f0af-46d3-a3ee-9cbd91e04365",
+      "jobId": 40886742,
+      "source": "freelancer",
+      "sourceKey": "40886742",
+      "jobTitle": "Enter Customer Data From PDFs",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Enter-Customer-Data-From-PDFs",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction"
+      ],
+      "sentAt": 1798451116,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "776634d4-c5f3-4b72-9236-3e40b4cd72a6",
+      "jobId": 40886740,
+      "source": "freelancer",
+      "sourceKey": "40886740",
+      "jobTitle": "Creating Romanian Company Database -- 3",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database-40886740",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Data Entry",
+        "web scraping",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798451115,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "18d3c218-71fd-47d3-aa59-9203a7d641ea",
+      "jobId": 40886739,
+      "source": "freelancer",
+      "sourceKey": "40886739",
+      "jobTitle": "Accurate Data Entry and Typing",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Typing",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798451114,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cfef3a5d-f9f2-439f-87ba-0e2eb8cfeb34",
+      "jobId": 40886727,
+      "source": "freelancer",
+      "sourceKey": "40886727",
+      "jobTitle": "Business Development Partner – 30% Commission",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40886727",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798451113,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6d737a4a-9980-4c8c-83d5-1f5e361b6900",
+      "jobId": 40886709,
+      "source": "freelancer",
+      "sourceKey": "40886709",
+      "jobTitle": "Meta Ads Audit & Growth Manager",
+      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Audit-Growth-Manager",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798451112,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "472e9b18-e165-47e3-9b75-4693ca7eb656",
       "jobId": 40886665,
@@ -3811,89 +3901,19 @@
       "sentAt": 1798263867,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f0094c41-cb0e-4d63-b990-289877fa8687",
-      "jobId": 40882789,
-      "source": "freelancer",
-      "sourceKey": "40882789",
-      "jobTitle": "Tally Sales Invoice Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Data-Entry",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263866,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "58f95d8c-472a-4890-b3b0-0aef9ca42cd5",
-      "jobId": 40882736,
-      "source": "freelancer",
-      "sourceKey": "40882736",
-      "jobTitle": "PDF Contacts Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/PDF-Contacts-Data-Entry",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263864,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "43e95a05-aaae-40f5-b04b-cab24d1d7772",
-      "jobId": 40882731,
-      "source": "freelancer",
-      "sourceKey": "40882731",
-      "jobTitle": "Accurate Document-to-Sheets Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Document-Sheets-Data-Entry",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263863,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "50f63555-b7cc-4d70-8b44-3cdf59f9925c",
-      "jobId": 40882690,
-      "source": "freelancer",
-      "sourceKey": "40882690",
-      "jobTitle": "Online Data Entry Assistance",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Online-Data-Entry-Assistance",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263862,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "17953655-3d5c-4d84-82ca-10046d84511e",
-      "jobId": 40882663,
-      "source": "freelancer",
-      "sourceKey": "40882663",
-      "jobTitle": "Lead Generation for Lawn Services",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263860,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "acefafcb-e517-4a24-85d7-703260760028",
+      "timestamp": 1798451117,
+      "source": "auto",
+      "fetchedCount": 2170,
+      "matchedCount": 198,
+      "newMatchesCount": 5,
+      "sentCount": 5,
+      "status": "ok"
+    },
     {
       "id": "3f187aff-7832-4d7a-9dd5-83eed331f0e0",
       "timestamp": 1798447971,
@@ -4877,16 +4897,6 @@
     {
       "id": "139b594c-c33e-471f-8cc9-9d9cc84fe3e7",
       "timestamp": 1798085244,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "495924d8-0524-470b-95c5-1c2376291f15",
-      "timestamp": 1798085125,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
