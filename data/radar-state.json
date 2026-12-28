@@ -649,7 +649,26 @@
     40883775,
     40883766,
     40883810,
-    40883840
+    40883840,
+    40878712,
+    40878809,
+    40879909,
+    40880039,
+    40880066,
+    40880071,
+    40880075,
+    40880081,
+    40880127,
+    40880275,
+    40880654,
+    40881086,
+    40881342,
+    40881356,
+    40881554,
+    40881715,
+    40881708,
+    40881838,
+    40882583
   ],
   "sentTruelancerIds": [
     655222,
@@ -783,9 +802,348 @@
     "wk:594703332",
     "wk:33131482",
     "wk:786456768",
-    "wwr:396818034"
+    "wwr:396818034",
+    "wk:138115769"
   ],
   "deliveryHistory": [
+    {
+      "id": "171df251-d7cd-49f1-a78b-464b48eb9fd2",
+      "jobId": 40882583,
+      "source": "freelancer",
+      "sourceKey": "40882583",
+      "jobTitle": "Recreate Indian Momentum Stock Screener",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Recreate-Indian-Momentum-Stock-Screener",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475841,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9ee8326d-f164-47c2-a02c-492d25ef7f5e",
+      "jobId": 40881838,
+      "source": "freelancer",
+      "sourceKey": "40881838",
+      "jobTitle": "Sell VIP suite places for the Rolex 24 at Daytona (commission only)",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Sell-VIP-suite-places-for",
+      "budgetLabel": "$700–$1,200 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475840,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e13484d8-393e-4894-9419-3ee75e6936fc",
+      "jobId": 40881708,
+      "source": "freelancer",
+      "sourceKey": "40881708",
+      "jobTitle": "Build Integrated Bullion Trading Platform",
+      "jobUrl": "https://www.freelancer.com/projects/cloud-computing/Build-Integrated-Bullion-Trading",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475839,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "072ba2be-1eec-45c7-8dfa-d39222fb4276",
+      "jobId": 40881715,
+      "source": "freelancer",
+      "sourceKey": "40881715",
+      "jobTitle": "Build Bullion Trading ERP and Apps",
+      "jobUrl": "https://www.freelancer.com/projects/full-stack-development/Build-Bullion-Trading-ERP-Apps",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475837,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7962e849-9fb8-4f7e-a2be-99302ed22371",
+      "jobId": 40881554,
+      "source": "freelancer",
+      "sourceKey": "40881554",
+      "jobTitle": "تطوير بوت اتصال غرفة Linux",
+      "jobUrl": "https://www.freelancer.com/projects/nodejs/Linux",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475836,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e76d2b1a-1763-4e9d-a332-d022bd664ad7",
+      "jobId": 40881356,
+      "source": "freelancer",
+      "sourceKey": "40881356",
+      "jobTitle": "Full Stack Web Application Development",
+      "jobUrl": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-Web-Application-Development-40881356",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475835,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "77f67c00-86d8-4416-ad58-99c363f7884b",
+      "jobId": 40881342,
+      "source": "freelancer",
+      "sourceKey": "40881342",
+      "jobTitle": "I need usa only agents to generate their own inbound leads by using our proven blueprint, and fill out the provided forms and submit customer orders for cable. Internet and home phone services, including their homes or apartments. They will be paid after",
+      "jobUrl": "https://www.freelancer.com/projects/customer-service/need-usa-only-agents-generate",
+      "budgetLabel": "$1,000–$1,200 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475834,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "52e59ff2-3b9d-47d9-8e8e-475b6e36f7fc",
+      "jobId": 40881086,
+      "source": "freelancer",
+      "sourceKey": "40881086",
+      "jobTitle": "ML Robotics Surat Mumbai",
+      "jobUrl": "https://www.freelancer.com/projects/computer-vision/Robotics-Surat-Mumbai",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475833,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "bde274c9-c954-4784-8958-328609b4dedb",
+      "jobId": 40880654,
+      "source": "freelancer",
+      "sourceKey": "40880654",
+      "jobTitle": "AI Platform Development on AWS",
+      "jobUrl": "https://www.freelancer.com/projects/ai-development/Platform-Development-AWS",
+      "budgetLabel": "₹37,500–₹75,000 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475831,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dbaaa5d2-a9b8-4666-a9b0-9394ef84eedb",
+      "jobId": 40880275,
+      "source": "freelancer",
+      "sourceKey": "40880275",
+      "jobTitle": "Build Jarvis AI Analytics Assistant",
+      "jobUrl": "https://www.freelancer.com/projects/data-analytics/Build-Jarvis-Analytics-Assistant",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475830,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e22adb95-61a9-4bd3-8172-81531194a909",
+      "jobId": 40880127,
+      "source": "freelancer",
+      "sourceKey": "40880127",
+      "jobTitle": "Copy Product Details to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Copy-Product-Details-Excel",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Entry",
+        "web scraping",
+        "data extraction",
+        "scraping",
+        "data entry"
+      ],
+      "sentAt": 1798475829,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f87eab3d-ebdc-40c4-88b7-cdabe0efa525",
+      "jobId": 40880081,
+      "source": "freelancer",
+      "sourceKey": "40880081",
+      "jobTitle": "Copy Website Text to Excel -- 3",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880081",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798475828,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ebe0700d-b984-4719-b880-caccf4936a1d",
+      "jobId": 40880075,
+      "source": "freelancer",
+      "sourceKey": "40880075",
+      "jobTitle": "URGENT: Senior marketer, automations assistant! Multiple projects",
+      "jobUrl": "https://www.freelancer.com/projects/python/URGENT-Senior-marketer-automations",
+      "budgetLabel": "$2–$8 AUD/hr",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475827,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e24d9f53-287a-4328-96bd-6692e212af5f",
+      "jobId": 40880071,
+      "source": "freelancer",
+      "sourceKey": "40880071",
+      "jobTitle": "Copy Website Text to Excel -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880071",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798475825,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "496a52a0-16b8-4a89-ad66-7b62a13cdcb4",
+      "jobId": 40880066,
+      "source": "freelancer",
+      "sourceKey": "40880066",
+      "jobTitle": "Copy Website Text to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880066",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798475824,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e5f008d4-33d6-41cd-a752-5bffac91d23a",
+      "jobId": 40880039,
+      "source": "freelancer",
+      "sourceKey": "40880039",
+      "jobTitle": "Copy Website Text to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data extraction",
+        "data entry"
+      ],
+      "sentAt": 1798475823,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c3e8726e-4e39-4f64-b73f-e1f218c30a1b",
+      "jobId": 40879909,
+      "source": "freelancer",
+      "sourceKey": "40879909",
+      "jobTitle": "Ultra-Fast Depop Discord Listing Bot",
+      "jobUrl": "https://www.freelancer.com/projects/bot-development/Ultra-Fast-Depop-Discord-Listing",
+      "budgetLabel": "€30–€80 EUR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "web scraping",
+        "scraping",
+        "python automation"
+      ],
+      "sentAt": 1798475822,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d12eb417-20b6-4d3f-88e0-ea8dc0acea42",
+      "jobId": 138115769,
+      "source": "workable",
+      "sourceKey": "wk:138115769",
+      "jobTitle": "Senior Python Engineer (Django & Web Automation) — SPD Technology",
+      "jobUrl": "https://jobs.workable.com/view/kSpf7RvcPBPAYAW5WUXZQc/remote-senior-python-engineer-(django-%26-web-automation)-in-ukraine-at-spd-technology",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475821,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4ab528e1-0b62-4610-bdcc-eaf5ac7b5dc9",
+      "jobId": 40878809,
+      "source": "freelancer",
+      "sourceKey": "40878809",
+      "jobTitle": "High-Volume Google Search Data Scraper",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/High-Volume-Google-Search-Data",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Python",
+        "web scraping",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798475819,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9524bc2c-c7ac-4c98-9cd0-6bacfda0b1f5",
+      "jobId": 40878712,
+      "source": "freelancer",
+      "sourceKey": "40878712",
+      "jobTitle": "Automate End-to-End Playwright Flow - 22/12/2026 01:44 EST",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-End-End-Playwright-Flow",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "web scraping",
+        "scraping",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798475818,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "cb08a8d0-8a5a-4964-924d-4ccc37d47eb9",
       "jobId": 40883840,
@@ -3652,340 +4010,19 @@
       "sentAt": 1798474763,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c8577a99-807a-4e69-9709-dcb90a88997c",
-      "jobId": 40887018,
-      "source": "freelancer",
-      "sourceKey": "40887018",
-      "jobTitle": "Data entry  - 28/12/2026 08:28 EST",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Data-entry-EST-40887018",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798466844,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "0a086be5-2115-4719-ac55-dbaaf9241261",
-      "jobId": 40887033,
-      "source": "freelancer",
-      "sourceKey": "40887033",
-      "jobTitle": "Forex Lead Generation Campaign Setup",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Forex-Lead-Generation-Campaign-Setup",
-      "budgetLabel": "€250–€750 EUR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798466843,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7919fb7e-a99e-450f-82ae-075530a9fd79",
-      "jobId": 40886992,
-      "source": "freelancer",
-      "sourceKey": "40886992",
-      "jobTitle": "Google Ads Leads for Consulting",
-      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Leads-for-Consulting",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798463060,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c13054d3-0094-4970-9dcd-b2c5accf9b19",
-      "jobId": 40886920,
-      "source": "freelancer",
-      "sourceKey": "40886920",
-      "jobTitle": "Excel Data Entry and Formatting",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Formatting-40886920",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798459800,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "87a4e414-3269-41f9-b718-b80c4c5e767b",
-      "jobId": 40886909,
-      "source": "freelancer",
-      "sourceKey": "40886909",
-      "jobTitle": "Correct Hotel Listings Immediately",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Correct-Hotel-Listings-Immediately",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798459799,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "caac1bea-eadf-474f-aa72-df74c981c4b8",
-      "jobId": 40886861,
-      "source": "freelancer",
-      "sourceKey": "40886861",
-      "jobTitle": "Google & Meta Lead Generation Ads -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Meta-Lead-Generation-Ads",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798457073,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4094d702-c183-447e-9248-505e5d06b2ee",
-      "jobId": 40886850,
-      "source": "freelancer",
-      "sourceKey": "40886850",
-      "jobTitle": "Drive SaaS Paid Customer Growth",
-      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Customer-Growth",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798457072,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "b51f0c74-6404-4789-b66c-a7de1c4815b9",
-      "jobId": 40886845,
-      "source": "freelancer",
-      "sourceKey": "40886845",
-      "jobTitle": "Grow B2B Leather Sales in united states",
-      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Grow-Leather-Sales-united-states",
-      "budgetLabel": "₹5,000–₹6,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798457071,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9e066741-e66d-4bd4-a1e1-f2d898629f7a",
-      "jobId": 40886831,
-      "source": "freelancer",
-      "sourceKey": "40886831",
-      "jobTitle": "Email search and otreach for web scraping business",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Email-search-otreach-for-web",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Mining",
-        "Lead Generation",
-        "web scraping",
-        "scraping",
-        "data mining"
-      ],
-      "sentAt": 1798457070,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d151658f-c374-4ad2-9d84-c051f6263d65",
-      "jobId": 40886819,
-      "source": "freelancer",
-      "sourceKey": "40886819",
-      "jobTitle": "Maritime Software Sales & Support Specialist -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/logistics-shipping/Maritime-Software-Sales-Support",
-      "budgetLabel": "€250–€750 EUR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798454122,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2c28d508-051c-4a59-a755-0f715cb5652a",
-      "jobId": 40886671,
-      "source": "freelancer",
-      "sourceKey": "40886671",
-      "jobTitle": "Excel Data Entry Support",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Support-40886671",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798454121,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "edd592a8-5b9d-4ced-8b2b-f3a13673a61c",
-      "jobId": 40886794,
-      "source": "freelancer",
-      "sourceKey": "40886794",
-      "jobTitle": "Manual Data Entry Work -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Manual-Data-Entry-Work",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798454120,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "560946da-489a-4de6-8c7c-4b336fda84d4",
-      "jobId": 40886788,
-      "source": "freelancer",
-      "sourceKey": "40886788",
-      "jobTitle": "Virtual Assistant–Administration,Procurement&Accounts Support",
-      "jobUrl": "https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Administration-40886788",
-      "budgetLabel": "$15–$25 AUD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798454119,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a99bf632-f0af-46d3-a3ee-9cbd91e04365",
-      "jobId": 40886742,
-      "source": "freelancer",
-      "sourceKey": "40886742",
-      "jobTitle": "Enter Customer Data From PDFs",
-      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Enter-Customer-Data-From-PDFs",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798451116,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "776634d4-c5f3-4b72-9236-3e40b4cd72a6",
-      "jobId": 40886740,
-      "source": "freelancer",
-      "sourceKey": "40886740",
-      "jobTitle": "Creating Romanian Company Database -- 3",
-      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database-40886740",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Scraping",
-        "Data Entry",
-        "web scraping",
-        "data scraping",
-        "scraping"
-      ],
-      "sentAt": 1798451115,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "18d3c218-71fd-47d3-aa59-9203a7d641ea",
-      "jobId": 40886739,
-      "source": "freelancer",
-      "sourceKey": "40886739",
-      "jobTitle": "Accurate Data Entry and Typing",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Typing",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798451114,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "cfef3a5d-f9f2-439f-87ba-0e2eb8cfeb34",
-      "jobId": 40886727,
-      "source": "freelancer",
-      "sourceKey": "40886727",
-      "jobTitle": "Business Development Partner – 30% Commission",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40886727",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798451113,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6d737a4a-9980-4c8c-83d5-1f5e361b6900",
-      "jobId": 40886709,
-      "source": "freelancer",
-      "sourceKey": "40886709",
-      "jobTitle": "Meta Ads Audit & Growth Manager",
-      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Audit-Growth-Manager",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798451112,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "472e9b18-e165-47e3-9b75-4693ca7eb656",
-      "jobId": 40886665,
-      "source": "freelancer",
-      "sourceKey": "40886665",
-      "jobTitle": "Looking for a Lead Generation / Business Development Manager for Long-Term Cooperation",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Looking-for-Lead-Generation-Business",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798447970,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "cfab0457-0ee1-43ea-bfb3-0aab77f2ecc3",
-      "jobId": 40886644,
-      "source": "freelancer",
-      "sourceKey": "40886644",
-      "jobTitle": "NVivo Qualitative Data Analysis – Scope of Work and Required Deliverables",
-      "jobUrl": "https://www.freelancer.com/projects/qualitative-research/NVivo-Qualitative-Data-Analysis-Scope",
-      "budgetLabel": "$200–$300 USD",
-      "matchedSkills": [
-        "Data Mining",
-        "data mining"
-      ],
-      "sentAt": 1798447969,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e64d601b-70d9-466a-a6ad-04e662f21a57",
+      "timestamp": 1798475842,
+      "source": "auto",
+      "fetchedCount": 2277,
+      "matchedCount": 445,
+      "newMatchesCount": 73,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "e943230d-0ffe-400c-be53-46d306e0c2e2",
       "timestamp": 1798475718,
@@ -4971,16 +5008,6 @@
       "timestamp": 1798265063,
       "source": "auto",
       "fetchedCount": 2255,
-      "matchedCount": 195,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "42d909b6-d0e8-4a58-83ee-95cf8dd51939",
-      "timestamp": 1798264917,
-      "source": "auto",
-      "fetchedCount": 2214,
       "matchedCount": 195,
       "newMatchesCount": 0,
       "sentCount": 0,
