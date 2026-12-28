@@ -89,31 +89,125 @@ function expandKeywordVariants(rawKw: string): string[] {
 
   if (norm === 'lead generation') {
     variants.add('leads generation');
+    variants.add('lead gen');
+    variants.add('b2b lead');
+    variants.add('b2b leads');
+    variants.add('b2b lead generation');
+    variants.add('prospect list');
+    variants.add('lead list');
+    variants.add('linkedin leads');
+    variants.add('verified emails');
+    variants.add('verified email');
+    variants.add('contact list');
+    variants.add('email list');
   } else if (norm === 'leads generation') {
     variants.add('lead generation');
+    variants.add('lead gen');
+    variants.add('b2b leads');
   } else if (norm === 'scraping') {
     variants.add('scrape');
     variants.add('scraper');
     variants.add('scraped');
+    variants.add('scrapper');
+    variants.add('scrapping');
   } else if (norm === 'web scraping') {
     variants.add('website scraping');
     variants.add('web scraper');
     variants.add('web scrape');
+    variants.add('scrape website');
+    variants.add('scrape product');
+    variants.add('scrape products');
+    variants.add('scrape data');
+    variants.add('scrape prices');
+    variants.add('website scraper');
+    variants.add('site scraping');
+    variants.add('web crawler');
+    variants.add('web crawling');
+    variants.add('scrapy');
+    variants.add('beautifulsoup');
+    variants.add('bs4');
+    variants.add('playwright');
+    variants.add('puppeteer');
   } else if (norm === 'data scraping') {
     variants.add('data scraper');
     variants.add('data scrape');
+    variants.add('scrape data');
+    variants.add('email scraping');
+    variants.add('email scraper');
+    variants.add('email extraction');
+    variants.add('email collection');
+    variants.add('email finding');
+    variants.add('email finder');
+    variants.add('collect email');
+    variants.add('collect emails');
+    variants.add('find emails');
+    variants.add('company email');
+    variants.add('company emails');
+    variants.add('contact extraction');
+    variants.add('contact scraping');
+    variants.add('contact list');
+    variants.add('email list');
+    variants.add('email database');
   } else if (norm === 'data extraction') {
     variants.add('extract data');
     variants.add('extracting data');
+    variants.add('extract website');
+    variants.add('extract product');
+    variants.add('extract online');
+    variants.add('extract text');
+    variants.add('extract table');
+    variants.add('extract tables');
+    variants.add('extract email');
+    variants.add('extract emails');
+    variants.add('extract contact');
+    variants.add('extract contacts');
+    variants.add('extract info');
+    variants.add('extract information');
+    variants.add('copy website');
+    variants.add('data collection');
+  } else if (norm === 'python automation') {
+    variants.add('python bot');
+    variants.add('python script');
+    variants.add('automate with python');
+    variants.add('web automation');
+    variants.add('browser automation');
+    variants.add('website automation');
+    variants.add('selenium');
+    variants.add('playwright');
+    variants.add('puppeteer');
+    variants.add('scraping bot');
+    variants.add('automation bot');
+    variants.add('checkout bot');
+    variants.add('listing bot');
+    variants.add('workflow automation');
+    variants.add('task automation');
+    variants.add('automate website');
+    variants.add('automate form');
+    variants.add('automate login');
+    variants.add('window automation');
+  } else if (norm === 'python web scraping') {
+    variants.add('python scraping');
+    variants.add('python scraper');
+    variants.add('python scrape');
+    variants.add('scrapy');
+    variants.add('beautifulsoup');
+    variants.add('selenium');
+    variants.add('playwright');
+  } else if (norm === 'data entry') {
+    variants.add('excel entry');
+    variants.add('into excel');
+    variants.add('to excel');
+    variants.add('spreadsheet entry');
+    variants.add('pdf to excel');
+    variants.add('tables to excel');
+    variants.add('scanned text entry');
+    variants.add('copy paste');
   } else if (norm === 'quickbooks') {
     variants.add('quick books');
     variants.add('intuit quickbooks');
   } else if (norm === 'intuit quickbooks') {
     variants.add('quickbooks');
     variants.add('quick books');
-  } else if (norm === 'python web scraping') {
-    variants.add('python scraping');
-    variants.add('python scraper');
   }
 
   return Array.from(variants);
@@ -151,7 +245,7 @@ export function isCoreSpecificSkill(skillName: string): boolean {
   return norm !== 'python' && norm !== 'automation';
 }
 
-/** হাই-প্রিসিশন স্কিল — এগুলো ট্যাগ থাকলে কাজটি আসলেই স্ক্র্যাপিং/এক্সট্র্যাকশন/মাইনিং/QuickBooks হওয়ার সম্ভাবনা অনেক বেশি */
+/** হাই-প্রিসিশন স্কিল — এগুলো ট্যাগ থাকলে কাজটি আসলেই স্ক্র্যাপিং/এক্সট্র্যাকশন/অটোমেশন/মাইনিং/QuickBooks হওয়ার সম্ভাবনা অনেক বেশি */
 export function isHighPrecisionSkill(skillName: string): boolean {
   const norm = normalizeForMatch(skillName);
   return (
@@ -159,13 +253,23 @@ export function isHighPrecisionSkill(skillName: string): boolean {
     norm === 'data scraping' ||
     norm === 'data extraction' ||
     norm === 'web crawling' ||
+    norm === 'web crawler' ||
     norm === 'scrapy' ||
     norm === 'beautifulsoup' ||
     norm === 'selenium' ||
+    norm === 'selenium webdriver' ||
+    norm === 'playwright' ||
+    norm === 'puppeteer' ||
     norm === 'data mining' ||
     norm === 'intuit quickbooks' ||
     norm === 'quickbooks'
   );
+}
+
+/** একটি প্রজেক্টে Python + Automation একসাথে আছে কিনা যাচাই করে (আসল Python/Website অটোমেশন জব ধরার জন্য) */
+export function hasPythonAutomationCombo(matchedSkills: string[]): boolean {
+  const norms = new Set(matchedSkills.map((s) => normalizeForMatch(s)));
+  return norms.has('python') && norms.has('automation');
 }
 
 /** বাদ দেওয়ার কিওয়ার্ড (excludeKeywords) আছে কিনা যাচাই করে */
