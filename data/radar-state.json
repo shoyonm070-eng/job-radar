@@ -471,7 +471,8 @@
     40886850,
     40886861,
     40886909,
-    40886920
+    40886920,
+    40886992
   ],
   "sentTruelancerIds": [
     655222,
@@ -603,6 +604,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "7919fb7e-a99e-450f-82ae-075530a9fd79",
+      "jobId": 40886992,
+      "source": "freelancer",
+      "sourceKey": "40886992",
+      "jobTitle": "Google Ads Leads for Consulting",
+      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Leads-for-Consulting",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798463060,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c13054d3-0094-4970-9dcd-b2c5accf9b19",
       "jobId": 40886920,
@@ -3897,27 +3914,19 @@
       "sentAt": 1798263881,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a9a48f73-ecf7-438a-843b-6089f4c1ed75",
-      "jobId": 40883227,
-      "source": "freelancer",
-      "sourceKey": "40883227",
-      "jobTitle": "Extract Product Details Into Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Product-Details-Into-Excel",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798263880,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "542848ce-a534-45f2-af2a-7b9ce07836b2",
+      "timestamp": 1798463061,
+      "source": "auto",
+      "fetchedCount": 2181,
+      "matchedCount": 196,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "82bfc21c-f21a-4e53-addb-72e1f30c934c",
       "timestamp": 1798459801,
@@ -4906,16 +4915,6 @@
       "matchedCount": 99,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "f1489301-f04a-48e7-898c-8274550ff239",
-      "timestamp": 1798085610,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
