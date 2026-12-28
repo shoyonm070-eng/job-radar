@@ -448,7 +448,8 @@
     40886078,
     40886126,
     40886138,
-    40886144
+    40886144,
+    40886230
   ],
   "sentTruelancerIds": [
     655222,
@@ -579,6 +580,22 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "ba1ebfb3-b560-402c-b6ed-1d421662e7c8",
+      "jobId": 40886230,
+      "source": "freelancer",
+      "sourceKey": "40886230",
+      "jobTitle": "Sales Partner for SME Growth",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Sales-Partner-for-SME-Growth",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798424952,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "60fa9847-09b6-4282-ba4d-0f538e47006e",
       "jobId": 40886144,
@@ -3872,29 +3889,19 @@
       "sentAt": 1798263850,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "43b36730-8976-4e7e-bf0b-1a38e6876e18",
-      "jobId": 40882020,
-      "source": "freelancer",
-      "sourceKey": "40882020",
-      "jobTitle": "Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List",
-      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Egypt-Tile-Importer-Market-Research",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Scraping",
-        "Data Entry",
-        "Lead Generation",
-        "data scraping",
-        "scraping",
-        "lead generation"
-      ],
-      "sentAt": 1798263849,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "45b8249a-97a7-46b3-9e82-8366eef3ef3d",
+      "timestamp": 1798424953,
+      "source": "auto",
+      "fetchedCount": 2206,
+      "matchedCount": 223,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "62c7d609-8f9f-4023-b8c2-1b7a262b5658",
       "timestamp": 1798421824,
@@ -4878,16 +4885,6 @@
     {
       "id": "f00a890b-05de-438b-bc57-36bb652475a5",
       "timestamp": 1798084379,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d1925ee2-20f5-4931-a76c-f0869b0544cf",
-      "timestamp": 1798084253,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
