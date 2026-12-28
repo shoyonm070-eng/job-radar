@@ -534,7 +534,27 @@
     40886364,
     40886375,
     40886377,
-    40886422
+    40886422,
+    40885635,
+    40885641,
+    40885640,
+    40885727,
+    40885746,
+    40885778,
+    40885781,
+    40885836,
+    40885861,
+    40885864,
+    40885615,
+    40885941,
+    40885966,
+    40885972,
+    40885971,
+    40885973,
+    40884829,
+    40886062,
+    40886071,
+    40886104
   ],
   "sentTruelancerIds": [
     655222,
@@ -666,6 +686,326 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "2293ab6e-add8-4d51-b616-c59a8f1145f1",
+      "jobId": 40886104,
+      "source": "freelancer",
+      "sourceKey": "40886104",
+      "jobTitle": "Commission-Based Legal Subscription Closers",
+      "jobUrl": "https://www.freelancer.com/projects/customer-service/Commission-Based-Legal-Subscription",
+      "budgetLabel": "$5,000–$10,000 CAD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475120,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "da4539c9-5f20-4445-a276-7753691d6ba4",
+      "jobId": 40886071,
+      "source": "freelancer",
+      "sourceKey": "40886071",
+      "jobTitle": "广东本地包裹验货拍摄助手",
+      "jobUrl": "https://www.freelancer.com/projects/photography/project-40886071",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475119,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f3531b6a-1ddd-4193-8526-27a30b2bcfe3",
+      "jobId": 40886062,
+      "source": "freelancer",
+      "sourceKey": "40886062",
+      "jobTitle": "Manage LinkedIn Engagement and Leads",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Manage-LinkedIn-Engagement-Leads",
+      "budgetLabel": "$30–$250 CAD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475118,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b11adbff-5325-420c-88ff-3fdc030f5cc2",
+      "jobId": 40884829,
+      "source": "freelancer",
+      "sourceKey": "40884829",
+      "jobTitle": "Commission-Only Closer + Referral Partners — $500 Per Closed Client",
+      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Commission-Only-Cold-Caller-Closer",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475116,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d46cccdf-63d0-4ef9-bb5d-d1fe6ffb3823",
+      "jobId": 40885973,
+      "source": "freelancer",
+      "sourceKey": "40885973",
+      "jobTitle": "Transcribe Handwritten Novel Draft",
+      "jobUrl": "https://www.freelancer.com/projects/transcription/Transcribe-Handwritten-Novel-Draft",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475115,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b0c8da77-0a45-4f3a-83aa-9f762326718a",
+      "jobId": 40885971,
+      "source": "freelancer",
+      "sourceKey": "40885971",
+      "jobTitle": "Convert PDF Into Editable Word",
+      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Into-Editable-Word",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475114,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0de3b86a-99c3-4d73-b9d2-d8784c320b10",
+      "jobId": 40885972,
+      "source": "freelancer",
+      "sourceKey": "40885972",
+      "jobTitle": "Location-Based Matching Web & Mobile Platform (Next.js, Flutter, PostgreSQL/PostGIS)",
+      "jobUrl": "https://www.freelancer.com/projects/android/Location-Based-Matching-Web-Mobile",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475113,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "5fd4d67a-28d7-4d0a-9d51-09149cad7e38",
+      "jobId": 40885966,
+      "source": "freelancer",
+      "sourceKey": "40885966",
+      "jobTitle": "Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads",
+      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-siwan",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475112,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d6861a47-0ed9-4607-9e04-944b778e72c5",
+      "jobId": 40885941,
+      "source": "freelancer",
+      "sourceKey": "40885941",
+      "jobTitle": "Combine Code Into Complete Workflow",
+      "jobUrl": "https://www.freelancer.com/projects/coding/Combine-Code-Into-Complete-Workflow",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475111,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2054d0ab-b308-4a79-a61a-6b47a9335b44",
+      "jobId": 40885615,
+      "source": "freelancer",
+      "sourceKey": "40885615",
+      "jobTitle": "AI Automation for Finance Marketing Data",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-for-Finance-Marketing-Data",
+      "budgetLabel": "£20–£250 GBP",
+      "matchedSkills": [
+        "Automation",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475109,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4ca360a6-944f-48fc-beb5-007c02ea273a",
+      "jobId": 40885864,
+      "source": "freelancer",
+      "sourceKey": "40885864",
+      "jobTitle": "Automated Ad Viewing Rewards Platform",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automated-Viewing-Rewards-Platform",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475108,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "714d5d51-0cd9-400c-8a2c-ad3a502ade02",
+      "jobId": 40885861,
+      "source": "freelancer",
+      "sourceKey": "40885861",
+      "jobTitle": "Compliant Facebook Ads for injections",
+      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Compliant-Facebook-Ads-for-injections",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475107,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d540169f-3003-4e10-90b6-2835bedfd153",
+      "jobId": 40885836,
+      "source": "freelancer",
+      "sourceKey": "40885836",
+      "jobTitle": "Bot Python per Alert Telegram",
+      "jobUrl": "https://www.freelancer.com/projects/api-integration/Bot-Python-per-Alert-Telegram",
+      "budgetLabel": "€100–€1,000 EUR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798475106,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "88260c63-3f9c-42d5-91f3-9a62f4b08715",
+      "jobId": 40885781,
+      "source": "freelancer",
+      "sourceKey": "40885781",
+      "jobTitle": "Social Media Growth Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/video-editing/Social-Media-Growth-Specialist-40885781",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475105,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "23a98d83-8869-4f91-921d-b0d2295ba7ae",
+      "jobId": 40885778,
+      "source": "freelancer",
+      "sourceKey": "40885778",
+      "jobTitle": "Affiliate Sales Reps for YouTube Video Ads",
+      "jobUrl": "https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Sales-Reps-for-YouTube",
+      "budgetLabel": "$624–$625 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475104,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "007e952b-a86a-4380-80dd-dd9d13e7d6a2",
+      "jobId": 40885746,
+      "source": "freelancer",
+      "sourceKey": "40885746",
+      "jobTitle": "Facebook Marketplace VIN Lead Automation",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Facebook-Marketplace-VIN-Lead-Automation",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475103,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dd9baff3-1325-4ae2-b697-ce33cdabec47",
+      "jobId": 40885727,
+      "source": "freelancer",
+      "sourceKey": "40885727",
+      "jobTitle": "Authorized Vehicle Connection Search",
+      "jobUrl": "https://www.freelancer.com/projects/research/Authorized-Vehicle-Connection-Search",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475101,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c1579335-c83f-40b1-ad0a-485e44844736",
+      "jobId": 40885640,
+      "source": "freelancer",
+      "sourceKey": "40885640",
+      "jobTitle": "Janitorial Sales Specialist Needed",
+      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Janitorial-Sales-Specialist-Needed",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475100,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c4096dfc-97c3-4156-b6cf-1b9d4d46d5e8",
+      "jobId": 40885641,
+      "source": "freelancer",
+      "sourceKey": "40885641",
+      "jobTitle": "Tally Prime Sales & Reconciliation",
+      "jobUrl": "https://www.freelancer.com/projects/bookkeeping/Tally-Prime-Sales-Reconciliation",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475099,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "799e3e9d-9dad-44df-a1da-5a7c2645cc09",
+      "jobId": 40885635,
+      "source": "freelancer",
+      "sourceKey": "40885635",
+      "jobTitle": "Tally Sales Invoice Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry-40885635",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475098,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "07028c2f-0a78-42d4-88e0-8d9995b22c59",
       "jobId": 40886422,
@@ -3622,345 +3962,19 @@
       "sentAt": 1798264250,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "267447b6-add2-4645-a9aa-786a80a50171",
-      "jobId": 624732,
-      "source": "truelancer",
-      "sourceKey": "tl:624732",
-      "jobTitle": "QuickBooks to GNU Cash Data Conversion",
-      "jobUrl": "https://www.truelancer.com/freelance-project/quickbooks-to-gnu-cash-data-conversion-624732",
-      "budgetLabel": "$200 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798264249,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "acef009c-a85a-443a-b1ee-18bbfff08244",
-      "jobId": 621395,
-      "source": "truelancer",
-      "sourceKey": "tl:621395",
-      "jobTitle": "Medical Device Database Building",
-      "jobUrl": "https://www.truelancer.com/freelance-project/medical-device-database-building-621395",
-      "budgetLabel": "$6 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "scraping"
-      ],
-      "sentAt": 1798264247,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "8c843867-96d3-498b-b1ea-0fc432651b26",
-      "jobId": 621061,
-      "source": "truelancer",
-      "sourceKey": "tl:621061",
-      "jobTitle": "AI Workflow & Automation Engineer  for UX, data and customer operations CET Timezone +/  2 Hrs",
-      "jobUrl": "https://www.truelancer.com/freelance-project/ai-workflow-automation-engineer-for-ux-data-and-customer-operations-cet-timezone-2-hrs-621061",
-      "budgetLabel": "$10 USD/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "Automation",
-        "lead generation"
-      ],
-      "sentAt": 1798264246,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9a62f40f-85b9-4ed3-a5e8-9e94fd104b13",
-      "jobId": 396818034,
-      "source": "weworkremotely",
-      "sourceKey": "wwr:396818034",
-      "jobTitle": "Remote Data Entry Clerk — NoGigiddy",
-      "jobUrl": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798264245,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d0e12790-cecd-478c-8f0c-1badf8cc2030",
-      "jobId": 613954,
-      "source": "truelancer",
-      "sourceKey": "tl:613954",
-      "jobTitle": "Need to bypass hcaptcha pour scraper un site.",
-      "jobUrl": "https://www.truelancer.com/freelance-project/need-to-bypass-hcaptcha-pour-scraper-un-site-613954",
-      "budgetLabel": "$100 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264244,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "62fda0ee-4b9d-4d65-b0aa-44039dceb0b4",
-      "jobId": 786456768,
-      "source": "workable",
-      "sourceKey": "wk:786456768",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/hQCvSBGV6QbR7jL7E32jng/remote-digital-lead-generation-manager-in-philippines-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264242,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "49dd5d61-c048-4062-acc6-c6e4cf157079",
-      "jobId": 33131482,
-      "source": "workable",
-      "sourceKey": "wk:33131482",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/a82nCYFNYwm7nRF5cMQqfu/remote-digital-lead-generation-manager-in-slovakia-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264241,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d4b98e3c-3571-4d09-901d-0882d31f5f90",
-      "jobId": 594703332,
-      "source": "workable",
-      "sourceKey": "wk:594703332",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/fnDMK7CPjKhN6bWvF5Geh8/remote-digital-lead-generation-manager-in-lisbon-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264240,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a53e3eba-7172-4ebc-b893-b0b2813468ef",
-      "jobId": 770228467,
-      "source": "workable",
-      "sourceKey": "wk:770228467",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/sNMQuWfizzipnvW96avE1T/remote-digital-lead-generation-manager-in-edinburgh-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264238,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "f668fb15-f9c8-4d95-a903-187e750faf9c",
-      "jobId": 180515219,
-      "source": "workable",
-      "sourceKey": "wk:180515219",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/qgCyRFDaydz77C3BvvU7yc/remote-digital-lead-generation-manager-in-lisbon-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264237,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1c566e4b-a707-4ede-89ce-013cedb1af0b",
-      "jobId": 706297146,
-      "source": "workable",
-      "sourceKey": "wk:706297146",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/evC4utQREKSjJiAH2322u9/remote-digital-lead-generation-manager-in-slovakia-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264236,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "054fa8cd-5ce0-4a3d-855a-6abf87de2dc7",
-      "jobId": 27186713,
-      "source": "workable",
-      "sourceKey": "wk:27186713",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/5beUZAWPbrebV13k8ervUU/remote-digital-lead-generation-manager-in-philippines-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264235,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "84a09ca8-1e2c-4bef-9401-e2b04ae3898f",
-      "jobId": 219280184,
-      "source": "workable",
-      "sourceKey": "wk:219280184",
-      "jobTitle": "Digital Lead Generation Manager — MaxAccelerate",
-      "jobUrl": "https://jobs.workable.com/view/3jgPvqFUsz6m3ExvfGXngb/remote-digital-lead-generation-manager-in-edinburgh-at-maxaccelerate",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264233,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "951c9a8c-6dbb-49ac-88e5-6088012bc7a1",
-      "jobId": 612164,
-      "source": "truelancer",
-      "sourceKey": "tl:612164",
-      "jobTitle": "I need data scraping work to be carried out from a set of pdf documents",
-      "jobUrl": "https://www.truelancer.com/freelance-project/i-need-data-scraping-work-to-be-carried-out-from-a-set-of-pdf-documents-612164",
-      "budgetLabel": "₹2,500 INR",
-      "matchedSkills": [
-        "Data Scraping",
-        "data scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264232,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c750a892-4972-4725-9af6-8452ca93c9a4",
-      "jobId": 609820,
-      "source": "truelancer",
-      "sourceKey": "tl:609820",
-      "jobTitle": "Looking for web scraping to download social media content",
-      "jobUrl": "https://www.truelancer.com/freelance-project/looking-for-web-scraping-to-download-social-media-content-609820",
-      "budgetLabel": "₹30,000 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264231,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "1b556f6f-eadd-49ed-ba93-59a2eba7e054",
-      "jobId": 609733,
-      "source": "truelancer",
-      "sourceKey": "tl:609733",
-      "jobTitle": "Dabble betting app scraping",
-      "jobUrl": "https://www.truelancer.com/freelance-project/dabble-betting-app-scraping-609733",
-      "budgetLabel": "$100 USD",
-      "matchedSkills": [
-        "Data Scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264230,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "813e3cda-a6c2-4bbb-963c-5bc5a0b0f12b",
-      "jobId": 608887,
-      "source": "truelancer",
-      "sourceKey": "tl:608887",
-      "jobTitle": "I am looking for a senior python scraper",
-      "jobUrl": "https://www.truelancer.com/freelance-project/i-am-looking-for-a-senior-python-scraper-608887",
-      "budgetLabel": "$70 USD",
-      "matchedSkills": [
-        "Data Scraping",
-        "Python",
-        "web scraping",
-        "data scraping",
-        "data extraction",
-        "scraping",
-        "python web scraping",
-        "extract"
-      ],
-      "sentAt": 1798264228,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "8dfebfbb-d3b6-4ade-90bd-75984e4a446b",
-      "jobId": 605775,
-      "source": "truelancer",
-      "sourceKey": "tl:605775",
-      "jobTitle": "Data extraction from plc and send to vloud",
-      "jobUrl": "https://www.truelancer.com/freelance-project/data-extraction-from-plc-and-send-to-vloud-605775",
-      "budgetLabel": "₹100 INR/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Python",
-        "data extraction"
-      ],
-      "sentAt": 1798264227,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "9dd4ee6c-578d-4ad1-a269-97f9a6a2a9dd",
-      "jobId": 602940,
-      "source": "truelancer",
-      "sourceKey": "tl:602940",
-      "jobTitle": "Extract Job Listings + Email from LinkedIn and Other Job Sites",
-      "jobUrl": "https://www.truelancer.com/freelance-project/extract-job-listings-email-from-linkedin-and-other-job-sites-602940",
-      "budgetLabel": "$100 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "web scraping",
-        "scraping",
-        "extract"
-      ],
-      "sentAt": 1798264226,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2b359628-1ed2-4326-b1c2-f3e62df97596",
-      "jobId": 601453,
-      "source": "truelancer",
-      "sourceKey": "tl:601453",
-      "jobTitle": "Data Mining Project for",
-      "jobUrl": "https://www.truelancer.com/freelance-project/data-mining-project-for-601453",
-      "budgetLabel": "₹10,000 INR",
-      "matchedSkills": [
-        "Data Mining",
-        "data mining"
-      ],
-      "sentAt": 1798264224,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "08f3e35b-f736-4be1-8992-4c7d6fd5c376",
+      "timestamp": 1798475121,
+      "source": "auto",
+      "fetchedCount": 2275,
+      "matchedCount": 445,
+      "newMatchesCount": 193,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "2385b9e7-c9b9-4193-bc4d-0d6781fe5bf6",
       "timestamp": 1798474992,
@@ -4949,16 +4963,6 @@
       "matchedCount": 195,
       "newMatchesCount": 27,
       "sentCount": 27,
-      "status": "ok"
-    },
-    {
-      "id": "5a08542b-b045-4a1b-bdb1-7fc872cb4c1a",
-      "timestamp": 1798264093,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 195,
-      "newMatchesCount": 76,
-      "sentCount": 50,
       "status": "ok"
     }
   ]
