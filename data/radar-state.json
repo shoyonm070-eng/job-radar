@@ -461,7 +461,11 @@
     40886727,
     40886739,
     40886740,
-    40886742
+    40886742,
+    40886788,
+    40886794,
+    40886671,
+    40886819
   ],
   "sentTruelancerIds": [
     655222,
@@ -593,6 +597,70 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "d151658f-c374-4ad2-9d84-c051f6263d65",
+      "jobId": 40886819,
+      "source": "freelancer",
+      "sourceKey": "40886819",
+      "jobTitle": "Maritime Software Sales & Support Specialist -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/logistics-shipping/Maritime-Software-Sales-Support",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798454122,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2c28d508-051c-4a59-a755-0f715cb5652a",
+      "jobId": 40886671,
+      "source": "freelancer",
+      "sourceKey": "40886671",
+      "jobTitle": "Excel Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Support-40886671",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798454121,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "edd592a8-5b9d-4ced-8b2b-f3a13673a61c",
+      "jobId": 40886794,
+      "source": "freelancer",
+      "sourceKey": "40886794",
+      "jobTitle": "Manual Data Entry Work -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Manual-Data-Entry-Work",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798454120,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "560946da-489a-4de6-8c7c-4b336fda84d4",
+      "jobId": 40886788,
+      "source": "freelancer",
+      "sourceKey": "40886788",
+      "jobTitle": "Virtual Assistant–Administration,Procurement&Accounts Support",
+      "jobUrl": "https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Administration-40886788",
+      "budgetLabel": "$15–$25 AUD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798454119,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "a99bf632-f0af-46d3-a3ee-9cbd91e04365",
       "jobId": 40886742,
@@ -3836,74 +3904,19 @@
       "sentAt": 1798263872,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4122a73b-dad3-4fd1-ab53-0c516db3f152",
-      "jobId": 40882939,
-      "source": "freelancer",
-      "sourceKey": "40882939",
-      "jobTitle": "Extract Website Text to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-Website-Text-Excel",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "extract"
-      ],
-      "sentAt": 1798263871,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "41bdb9b0-d0e5-447c-9813-83703f73ad3c",
-      "jobId": 40882918,
-      "source": "freelancer",
-      "sourceKey": "40882918",
-      "jobTitle": "Commission Sales Partner for SyncApp",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Commission-Sales-Partner-for-SyncApp",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263869,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "69539d62-c066-4574-9342-a081c1f98772",
-      "jobId": 40882879,
-      "source": "freelancer",
-      "sourceKey": "40882879",
-      "jobTitle": "PDF and Image Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-annotation/PDF-Image-Data-Entry-40882879",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798263868,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4697da34-644b-4fee-95d1-c05ca03a9417",
-      "jobId": 40882883,
-      "source": "freelancer",
-      "sourceKey": "40882883",
-      "jobTitle": "Art Sales Lead Generation Manager",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Art-Sales-Lead-Generation-Manager",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263867,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "8722f419-ded0-4854-901e-f0476c3c971e",
+      "timestamp": 1798454123,
+      "source": "auto",
+      "fetchedCount": 2158,
+      "matchedCount": 197,
+      "newMatchesCount": 4,
+      "sentCount": 4,
+      "status": "ok"
+    },
     {
       "id": "acefafcb-e517-4a24-85d7-703260760028",
       "timestamp": 1798451117,
@@ -4892,16 +4905,6 @@
       "matchedCount": 100,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "139b594c-c33e-471f-8cc9-9d9cc84fe3e7",
-      "timestamp": 1798085244,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
