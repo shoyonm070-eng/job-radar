@@ -9,7 +9,6 @@ import type { DeliveryRecord, JobFilters, MatchedJob, SkillItem } from '../src/t
 import { FALLBACK_SKILLS, FREELANCER_API_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
-  isCoreSpecificSkill,
   isHighPrecisionSkill,
   matchIncludeKeywords,
   matchSkillInTitle,
@@ -147,12 +146,53 @@ async function fetchFreelancerQuery(params: URLSearchParams): Promise<RawFreelan
   return data.result.projects;
 }
 
+/** হাই-প্রিসিশন স্ক্র্যাপিং/অটোমেশন/এক্সট্র্যাকশন স্কিল ID — ব্রড Python/Data Entry জবের ভিড়ে যেন হারিয়ে না যায় */
+const PRIORITY_SCRAPING_SKILL_IDS = [95, 1075, 1077, 1040, 1051, 1097, 1679, 1112, 334];
+
+/** ইউজারের মূল ফোকাস (স্ক্র্যাপিং, ওয়েব/ব্রাউজার অটোমেশন, ইমেইল কালেকশন, B2B লিড, ডেটা এন্ট্রি) অনুযায়ী অতিরিক্ত সার্চ কোয়েরি */
+const EXTRA_FOCUS_QUERIES = [
+  'web scraping',
+  'data scraping',
+  'scrape',
+  'data extraction',
+  'python scraping',
+  'python automation',
+  'web automation',
+  'browser automation',
+  'playwright',
+  'puppeteer',
+  'selenium',
+  'email scraping',
+  'email collection',
+  'email list',
+  'b2b leads',
+  'b2b lead generation',
+];
+
+function buildAllFreelancerQueries(userKeywords: string[]): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const raw of [...userKeywords, ...EXTRA_FOCUS_QUERIES]) {
+    const clean = raw.trim().toLowerCase();
+    if (!clean || seen.has(clean)) continue;
+    seen.add(clean);
+    out.push(clean);
+    if (out.length >= 22) break;
+  }
+  return out;
+}
+
 /**
- * নির্বাচিত স্কিল ID ও মূল কিওয়ার্ড দিয়ে একসাথে একাধিক কোয়েরি চালিয়ে
- * ডুপ্লিকেট বাদ দিয়ে সব লেটেস্ট অ্যাক্টিভ প্রজেক্ট সংগ্রহ করে।
+ * নির্বাচিত স্কিল ID, হাই-প্রিসিশন স্ক্র্যাপিং/অটোমেশন স্কিল ID ও মূল কিওয়ার্ড দিয়ে একসাথে
+ * একাধিক কোয়েরি চালিয়ে ডুপ্লিকেট বাদ দিয়ে সব লেটেস্ট অ্যাক্টিভ প্রজেক্ট সংগ্রহ করে।
  */
 export async function fetchFreelancerProjects(filters: JobFilters): Promise<RawFreelancerProject[]> {
-  const makeBaseParams = (limit: number, sortField: 'time_updated' | 'submitdate' = 'time_updated', offset = 0) => {
+  const makeBaseParams = (
+    limit: number,
+    sortField: 'time_updated' | 'submitdate' = 'time_updated',
+    offset = 0,
+    includeLangFilter = true,
+  ) => {
     const p = new URLSearchParams();
     p.set('limit', String(limit));
     if (offset > 0) p.set('offset', String(offset));
@@ -163,7 +203,7 @@ export async function fetchFreelancerProjects(filters: JobFilters): Promise<RawF
     if (filters.projectType === 'fixed' || filters.projectType === 'hourly') {
       p.append('project_types[]', filters.projectType);
     }
-    if (filters.language && filters.language !== 'all') {
+    if (includeLangFilter && filters.language && filters.language !== 'all') {
       p.append('languages[]', filters.language);
     }
     return p;
@@ -171,13 +211,27 @@ export async function fetchFreelancerProjects(filters: JobFilters): Promise<RawF
 
   const tasks: Array<Promise<RawFreelancerProject[]>> = [];
 
-  // ১. স্কিল ID ভিত্তিক সার্চ (offset 0, 100, 200 + submitdate — যাতে নতুন জব স্কিপ না হয়)
-  if (filters.skills.length > 0) {
-    const skillIds = filters.skills
-      .slice(0, 20)
-      .filter((s) => Number.isInteger(s.id) && s.id > 0)
-      .map((s) => String(s.id));
+  // ১. আলাদাভাবে হাই-প্রিসিশন স্ক্র্যাপিং/এক্সট্র্যাকশন/অটোমেশন স্কিল ID (যাতে Python/Data Entry জবের ভিড়ে মিস না হয়!)
+  const userSkillIds = new Set(
+    filters.skills.filter((s) => Number.isInteger(s.id) && s.id > 0).map((s) => s.id),
+  );
+  const priorityIds = PRIORITY_SCRAPING_SKILL_IDS.filter((id) => userSkillIds.has(id) || id === 1112);
+  if (priorityIds.length > 0) {
+    for (const offset of [0, 100]) {
+      const pSub = makeBaseParams(100, 'submitdate', offset, false);
+      pSub.set('or_search_query', 'true');
+      for (const id of priorityIds) pSub.append('jobs[]', String(id));
+      tasks.push(fetchFreelancerQuery(pSub));
+    }
+    const pUpd = makeBaseParams(100, 'time_updated', 0, false);
+    pUpd.set('or_search_query', 'true');
+    for (const id of priorityIds) pUpd.append('jobs[]', String(id));
+    tasks.push(fetchFreelancerQuery(pUpd));
+  }
 
+  // ২. সব নির্বাচিত স্কিল ID ভিত্তিক সার্চ (offset 0, 100, 200 + submitdate 0, 100)
+  if (filters.skills.length > 0) {
+    const skillIds = Array.from(userSkillIds).slice(0, 20).map(String);
     if (skillIds.length > 0) {
       for (const offset of [0, 100, 200]) {
         const p = makeBaseParams(100, 'time_updated', offset);
@@ -185,16 +239,18 @@ export async function fetchFreelancerProjects(filters: JobFilters): Promise<RawF
         for (const id of skillIds) p.append('jobs[]', id);
         tasks.push(fetchFreelancerQuery(p));
       }
-      const pNew = makeBaseParams(100, 'submitdate', 0);
-      pNew.set('or_search_query', 'true');
-      for (const id of skillIds) pNew.append('jobs[]', id);
-      tasks.push(fetchFreelancerQuery(pNew));
+      for (const offset of [0, 100]) {
+        const pNew = makeBaseParams(100, 'submitdate', offset);
+        pNew.set('or_search_query', 'true');
+        for (const id of skillIds) pNew.append('jobs[]', id);
+        tasks.push(fetchFreelancerQuery(pNew));
+      }
     }
   }
 
-  // ২. প্রতিটি কিওয়ার্ডের জন্য আলাদা সার্চ (কোনো কিওয়ার্ড বাদ না দিয়ে)
-  for (const q of buildSearchQueries(filters.includeKeywords)) {
-    const p = makeBaseParams(60, 'time_updated', 0);
+  // ৩. প্রতিটি কিওয়ার্ড ও ফোকাস কোয়েরির জন্য আলাদা সার্চ (submitdate অগ্রাধিকার দিয়ে নতুন জব ধরা হয়)
+  for (const q of buildAllFreelancerQueries(filters.includeKeywords)) {
+    const p = makeBaseParams(50, 'submitdate', 0);
     p.set('query', q);
     tasks.push(fetchFreelancerQuery(p));
   }
@@ -252,9 +308,27 @@ export function matchAndTransformProject(
   const type: 'fixed' | 'hourly' = raw.type === 'hourly' ? 'hourly' : 'fixed';
   if (filters.projectType !== 'all' && filters.projectType !== type) return null;
 
-  // ভাষা ফিল্টার (ভাষা খালি থাকলে স্কিপ না করে ধরে রাখা হয়)
+  // প্রজেক্টের প্রয়োজনীয় স্কিল আগে পড়া হয় যাতে হাই-প্রিসিশন স্ক্র্যাপিং/অটোমেশন জব ভুল ভাষা ট্যাগে বাদ না পড়ে
+  const requiredSkillsPre: SkillItem[] = Array.isArray(raw.jobs)
+    ? raw.jobs
+        .filter((j) => Number.isInteger(j.id) && typeof j.name === 'string')
+        .map((j) => ({
+          id: Number(j.id),
+          name: String(j.name),
+          seoUrl: typeof j.seo_url === 'string' ? j.seo_url : String(j.id),
+        }))
+    : [];
+  const hasHighPrecisionTag = requiredSkillsPre.some((s) => isHighPrecisionSkill(s.name));
+
+  // ভাষা ফিল্টার (হাই-প্রিসিশন স্ক্র্যাপিং/অটোমেশন ট্যাগ থাকলে অন্য ল্যাঙ্গুয়েজ ট্যাগেও ধরা হয়)
   const lang = typeof raw.language === 'string' && raw.language.trim() ? raw.language.trim() : 'en';
-  if (filters.language && filters.language !== 'all' && raw.language && lang !== filters.language) {
+  if (
+    filters.language &&
+    filters.language !== 'all' &&
+    raw.language &&
+    lang !== filters.language &&
+    !hasHighPrecisionTag
+  ) {
     return null;
   }
 
@@ -316,30 +390,18 @@ export function matchAndTransformProject(
     return null;
   }
 
-  // কঠোর কিওয়ার্ড ম্যাচ:
-  // ১) হাই-প্রিসিশন স্কিল (Web Scraping, Data Scraping, Data Extraction, Data Mining, QuickBooks ইত্যাদি) ট্যাগ থাকলে অফিসিয়াল স্কিল ট্যাগসহ মিলানো হয়
-  // ২) ব্রড স্কিল (Data Entry, Lead Generation ইত্যাদি) হলে অবশ্যই টাইটেল/বিবরণে কিওয়ার্ড থাকতে হবে
-  // ৩) শুধু Python/Automation ট্যাগ থাকলে অবশ্যই টাইটেলেই কিওয়ার্ড থাকতে হবে
-  const normTitle = normalizeForMatch(title);
-  const titleKeywords =
-    filters.includeKeywords.length > 0
-      ? matchIncludeKeywords(normTitle, filters.includeKeywords)
-      : [];
-  const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
-  const hasPrecisionSkill = matchedSkills.some((sk) => isHighPrecisionSkill(sk));
-  const matchedPrecisionTags = normalizeForMatch(
-    matchedSkills.filter((sk) => isHighPrecisionSkill(sk)).join(' '),
-  );
-  const keywordHaystack = hasPrecisionSkill
-    ? normalizeForMatch(`${title}\n${matchedPrecisionTags}\n${description}`)
-    : normalizedHaystack;
+  // স্কিল ম্যাচ অগ্রাধিকার:
+  // ১) ইউজারের দেওয়া স্কিল অবশ্যই জবের অফিসিয়াল Skills Required ট্যাগ বা টাইটেলে থাকতে হবে
+  // ২) ডেসক্রিপশনে হুবহু কিওয়ার্ড না থাকলেও জবের অফিসিয়াল স্কিল ট্যাগে ইউজারের স্কিল থাকলে জবটি নেওয়া হবে
   const matchedKeywords =
     filters.includeKeywords.length > 0
-      ? matchIncludeKeywords(keywordHaystack, filters.includeKeywords)
+      ? matchIncludeKeywords(
+          normalizeForMatch(`${title}\n${matchedSkills.join(' ')}\n${description}`),
+          filters.includeKeywords,
+        )
       : [];
-  if (filters.includeKeywords.length > 0) {
-    if (matchedKeywords.length === 0) return null;
-    if (titleKeywords.length === 0 && !hasCoreSkill) return null;
+  if (filters.skills.length === 0 && filters.includeKeywords.length > 0 && matchedKeywords.length === 0) {
+    return null;
   }
 
   // আগে পাঠানো হয়ে থাকলে তার সময় বের করে
