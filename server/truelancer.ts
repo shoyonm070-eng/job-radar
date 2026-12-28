@@ -14,8 +14,6 @@ import type { DeliveryRecord, JobFilters, MatchedJob, SkillItem } from '../src/t
 import { TRUELANCER_API_ORIGIN, TRUELANCER_SITE_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
-  isCoreSpecificSkill,
-  isHighPrecisionSkill,
   matchIncludeKeywords,
   matchSkillInTitle,
   normalizeForMatch,
@@ -221,16 +219,40 @@ function parseIsoToUnix(iso?: string): number {
  * Truelancer.com থেকে লেটেস্ট ও কিওয়ার্ড-ভিত্তিক প্রজেক্ট এনে
  * ফিল্টার করে MatchedJob তালিকায় রূপান্তর করে।
  */
+const EXTRA_TL_FOCUS_QUERIES = [
+  'web scraping',
+  'data scraping',
+  'data extraction',
+  'playwright',
+  'selenium',
+  'web automation',
+  'browser automation',
+  'email scraping',
+  'email list',
+  'b2b lead',
+  'lead generation',
+  'automation',
+];
+
 export async function fetchAndMatchTruelancerJobs(
   filters: JobFilters,
   sentTruelancerIds: number[],
   deliveryHistory: DeliveryRecord[],
 ): Promise<{ fetchedCount: number; jobs: MatchedJob[] }> {
-  const queries = buildSearchQueries(filters.includeKeywords);
+  const querySet = new Set<string>();
+  const queries: string[] = [];
+  for (const raw of [...buildSearchQueries(filters.includeKeywords), ...EXTRA_TL_FOCUS_QUERIES]) {
+    const clean = raw.trim().toLowerCase();
+    if (!clean || querySet.has(clean)) continue;
+    querySet.add(clean);
+    queries.push(clean);
+    if (queries.length >= 20) break;
+  }
   const tasks: Array<Promise<RawTruelancerListItem[]>> = [
     fetchTruelancerPage(undefined, 1),
     fetchTruelancerPage(undefined, 2),
     fetchTruelancerPage(undefined, 3),
+    fetchTruelancerPage(undefined, 4),
     ...queries.flatMap((q) => [fetchTruelancerPage(q, 1), fetchTruelancerPage(q, 2)]),
   ];
 
@@ -259,34 +281,33 @@ export async function fetchAndMatchTruelancerJobs(
   const allItems = Array.from(byId.values());
   const skillNamesLower = filters.skills.map((s) => s.name.trim().toLowerCase()).filter(Boolean);
 
-  // ধাপ ১: দ্রুত প্রি-ফিল্টার (স্কিল ও কিওয়ার্ড মিলিয়ে সম্ভাব্য সঠিক জব নেয়)
+  // ধাপ ১: দ্রুত প্রি-ফিল্টার — অফিসিয়াল স্কিল ট্যাগ, টাইটেল অথবা বিবরণে ইউজারের স্কিল মিললেই নেওয়া হয়
   const candidates = allItems.filter((item) => {
     const title = item.title || '';
     const preview = stripHtml(item.description || '');
     const skillsText = (item.skills || [])
       .map((s) => `${s.tagName || ''} ${s.name || ''}`)
       .join(' ');
-    const normHay = normalizeForMatch(`${title}\n${preview}\n${skillsText}`);
+    const normSkills = normalizeForMatch(skillsText);
 
     if (hasExcludedKeyword(normalizeForMatch(`${title}\n${preview}`), filters.excludeKeywords)) {
       return false;
     }
-    const skillHit =
-      skillNamesLower.length === 0 ||
-      filters.skills.some((sk) => {
-        const skNorm = normalizeForMatch(sk.name);
-        return matchSkillInTitle(title, sk.name) || (skNorm && normalizeForMatch(skillsText).includes(skNorm));
-      });
-    if (!skillHit) return false;
-    if (filters.includeKeywords.length > 0) {
-      return matchIncludeKeywords(normHay, filters.includeKeywords).length > 0;
+    if (skillNamesLower.length === 0) {
+      if (filters.includeKeywords.length > 0) {
+        return matchIncludeKeywords(normalizeForMatch(`${title}\n${preview}\n${skillsText}`), filters.includeKeywords).length > 0;
+      }
+      return true;
     }
-    return true;
+    return filters.skills.some((sk) => {
+      const skNorm = normalizeForMatch(sk.name);
+      return matchSkillInTitle(title, sk.name) || (skNorm && normSkills.includes(skNorm));
+    });
   });
 
-  // সর্বোচ্চ ৮০টি সম্ভাব্য ক্যান্ডিডেটের ডিটেইল আনা হয় যাতে কোনো ম্যাচিং জব স্কিপ না হয়
+  // সর্বোচ্চ ১২০টি সম্ভাব্য ক্যান্ডিডেটের ডিটেইল আনা হয় যাতে কোনো ম্যাচিং জব স্কিপ না হয়
   candidates.sort((a, b) => parseIsoToUnix(b.created_at) - parseIsoToUnix(a.created_at));
-  const detailTargets = candidates.slice(0, 80);
+  const detailTargets = candidates.slice(0, 120);
 
   const enrichedPairs = await mapWithConcurrency(detailTargets, 5, async (item) => {
     const detail = await fetchTruelancerDetail(item.id);
@@ -374,26 +395,16 @@ export async function fetchAndMatchTruelancerJobs(
       continue;
     }
 
-    const normTitle = normalizeForMatch(title);
-    const titleKeywords =
-      filters.includeKeywords.length > 0
-        ? matchIncludeKeywords(normTitle, filters.includeKeywords)
-        : [];
-    const hasCoreSkill = matchedSkills.some((sk) => isCoreSpecificSkill(sk));
-    const hasPrecisionSkill = matchedSkills.some((sk) => isHighPrecisionSkill(sk));
-    const matchedPrecisionTags = normalizeForMatch(
-      matchedSkills.filter((sk) => isHighPrecisionSkill(sk)).join(' '),
-    );
-    const keywordHaystack = hasPrecisionSkill
-      ? normalizeForMatch(`${title}\n${matchedPrecisionTags}\n${description}`)
-      : normalizedHaystack;
+    // স্কিল ম্যাচ অগ্রাধিকার: ডেসক্রিপশনে হুবহু কিওয়ার্ড না থাকলেও জবের স্কিল ট্যাগে ইউজারের স্কিল থাকলে জবটি নেওয়া হবে
     const matchedKeywords =
       filters.includeKeywords.length > 0
-        ? matchIncludeKeywords(keywordHaystack, filters.includeKeywords)
+        ? matchIncludeKeywords(
+            normalizeForMatch(`${title}\n${matchedSkills.join(' ')}\n${description}`),
+            filters.includeKeywords,
+          )
         : [];
-    if (filters.includeKeywords.length > 0) {
-      if (matchedKeywords.length === 0) continue;
-      if (titleKeywords.length === 0 && !hasCoreSkill) continue;
+    if (filters.skills.length === 0 && filters.includeKeywords.length > 0 && matchedKeywords.length === 0) {
+      continue;
     }
 
     const countryName =
