@@ -469,7 +469,9 @@
     40886831,
     40886845,
     40886850,
-    40886861
+    40886861,
+    40886909,
+    40886920
   ],
   "sentTruelancerIds": [
     655222,
@@ -601,6 +603,40 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "c13054d3-0094-4970-9dcd-b2c5accf9b19",
+      "jobId": 40886920,
+      "source": "freelancer",
+      "sourceKey": "40886920",
+      "jobTitle": "Excel Data Entry and Formatting",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Formatting-40886920",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798459800,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "87a4e414-3269-41f9-b718-b80c4c5e767b",
+      "jobId": 40886909,
+      "source": "freelancer",
+      "sourceKey": "40886909",
+      "jobTitle": "Correct Hotel Listings Immediately",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Correct-Hotel-Listings-Immediately",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798459799,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "caac1bea-eadf-474f-aa72-df74c981c4b8",
       "jobId": 40886861,
@@ -3879,42 +3915,19 @@
       "sentAt": 1798263880,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "18bd3412-44a8-489f-aa5a-331ccfd02048",
-      "jobId": 40883218,
-      "source": "freelancer",
-      "sourceKey": "40883218",
-      "jobTitle": "US Researcher for Clinic Page Screenshots",
-      "jobUrl": "https://www.freelancer.com/projects/web-scraping/Researcher-for-Clinic-Page-Screenshots",
-      "budgetLabel": "$80–$240 HKD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "scraping"
-      ],
-      "sentAt": 1798263879,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4afe1795-c731-4805-8d9f-7b80e2bcb366",
-      "jobId": 40883219,
-      "source": "freelancer",
-      "sourceKey": "40883219",
-      "jobTitle": "Generate CRM (Lead management tool) Leads and Demo Bookings",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Generate-CRM-Lead-management-tool",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798263877,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "82bfc21c-f21a-4e53-addb-72e1f30c934c",
+      "timestamp": 1798459801,
+      "source": "auto",
+      "fetchedCount": 2180,
+      "matchedCount": 196,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "3a846d62-b8f9-46a1-b2ba-0cb735cb21c4",
       "timestamp": 1798457074,
@@ -4898,16 +4911,6 @@
     {
       "id": "f1489301-f04a-48e7-898c-8274550ff239",
       "timestamp": 1798085610,
-      "source": "auto",
-      "fetchedCount": 368,
-      "matchedCount": 99,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c57d3fd1-6361-41be-afb2-1d78dc3cfa5d",
-      "timestamp": 1798085478,
       "source": "auto",
       "fetchedCount": 368,
       "matchedCount": 99,
