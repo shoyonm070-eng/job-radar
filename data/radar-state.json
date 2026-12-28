@@ -668,7 +668,9 @@
     40881715,
     40881708,
     40881838,
-    40882583
+    40882583,
+    40878068,
+    40878225
   ],
   "sentTruelancerIds": [
     655222,
@@ -762,7 +764,25 @@
     670799,
     670713,
     670726,
-    670506
+    670506,
+    658716,
+    659246,
+    659260,
+    659287,
+    662504,
+    663099,
+    663408,
+    663972,
+    664271,
+    666087,
+    667180,
+    667374,
+    667905,
+    668325,
+    668901,
+    669436,
+    669676,
+    669906
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -806,6 +826,335 @@
     "wk:138115769"
   ],
   "deliveryHistory": [
+    {
+      "id": "4c5a590f-6043-4001-b5f0-1b0d8c5158b2",
+      "jobId": 40878225,
+      "source": "freelancer",
+      "sourceKey": "40878225",
+      "jobTitle": "Scrape Data From Sources Online",
+      "jobUrl": "https://www.freelancer.com/projects/data-mining/Scrape-Data-From-Sources-Online",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Data Extraction",
+        "Data Mining",
+        "web scraping",
+        "data scraping",
+        "data extraction",
+        "scraping",
+        "data mining"
+      ],
+      "sentAt": 1798475971,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a4d2ac9f-a31f-4b46-892d-468b4e5f9037",
+      "jobId": 40878068,
+      "source": "freelancer",
+      "sourceKey": "40878068",
+      "jobTitle": "Retrieve Pictures from Computer",
+      "jobUrl": "https://www.freelancer.com/projects/data-recovery/Retrieve-Pictures-from-Computer",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data extraction"
+      ],
+      "sentAt": 1798475970,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "478bd9b7-70e7-4aa8-8ca5-7210f3303a08",
+      "jobId": 669906,
+      "source": "truelancer",
+      "sourceKey": "tl:669906",
+      "jobTitle": "Claude Expert for Instagram & Facebook Automation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/claude-expert-for-instagram-facebook-automation-669906",
+      "budgetLabel": "₹500 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475969,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "461f700c-f4e4-49d0-b628-87ab346dd686",
+      "jobId": 669676,
+      "source": "truelancer",
+      "sourceKey": "tl:669676",
+      "jobTitle": "AI Automation & Integration Specialist for Rtech Project",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-automation-integration-specialist-for-rtech-project-669676",
+      "budgetLabel": "₹30,000 INR",
+      "matchedSkills": [
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475967,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "9a0d29c4-2eb9-4d43-a037-d4807e2c90cb",
+      "jobId": 669436,
+      "source": "truelancer",
+      "sourceKey": "tl:669436",
+      "jobTitle": "AI coders, Interns   Claude, Gemini, Codex , Cursor, Anti Gravity, Automation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-coders-interns-claude-gemini-codex-cursor-anti-gravity-automation-669436",
+      "budgetLabel": "$60 USD",
+      "matchedSkills": [
+        "Automation",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798475966,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1e609224-3a98-4c07-9e8a-59d1d7fa973d",
+      "jobId": 668901,
+      "source": "truelancer",
+      "sourceKey": "tl:668901",
+      "jobTitle": "B2B Call Setter and Sales Agent for Dehydrated Vegetable   Vietnam Market",
+      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-call-setter-and-sales-agent-for-dehydrated-vegetable-vietnam-market-668901",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475965,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "1ad8aaef-d176-42eb-97fe-42366bf7ac4a",
+      "jobId": 668325,
+      "source": "truelancer",
+      "sourceKey": "tl:668325",
+      "jobTitle": "Experienced n8n & AI Automation Developer Needed",
+      "jobUrl": "https://www.truelancer.com/freelance-project/experienced-n8n-ai-automation-developer-needed-668325",
+      "budgetLabel": "₹7,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798475964,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "61f10d56-a83c-4d70-9b3b-b7b0a2241985",
+      "jobId": 667905,
+      "source": "truelancer",
+      "sourceKey": "tl:667905",
+      "jobTitle": "Python Playwright Bot for Govt Portal Slot Booking",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-playwright-bot-for-govt-portal-slot-booking-667905",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "web scraping",
+        "scraping",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798475963,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3df0d017-b469-4fa7-bf20-9ccf597b7a03",
+      "jobId": 667374,
+      "source": "truelancer",
+      "sourceKey": "tl:667374",
+      "jobTitle": "Automate Shopify Store Pricing and Stock Management",
+      "jobUrl": "https://www.truelancer.com/freelance-project/automate-shopify-store-pricing-and-stock-management-667374",
+      "budgetLabel": "₹500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798475961,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e9dbcec5-98de-4509-a868-b3ceead180dc",
+      "jobId": 667180,
+      "source": "truelancer",
+      "sourceKey": "tl:667180",
+      "jobTitle": "Senior Full Stack Software Engineer   Full Time Remote",
+      "jobUrl": "https://www.truelancer.com/freelance-project/senior-full-stack-software-engineer-full-time-remote-667180",
+      "budgetLabel": "$10 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475960,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e159f7f9-94b3-4c5b-897e-4e74b14bdfcb",
+      "jobId": 666087,
+      "source": "truelancer",
+      "sourceKey": "tl:666087",
+      "jobTitle": "Technical Specialist in AI, Automation & Digital Solutions",
+      "jobUrl": "https://www.truelancer.com/freelance-project/technical-specialist-in-ai-automation-digital-solutions-666087",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475959,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "3fdd8cb9-257a-45d4-8c60-0bd7a72bf762",
+      "jobId": 664271,
+      "source": "truelancer",
+      "sourceKey": "tl:664271",
+      "jobTitle": "Freelance Admission Marketer for Educational Programs",
+      "jobUrl": "https://www.truelancer.com/freelance-project/freelance-admission-marketer-for-educational-programs-664271",
+      "budgetLabel": "₹15,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475958,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "dfe0729f-313f-499f-8c3a-efee03b9e850",
+      "jobId": 663972,
+      "source": "truelancer",
+      "sourceKey": "tl:663972",
+      "jobTitle": "BigIn CRM Setup with WhatsApp & Email Automation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/bigin-crm-setup-with-whatsapp-email-automation-663972",
+      "budgetLabel": "₹4,000 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475957,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "907b8380-ed11-4564-8e84-dfaa1e26977c",
+      "jobId": 663408,
+      "source": "truelancer",
+      "sourceKey": "tl:663408",
+      "jobTitle": "Develop 24x7 Gameplay Bots Using Strategy",
+      "jobUrl": "https://www.truelancer.com/freelance-project/develop-24x7-gameplay-bots-using-strategy-663408",
+      "budgetLabel": "₹10,000 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475955,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2c6af5c3-8131-4037-af38-982df471eb60",
+      "jobId": 663099,
+      "source": "truelancer",
+      "sourceKey": "tl:663099",
+      "jobTitle": "Python API Automation",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-api-automation-663099",
+      "budgetLabel": "₹500 INR",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798475954,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "4b43347e-688b-48ac-92a6-96443cc5b9f0",
+      "jobId": 662504,
+      "source": "truelancer",
+      "sourceKey": "tl:662504",
+      "jobTitle": "Hiring Freelance Developers for AI & Web Projects",
+      "jobUrl": "https://www.truelancer.com/freelance-project/hiring-freelance-developers-for-ai-web-projects-662504",
+      "budgetLabel": "$10 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475953,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "469444f6-dd03-4bbf-a31a-93d1b1f5316f",
+      "jobId": 659287,
+      "source": "truelancer",
+      "sourceKey": "tl:659287",
+      "jobTitle": "B2B Lead Generation Specialist for Advertising Agency",
+      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-lead-generation-specialist-for-advertising-agency-659287",
+      "budgetLabel": "₹20,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475952,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "66f281b2-cada-4bb2-bf0c-f0b293f1cf64",
+      "jobId": 659260,
+      "source": "truelancer",
+      "sourceKey": "tl:659260",
+      "jobTitle": "LinkedIn and Email Outreach for B2B SaaS",
+      "jobUrl": "https://www.truelancer.com/freelance-project/linkedin-and-email-outreach-for-b2b-saas-659260",
+      "budgetLabel": "₹6,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475951,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ec3cf61d-3609-44b6-bb23-94d52fbee962",
+      "jobId": 659246,
+      "source": "truelancer",
+      "sourceKey": "tl:659246",
+      "jobTitle": "Meta Ads Campaign Manager for B2B SaaS Marketing",
+      "jobUrl": "https://www.truelancer.com/freelance-project/meta-ads-campaign-manager-for-b2b-saas-marketing-659246",
+      "budgetLabel": "₹5,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475949,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "7a9a8139-5608-4710-9231-b3f1ef2c745a",
+      "jobId": 658716,
+      "source": "truelancer",
+      "sourceKey": "tl:658716",
+      "jobTitle": "AI Automation Specialist",
+      "jobUrl": "https://www.truelancer.com/freelance-project/ai-automation-specialist-658716",
+      "budgetLabel": "₹30,000 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475948,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "171df251-d7cd-49f1-a78b-464b48eb9fd2",
       "jobId": 40882583,
@@ -3688,331 +4037,19 @@
       "sentAt": 1798474893,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "106818c0-c03f-4651-8e21-85429f84038e",
-      "jobId": 40887223,
-      "source": "freelancer",
-      "sourceKey": "40887223",
-      "jobTitle": "B2B Sales Representatives – Restaurants, Food Trucks & Nightclubs",
-      "jobUrl": "https://www.freelancer.com/projects/account-management/Sales-Representatives-Restaurants-Food",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474785,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "89fe164b-deda-48a1-abbf-ac186bd28803",
-      "jobId": 40887231,
-      "source": "freelancer",
-      "sourceKey": "40887231",
-      "jobTitle": "Ongoing Data Analysis Support",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Ongoing-Data-Analysis-Support",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Data Mining",
-        "data mining"
-      ],
-      "sentAt": 1798474784,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "25c9ebba-5b14-4b03-a45a-31d3ffad8c10",
-      "jobId": 40887205,
-      "source": "freelancer",
-      "sourceKey": "40887205",
-      "jobTitle": "Transcribe Handwritten PDF to Word -- 2",
-      "jobUrl": "https://www.freelancer.com/projects/proofreading/Transcribe-Handwritten-PDF-Word",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474783,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "41b81ab6-78f8-46dd-a596-0016260f84a6",
-      "jobId": 40884959,
-      "source": "freelancer",
-      "sourceKey": "40884959",
-      "jobTitle": "Generate Wholesale Sanitaryware Leads",
-      "jobUrl": "https://www.freelancer.com/projects/account-management/Generate-Wholesale-Sanitaryware-Leads",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474782,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a7a66c06-8c83-4480-80e3-819b07caa8c7",
-      "jobId": 40887187,
-      "source": "freelancer",
-      "sourceKey": "40887187",
-      "jobTitle": "Business Development Partner (Commission-Based, 20%+) — Application Development, AI Solutions, AWS/DevOps",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40887187",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "data scraping",
-        "lead generation"
-      ],
-      "sentAt": 1798474781,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "a22ef12c-964c-4a15-a15b-045a306c7568",
-      "jobId": 40887193,
-      "source": "freelancer",
-      "sourceKey": "40887193",
-      "jobTitle": "Simple Data Entry and Copy Typing Work",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Simple-Data-Entry-Copy-Typing",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474779,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "29d0cf9b-07be-4973-bba3-6ca9f8a39849",
-      "jobId": 40887174,
-      "source": "freelancer",
-      "sourceKey": "40887174",
-      "jobTitle": "Airbnb Sourcing and Guest Management",
-      "jobUrl": "https://www.freelancer.com/projects/airbnb/Airbnb-Sourcing-Guest-Management",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474778,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c3d88547-3c70-49c9-a45d-1774fa7f352c",
-      "jobId": 40887138,
-      "source": "freelancer",
-      "sourceKey": "40887138",
-      "jobTitle": "Airbnb Sourcing and Guest Support",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Airbnb-Sourcing-Guest-Support-fix",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474777,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "73390bd2-a213-4d82-80d6-2d3b44717c75",
-      "jobId": 40887037,
-      "source": "freelancer",
-      "sourceKey": "40887037",
-      "jobTitle": "Business Development Specialist - Arabic (Saudi E-commerce)",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Business-Development-Specialist-Arabic",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474776,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "6159b814-c108-4756-a0b2-655d1fab18ec",
-      "jobId": 40887019,
-      "source": "freelancer",
-      "sourceKey": "40887019",
-      "jobTitle": "Spanish-Speaking Cold Caller & Virtual Assistant in Venezuela (10–15 Days)",
-      "jobUrl": "https://www.freelancer.com/projects/spanish-translator/Spanish-Speaking-Cold-Caller-Virtual",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474775,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "af461e20-288f-48b5-8d01-13c874d05725",
-      "jobId": 40887014,
-      "source": "freelancer",
-      "sourceKey": "40887014",
-      "jobTitle": "Insurance Referral Network Partners",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Insurance-Referral-Network-Partners",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474773,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "343aa0cb-c7d6-4a93-9fe3-aaaa52589c55",
-      "jobId": 40887005,
-      "source": "freelancer",
-      "sourceKey": "40887005",
-      "jobTitle": "Sell our websites and software, commission only (50% on websites)",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Sell-our-websites-software-commission",
-      "budgetLabel": "€250–€750 EUR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474772,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "67e1731b-9938-4003-9e37-bf5049cd5c1b",
-      "jobId": 40887008,
-      "source": "freelancer",
-      "sourceKey": "40887008",
-      "jobTitle": "Tanzania Stationery Sales Agent Needed",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Tanzania-Stationery-Sales-Agent-Needed",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798474771,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "766c135c-06d1-45b1-a078-d043f340be5d",
-      "jobId": 40886972,
-      "source": "freelancer",
-      "sourceKey": "40886972",
-      "jobTitle": "Hotel Listings on Indian Business Directories, Google, and AI Platforms",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Hotel-Listings-Indian-Business",
-      "budgetLabel": "₹600–₹950 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474770,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fd2e912b-ed76-4bc3-8fbe-def6105c90a9",
-      "jobId": 40886962,
-      "source": "freelancer",
-      "sourceKey": "40886962",
-      "jobTitle": "Skilled VA for Social Media",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Skilled-for-Social-Media",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474769,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "dda88c98-4fe8-452a-938b-63c27395cd2a",
-      "jobId": 40886961,
-      "source": "freelancer",
-      "sourceKey": "40886961",
-      "jobTitle": "Website Client Acquisition Partner – Commission Only",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Website-Client-Acquisition-Partner",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474768,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "70ac36bd-dfc1-415c-99ea-7f057e834aa8",
-      "jobId": 40886940,
-      "source": "freelancer",
-      "sourceKey": "40886940",
-      "jobTitle": "Email Customer Service Support",
-      "jobUrl": "https://www.freelancer.com/projects/customer-service/Email-Customer-Service-Support-40886940",
-      "budgetLabel": "$25–$50 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474766,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "3b07cd86-9690-4ea1-8c61-a48390f065de",
-      "jobId": 40886935,
-      "source": "freelancer",
-      "sourceKey": "40886935",
-      "jobTitle": "Ubuntu VPS and Multi-Proxy Browser Setup",
-      "jobUrl": "https://www.freelancer.com/projects/system-administration/Ubuntu-VPS-Multi-Proxy-Browser",
-      "budgetLabel": "$30–$250 AUD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798474765,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "4e23522c-bdb0-4cc1-8b0a-0be57f174e3d",
-      "jobId": 40886928,
-      "source": "freelancer",
-      "sourceKey": "40886928",
-      "jobTitle": "Grow Genuine Google Reviews for Girls PG",
-      "jobUrl": "https://www.freelancer.com/projects/google-ads/Grow-Genuine-Google-Reviews-for",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798474764,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "dac56d4a-7c7f-4a8f-b77f-c21955858a06",
-      "jobId": 40886925,
-      "source": "freelancer",
-      "sourceKey": "40886925",
-      "jobTitle": "Source Authentic Amharic Documents",
-      "jobUrl": "https://www.freelancer.com/projects/amharic/Source-Authentic-Amharic-Documents",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474763,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "187f478a-e47f-4bbe-b194-83e45c39c750",
+      "timestamp": 1798475972,
+      "source": "auto",
+      "fetchedCount": 2283,
+      "matchedCount": 444,
+      "newMatchesCount": 53,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "e64d601b-70d9-466a-a6ad-04e662f21a57",
       "timestamp": 1798475842,
@@ -4999,16 +5036,6 @@
       "source": "auto",
       "fetchedCount": 2233,
       "matchedCount": 197,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "934010f2-6b41-4e07-9b2b-c8d16f89695a",
-      "timestamp": 1798265063,
-      "source": "auto",
-      "fetchedCount": 2255,
-      "matchedCount": 195,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
