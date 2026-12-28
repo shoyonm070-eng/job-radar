@@ -14,7 +14,9 @@ import type { DeliveryRecord, JobFilters, MatchedJob, SkillItem } from '../src/t
 import { TRUELANCER_API_ORIGIN, TRUELANCER_SITE_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
-  matchIncludeKeywords,
+  hasIrrelevantRoleNoise,
+  isStrictTargetJobMatch,
+  isWithinMaxAge,
   matchSkillInTitle,
   normalizeForMatch,
   stripHtml,
@@ -281,8 +283,11 @@ export async function fetchAndMatchTruelancerJobs(
   const allItems = Array.from(byId.values());
   const skillNamesLower = filters.skills.map((s) => s.name.trim().toLowerCase()).filter(Boolean);
 
-  // ধাপ ১: দ্রুত প্রি-ফিল্টার — অফিসিয়াল স্কিল ট্যাগ, টাইটেল অথবা বিবরণে ইউজারের স্কিল মিললেই নেওয়া হয়
+  // ধাপ ১: দ্রুত প্রি-ফিল্টার — ৭ দিনের ভেতরের জব, নয়েজমুক্ত, এবং স্কিল/বিবরণে আসল নিশের ইঙ্গিত থাকলেই ডিটেইল আনা হবে
   const candidates = allItems.filter((item) => {
+    const createdAt = parseIsoToUnix(item.created_at);
+    if (!isWithinMaxAge(createdAt)) return false;
+
     const title = item.title || '';
     const preview = stripHtml(item.description || '');
     const skillsText = (item.skills || [])
@@ -293,16 +298,32 @@ export async function fetchAndMatchTruelancerJobs(
     if (hasExcludedKeyword(normalizeForMatch(`${title}\n${preview}`), filters.excludeKeywords)) {
       return false;
     }
-    if (skillNamesLower.length === 0) {
-      if (filters.includeKeywords.length > 0) {
-        return matchIncludeKeywords(normalizeForMatch(`${title}\n${preview}\n${skillsText}`), filters.includeKeywords).length > 0;
-      }
-      return true;
+    if (hasIrrelevantRoleNoise(title, preview)) {
+      return false;
     }
-    return filters.skills.some((sk) => {
+    if (skillNamesLower.length === 0) {
+      return isStrictTargetJobMatch(title, preview, filters.includeKeywords).matched;
+    }
+    const hasSkill = filters.skills.some((sk) => {
       const skNorm = normalizeForMatch(sk.name);
       return matchSkillInTitle(title, sk.name) || (skNorm && normSkills.includes(skNorm));
     });
+    if (!hasSkill) return false;
+    // প্রি-ফিল্টারে শুধু টাইটেল/প্রিভিউ/স্ক্র্যাপিং ট্যাগ দিয়ে সম্ভাব্য ক্যান্ডিডেট রাখে (পূর্ণ যাচাই ডিটেইল আসার পর)
+    const hasCoreTag =
+      normSkills.includes('web scraping') ||
+      normSkills.includes('data scraping') ||
+      normSkills.includes('data extraction') ||
+      normSkills.includes('web crawling') ||
+      normSkills.includes('scrapy') ||
+      normSkills.includes('beautifulsoup') ||
+      normSkills.includes('selenium') ||
+      normSkills.includes('playwright') ||
+      normSkills.includes('puppeteer') ||
+      normSkills.includes('data mining') ||
+      normSkills.includes('data entry') ||
+      normSkills.includes('quickbooks');
+    return hasCoreTag || isStrictTargetJobMatch(title, preview, filters.includeKeywords).matched;
   });
 
   // সর্বোচ্চ ১২০টি সম্ভাব্য ক্যান্ডিডেটের ডিটেইল আনা হয় যাতে কোনো ম্যাচিং জব স্কিপ না হয়
@@ -328,12 +349,17 @@ export async function fetchAndMatchTruelancerJobs(
     const title = (detail?.title || item.title || '').trim();
     if (!title) continue;
 
+    // ৭ দিনের আগের কোনো জব নেওয়া হবে না
+    const submittedAt = parseIsoToUnix(detail?.created_at || item.created_at);
+    if (!isWithinMaxAge(submittedAt)) continue;
+
     const description = stripHtml(detail?.description || item.description || '');
     const previewDescription = stripHtml(item.description || description.slice(0, 260));
     const normalizedHaystack = normalizeForMatch(`${title}\n${description}`);
 
-    // Exclude keyword যাচাই
+    // Exclude keyword ও কোল্ড ইমেইল/কোল্ড কলিং/সফটওয়্যার ইঞ্জিনিয়ার ইত্যাদি নয়েজ ফিল্টার
     if (hasExcludedKeyword(normalizedHaystack, filters.excludeKeywords)) continue;
+    if (hasIrrelevantRoleNoise(title, description)) continue;
 
     // প্রজেক্ট টাইপ (fixed / hourly)
     const rawType = (detail?.displayjobtype?.displayvalue || item.displayjobtype?.displayvalue || '').toLowerCase();
@@ -395,17 +421,13 @@ export async function fetchAndMatchTruelancerJobs(
       continue;
     }
 
-    // স্কিল ম্যাচ অগ্রাধিকার: ডেসক্রিপশনে হুবহু কিওয়ার্ড না থাকলেও জবের স্কিল ট্যাগে ইউজারের স্কিল থাকলে জবটি নেওয়া হবে
-    const matchedKeywords =
-      filters.includeKeywords.length > 0
-        ? matchIncludeKeywords(
-            normalizeForMatch(`${title}\n${matchedSkills.join(' ')}\n${description}`),
-            filters.includeKeywords,
-          )
-        : [];
-    if (filters.skills.length === 0 && filters.includeKeywords.length > 0 && matchedKeywords.length === 0) {
+    // কঠোর ডেসক্রিপশন-ভিত্তিক যাচাই:
+    // শুধুমাত্র Python বা Automation ট্যাগ থাকলে কখনো জব পাঠানো হবে না।
+    const nicheMatch = isStrictTargetJobMatch(title, description, filters.includeKeywords);
+    if (!nicheMatch.matched) {
       continue;
     }
+    const matchedKeywords = nicheMatch.matchedKeywords;
 
     const countryName =
       detail?.user?.country?.name ||
@@ -425,8 +447,6 @@ export async function fetchAndMatchTruelancerJobs(
 
     const paymentVerified =
       typeof detail?.payment_verified === 'boolean' ? detail.payment_verified : null;
-
-    const submittedAt = parseIsoToUnix(detail?.created_at || item.created_at);
 
     matched.push({
       id: item.id,
