@@ -554,7 +554,25 @@
     40884829,
     40886062,
     40886071,
-    40886104
+    40886104,
+    40884740,
+    40885347,
+    40885381,
+    40885380,
+    40885390,
+    40885412,
+    40885424,
+    40885448,
+    40885462,
+    40885471,
+    40883658,
+    40885536,
+    40885544,
+    40885545,
+    40885553,
+    40885541,
+    40885586,
+    40885620
   ],
   "sentTruelancerIds": [
     655222,
@@ -643,7 +661,9 @@
     670379,
     670704,
     592821,
-    670766
+    670766,
+    670792,
+    670799
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -686,6 +706,321 @@
     "wwr:396818034"
   ],
   "deliveryHistory": [
+    {
+      "id": "4ddfbc85-5ddc-42dc-9f07-ef8472577ec0",
+      "jobId": 40885620,
+      "source": "freelancer",
+      "sourceKey": "40885620",
+      "jobTitle": "Manual Vyapar Sales Invoice Creation",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Manual-Vyapar-Sales-Invoice-Creation",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475239,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f078af14-df37-4793-ab2b-3a890148feb3",
+      "jobId": 40885586,
+      "source": "freelancer",
+      "sourceKey": "40885586",
+      "jobTitle": "Assistant job for my business",
+      "jobUrl": "https://www.freelancer.com/projects/account-management/Assistant-job-for-business",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475238,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "86c47c4f-c670-4e60-ab29-996946a1ea75",
+      "jobId": 40885541,
+      "source": "freelancer",
+      "sourceKey": "40885541",
+      "jobTitle": "Manage Rental Applications",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Manage-Rental-Applications",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475236,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "fadf48f1-0a15-466c-b0af-67d2f5174fc9",
+      "jobId": 40885553,
+      "source": "freelancer",
+      "sourceKey": "40885553",
+      "jobTitle": "Amazon Store Owner Partnership",
+      "jobUrl": "https://www.freelancer.com/projects/amazon/Amazon-Store-Owner-Partnership",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475235,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "cd84880f-bd63-4175-8730-efedbe29ee4d",
+      "jobId": 40885545,
+      "source": "freelancer",
+      "sourceKey": "40885545",
+      "jobTitle": "Tally Sales Invoice Entry",
+      "jobUrl": "https://www.freelancer.com/projects/sales-management/Tally-Sales-Invoice-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475234,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "f180ef87-7067-43fb-8b58-8981bbcce131",
+      "jobId": 40885544,
+      "source": "freelancer",
+      "sourceKey": "40885544",
+      "jobTitle": "Cold Callers for Real Estate Leads",
+      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Cold-Callers-for-Real-Estate",
+      "budgetLabel": "₹10,000–₹20,000 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475233,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "e6ec19e0-4846-4241-8daf-82128b93400e",
+      "jobId": 40885536,
+      "source": "freelancer",
+      "sourceKey": "40885536",
+      "jobTitle": "KSA Career Search Support",
+      "jobUrl": "https://www.freelancer.com/projects/career-coaching/KSA-Career-Search-Support",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475232,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "47292020-46d2-4b67-9fcc-0d9547b0cbfe",
+      "jobId": 40883658,
+      "source": "freelancer",
+      "sourceKey": "40883658",
+      "jobTitle": "Convert English PDF to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-English-PDF-Word-40883658",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475231,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "74abbc9a-e11a-4e97-9404-3ef710b82ff7",
+      "jobId": 40885471,
+      "source": "freelancer",
+      "sourceKey": "40885471",
+      "jobTitle": "Cộng tác viên kinh doanh Việt–Hàn | Visa, giấy tờ, thủ tục doanh nghiệp",
+      "jobUrl": "https://www.freelancer.com/projects/vietnamese-translator/kinh-doanh-Visa-doanh-nghi",
+      "budgetLabel": "$50–$75 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475229,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c3d1a6a3-b905-4c25-829a-a8fe0da2513f",
+      "jobId": 40885462,
+      "source": "freelancer",
+      "sourceKey": "40885462",
+      "jobTitle": "Financial Data Cleaning and Reporting",
+      "jobUrl": "https://www.freelancer.com/projects/sql/Financial-Data-Cleaning-Reporting",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475228,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "11481cb2-c18b-4873-9e4e-4bd9ee5545e9",
+      "jobId": 40885448,
+      "source": "freelancer",
+      "sourceKey": "40885448",
+      "jobTitle": "Full-Cycle ELD Sales Executive",
+      "jobUrl": "https://www.freelancer.com/projects/sales/Full-Cycle-ELD-Sales-Executive",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead generation"
+      ],
+      "sentAt": 1798475227,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "b6738e72-1745-4626-b0f3-932c38c515e4",
+      "jobId": 40885424,
+      "source": "freelancer",
+      "sourceKey": "40885424",
+      "jobTitle": "Business Contact Research and Organization",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Business-Contact-Research-Organization",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data scraping",
+        "data entry",
+        "lead generation"
+      ],
+      "sentAt": 1798475226,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "2aa561ff-f324-4c8f-849d-17d202cfb2c3",
+      "jobId": 40885412,
+      "source": "freelancer",
+      "sourceKey": "40885412",
+      "jobTitle": "Cybersecurity Research Engineer - SAST Detection Engine, Vulnerability Rules & Security Benchmarking",
+      "jobUrl": "https://www.freelancer.com/projects/python/Cybersecurity-Research-Engineer-SAST",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475225,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "c6091b5d-1dff-4d6a-8ea5-9a91b865d77b",
+      "jobId": 670799,
+      "source": "truelancer",
+      "sourceKey": "tl:670799",
+      "jobTitle": "Build Adaptive Learning Path Recommendation System",
+      "jobUrl": "https://www.truelancer.com/freelance-project/build-adaptive-learning-path-recommendation-system-670799",
+      "budgetLabel": "₹400 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475224,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "10a7fc6b-307c-448c-9bc6-c8fb50671e47",
+      "jobId": 40885390,
+      "source": "freelancer",
+      "sourceKey": "40885390",
+      "jobTitle": "AI Automation for Education Operations",
+      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-for-Education-Operations",
+      "budgetLabel": "₹100–₹500 INR/hr",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475222,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "6674f648-1792-4f9a-a470-3092c0d29d15",
+      "jobId": 40885380,
+      "source": "freelancer",
+      "sourceKey": "40885380",
+      "jobTitle": "Type Phone-Photo Notes",
+      "jobUrl": "https://www.freelancer.com/projects/content-writing/Type-Phone-Photo-Notes",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475221,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "a265ce1b-6a55-4cec-b0a6-f917ef4e0339",
+      "jobId": 40885381,
+      "source": "freelancer",
+      "sourceKey": "40885381",
+      "jobTitle": "Rename PDFs From Spreadsheet",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Rename-PDFs-From-Spreadsheet",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798475220,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "0b314e59-2686-43e6-a377-019aee5a953e",
+      "jobId": 670792,
+      "source": "truelancer",
+      "sourceKey": "tl:670792",
+      "jobTitle": "Python AI Developer for Bilingual Biodata Parser",
+      "jobUrl": "https://www.truelancer.com/freelance-project/python-ai-developer-for-bilingual-biodata-parser-670792",
+      "budgetLabel": "₹1,000 INR",
+      "matchedSkills": [
+        "Python",
+        "extract"
+      ],
+      "sentAt": 1798475219,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "facb9a50-222f-4816-895e-859786edad79",
+      "jobId": 40885347,
+      "source": "freelancer",
+      "sourceKey": "40885347",
+      "jobTitle": "Marketplace Order Automation System",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Marketplace-Order-Automation-System",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Automation"
+      ],
+      "sentAt": 1798475218,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ed4be6a6-4575-4f94-b706-6977bf1924f7",
+      "jobId": 40884740,
+      "source": "freelancer",
+      "sourceKey": "40884740",
+      "jobTitle": "Plant Disease Detection Streamlit App",
+      "jobUrl": "https://www.freelancer.com/projects/data-augmentation/Plant-Disease-Detection-Streamlit-App",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Python"
+      ],
+      "sentAt": 1798475217,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "2293ab6e-add8-4d51-b616-c59a8f1145f1",
       "jobId": 40886104,
@@ -3630,341 +3965,19 @@
       "sentAt": 1798282153,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "be58fbc7-9028-41ef-b27d-8956db8f2d97",
-      "jobId": 40884147,
-      "source": "freelancer",
-      "sourceKey": "40884147",
-      "jobTitle": "Premium Hospitality based WordPress Platform",
-      "jobUrl": "https://www.freelancer.com/projects/web-development/Premium-Hospitality-based-WordPress",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798282152,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "54ce82fc-f219-43ea-97db-d17e9ec47530",
-      "jobId": 40883864,
-      "source": "freelancer",
-      "sourceKey": "40883864",
-      "jobTitle": "Enter Screenshot Data Into Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Screenshot-Data-Into-Excel",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798282151,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ac935801-709e-46fc-9116-ba84a16b7699",
-      "jobId": 40883549,
-      "source": "freelancer",
-      "sourceKey": "40883549",
-      "jobTitle": "TallyPrime Bookkeeping for Multiple Companies",
-      "jobUrl": "https://www.freelancer.com/projects/bookkeeping/TallyPrime-Bookkeeping-for-Multiple",
-      "budgetLabel": "$750–$1,500 USD",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798282150,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "44cea6b1-4f50-4914-a888-85008d1471bd",
-      "jobId": 40883456,
-      "source": "freelancer",
-      "sourceKey": "40883456",
-      "jobTitle": "Analyze Website Tracking Technology",
-      "jobUrl": "https://www.freelancer.com/projects/analytics/Analyze-Website-Tracking-Technology",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798282149,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "fe3f4724-199f-4f77-8a30-6254f80e4529",
-      "jobId": 40883398,
-      "source": "freelancer",
-      "sourceKey": "40883398",
-      "jobTitle": "Prepare and File TDS Returns",
-      "jobUrl": "https://www.freelancer.com/projects/tax-compliance/Prepare-File-TDS-Returns",
-      "budgetLabel": "₹400–₹750 INR/hr",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798282147,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "64cca4d2-d911-4789-8dd1-2071de567c27",
-      "jobId": 40883300,
-      "source": "freelancer",
-      "sourceKey": "40883300",
-      "jobTitle": "Accurate Image-to-Form Text Entry",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Accurate-Image-Form-Text-Entry",
-      "budgetLabel": "€8–€30 EUR",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798282146,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "43d05246-fbc2-4c78-bd4b-530f40bf43ab",
-      "jobId": 40883296,
-      "source": "freelancer",
-      "sourceKey": "40883296",
-      "jobTitle": "Organize Contact Data Accurately",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Organize-Contact-Data-Accurately",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Entry",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798282145,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "7dec3284-5e3e-4e8f-97da-9250b4099d54",
-      "jobId": 40883113,
-      "source": "freelancer",
-      "sourceKey": "40883113",
-      "jobTitle": "GST DRC-01 Reply and Representation",
-      "jobUrl": "https://www.freelancer.com/projects/tax-compliance/GST-DRC-Reply-Representation",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Intuit QuickBooks",
-        "quickbooks"
-      ],
-      "sentAt": 1798282144,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "cc9bc8bc-c6ee-4f33-be36-e200a860d6dc",
-      "jobId": 40884078,
-      "source": "freelancer",
-      "sourceKey": "40884078",
-      "jobTitle": "Professional ATS-Friendly Resume Design and Formatting",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798276501,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "41c6784a-757d-4761-8285-0cfa9469fcba",
-      "jobId": 593601,
-      "source": "truelancer",
-      "sourceKey": "tl:593601",
-      "jobTitle": "PDF Report Content Captured to Excel",
-      "jobUrl": "https://www.truelancer.com/freelance-project/pdf-report-content-captured-to-excel-593601",
-      "budgetLabel": "$700 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data extraction"
-      ],
-      "sentAt": 1798276500,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "ff15e616-af4b-4d3a-ab70-17584ba67d22",
-      "jobId": 40884039,
-      "source": "freelancer",
-      "sourceKey": "40884039",
-      "jobTitle": "Drive Bulk Sanitaryware Orders",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Drive-Bulk-Sanitaryware-Orders",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798274286,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "74462808-577a-4122-8314-f0ed3bf23b5f",
-      "jobId": 40884026,
-      "source": "freelancer",
-      "sourceKey": "40884026",
-      "jobTitle": "Enter Survey Data Into Sheets",
-      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Enter-Survey-Data-Into-Sheets",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798274285,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "3ba8b128-04c7-43ee-b611-129e08cda597",
-      "jobId": 40883997,
-      "source": "freelancer",
-      "sourceKey": "40883997",
-      "jobTitle": "Jio_Mart Product Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Jio-Mart-Product-Data-Entry",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798271963,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "42b74298-14ae-4353-89c8-8477543f8fa7",
-      "jobId": 40883962,
-      "source": "freelancer",
-      "sourceKey": "40883962",
-      "jobTitle": "DF Data Entry & file Editing",
-      "jobUrl": "https://www.freelancer.com/projects/data-processing/Data-Entry-file-Editing",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798269077,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "d060646f-b272-4dc4-9f8e-2969ae370628",
-      "jobId": 40883944,
-      "source": "freelancer",
-      "sourceKey": "40883944",
-      "jobTitle": "Jio-Mart Product Data Entry",
-      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798269076,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "b3ace282-4018-407a-846c-316f5012e50a",
-      "jobId": 40883910,
-      "source": "freelancer",
-      "sourceKey": "40883910",
-      "jobTitle": "Daily PDF Data Entry & file Editing",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Daily-PDF-Data-Entry-file",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798269075,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "99badd79-5028-4707-89f3-12df5b84e9b9",
-      "jobId": 40883874,
-      "source": "freelancer",
-      "sourceKey": "40883874",
-      "jobTitle": "Sales Partner Required – Earn 50% on Every Successful Deal",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Sales-Partner-Required-Earn-Every",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798264254,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c5539f27-0c57-428b-b455-e5662de06d10",
-      "jobId": 628339,
-      "source": "truelancer",
-      "sourceKey": "tl:628339",
-      "jobTitle": "Web Scraping Expert for Trading Sites",
-      "jobUrl": "https://www.truelancer.com/freelance-project/web-scraping-expert-for-trading-sites-628339",
-      "budgetLabel": "$50 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "web scraping",
-        "data extraction",
-        "scraping",
-        "extract"
-      ],
-      "sentAt": 1798264253,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "8896647a-b691-49b6-a78a-817f6f13fc0c",
-      "jobId": 628316,
-      "source": "truelancer",
-      "sourceKey": "tl:628316",
-      "jobTitle": "AI Agent for Internet Search and Fitness Tracking",
-      "jobUrl": "https://www.truelancer.com/freelance-project/ai-agent-for-internet-search-and-fitness-tracking-628316",
-      "budgetLabel": "₹10,000 INR",
-      "matchedSkills": [
-        "Web Scraping",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798264251,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "36130a49-9ec6-4847-8b76-35e9a7dd3552",
-      "jobId": 627847,
-      "source": "truelancer",
-      "sourceKey": "tl:627847",
-      "jobTitle": "EUR LEX Legal Text Scraping and PDF Download",
-      "jobUrl": "https://www.truelancer.com/freelance-project/eur-lex-legal-text-scraping-and-pdf-download-627847",
-      "budgetLabel": "$100 USD",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "scraping"
-      ],
-      "sentAt": 1798264250,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b7fc9463-dd1a-4a8a-ac39-2e18c14b69b6",
+      "timestamp": 1798475240,
+      "source": "auto",
+      "fetchedCount": 2275,
+      "matchedCount": 445,
+      "newMatchesCount": 173,
+      "sentCount": 20,
+      "status": "ok"
+    },
     {
       "id": "08f3e35b-f736-4be1-8992-4c7d6fd5c376",
       "timestamp": 1798475121,
@@ -4953,16 +4966,6 @@
       "matchedCount": 195,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3146bcef-6c5e-4c0c-9485-877796e48b19",
-      "timestamp": 1798264255,
-      "source": "auto",
-      "fetchedCount": 2255,
-      "matchedCount": 195,
-      "newMatchesCount": 27,
-      "sentCount": 27,
       "status": "ok"
     }
   ]
