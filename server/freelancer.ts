@@ -9,8 +9,10 @@ import type { DeliveryRecord, JobFilters, MatchedJob, SkillItem } from '../src/t
 import { FALLBACK_SKILLS, FREELANCER_API_ORIGIN } from './config.ts';
 import {
   hasExcludedKeyword,
+  hasIrrelevantRoleNoise,
   isHighPrecisionSkill,
-  matchIncludeKeywords,
+  isStrictTargetJobMatch,
+  isWithinMaxAge,
   matchSkillInTitle,
   normalizeForMatch,
 } from './keywords.ts';
@@ -106,23 +108,6 @@ export async function ensureSkillsCatalog(): Promise<SkillItem[]> {
     console.warn('Could not refresh Freelancer.com skills catalog, using fallback:', (err as Error).message);
   }
   return cachedSkills;
-}
-
-/**
- * সব ইউনিক কিওয়ার্ড সার্চ কোয়েরি হিসেবে রাখে (সর্বোচ্চ ১২টি)
- * যাতে কোনো নির্দিষ্ট কিওয়ার্ড ("web scraping", "data scraping" ইত্যাদি) বাদ না পড়ে।
- */
-function buildSearchQueries(keywords: string[]): string[] {
-  const seen = new Set<string>();
-  const queries: string[] = [];
-  for (const raw of keywords) {
-    const clean = raw.trim().toLowerCase();
-    if (!clean || seen.has(clean)) continue;
-    seen.add(clean);
-    queries.push(clean);
-    if (queries.length >= 12) break;
-  }
-  return queries;
 }
 
 /** Freelancer.com API-তে একটি নির্দিষ্ট সার্চ কোয়েরি পাঠায় */
@@ -296,13 +281,18 @@ export function matchAndTransformProject(
 ): MatchedJob | null {
   if (!raw || !Number.isInteger(raw.id) || typeof raw.title !== 'string') return null;
 
+  // ৭ দিনের আগের কোনো জব নেওয়া হবে না
+  const submittedAt = Number(raw.time_submitted || raw.submitdate || 0);
+  if (!isWithinMaxAge(submittedAt)) return null;
+
   const title = raw.title.trim();
   const description = (raw.description || raw.preview_description || '').trim();
   const previewDescription = (raw.preview_description || description.slice(0, 260)).trim();
   const normalizedHaystack = normalizeForMatch(`${title}\n${description}`);
 
-  // বাদ দেয়ার কিওয়ার্ড (excludeKeywords)
+  // বাদ দেয়ার কিওয়ার্ড (excludeKeywords) ও কোল্ড ইমেইল/কোল্ড কলিং/সফটওয়্যার ইঞ্জিনিয়ার ইত্যাদি নয়েজ ফিল্টার
   if (hasExcludedKeyword(normalizedHaystack, filters.excludeKeywords)) return null;
+  if (hasIrrelevantRoleNoise(title, description)) return null;
 
   // প্রজেক্ট টাইপ (fixed / hourly)
   const type: 'fixed' | 'hourly' = raw.type === 'hourly' ? 'hourly' : 'fixed';
@@ -390,19 +380,15 @@ export function matchAndTransformProject(
     return null;
   }
 
-  // স্কিল ম্যাচ অগ্রাধিকার:
-  // ১) ইউজারের দেওয়া স্কিল অবশ্যই জবের অফিসিয়াল Skills Required ট্যাগ বা টাইটেলে থাকতে হবে
-  // ২) ডেসক্রিপশনে হুবহু কিওয়ার্ড না থাকলেও জবের অফিসিয়াল স্কিল ট্যাগে ইউজারের স্কিল থাকলে জবটি নেওয়া হবে
-  const matchedKeywords =
-    filters.includeKeywords.length > 0
-      ? matchIncludeKeywords(
-          normalizeForMatch(`${title}\n${matchedSkills.join(' ')}\n${description}`),
-          filters.includeKeywords,
-        )
-      : [];
-  if (filters.skills.length === 0 && filters.includeKeywords.length > 0 && matchedKeywords.length === 0) {
+  // কঠোর ডেসক্রিপশন-ভিত্তিক যাচাই:
+  // শুধুমাত্র Python বা Automation ট্যাগ থাকলে কখনো জব পাঠানো হবে না।
+  // টাইটেল ও ডেসক্রিপশন পড়ে নিশ্চিত করা হয় যে কাজটি আসলেই স্ক্র্যাপিং, ওয়েব/ব্রাউজার অটোমেশন,
+  // ডাটা এন্ট্রি, অথবা কোম্পানি/ব্যক্তির ইমেইল কালেকশন / B2B লিড লিস্ট তৈরির কাজ।
+  const nicheMatch = isStrictTargetJobMatch(title, description, filters.includeKeywords);
+  if (!nicheMatch.matched) {
     return null;
   }
+  const matchedKeywords = nicheMatch.matchedKeywords;
 
   // আগে পাঠানো হয়ে থাকলে তার সময় বের করে
   const sentSet = new Set(sentJobIds);
