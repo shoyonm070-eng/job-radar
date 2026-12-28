@@ -672,7 +672,8 @@
     40878068,
     40878225,
     40887371,
-    40887415
+    40887415,
+    40887426
   ],
   "sentTruelancerIds": [
     655222,
@@ -862,6 +863,22 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "e88ad1a9-443f-44ca-9c74-6e28d85e612d",
+      "jobId": 40887426,
+      "source": "freelancer",
+      "sourceKey": "40887426",
+      "jobTitle": "Reliable Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Reliable-Data-Entry-Support-40887426",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798486336,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "1ab95fb1-4f43-4209-9767-58a04ad58b89",
       "jobId": 40887415,
@@ -4075,25 +4092,19 @@
       "sentAt": 1798474989,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ffb6f21c-d2d7-4882-8769-16f5ed477610",
-      "jobId": 40886364,
-      "source": "freelancer",
-      "sourceKey": "40886364",
-      "jobTitle": "Transcribe Handwritten PDF to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798474988,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0d2d2924-d39c-435a-b2b7-a2445289c759",
+      "timestamp": 1798486337,
+      "source": "auto",
+      "fetchedCount": 2267,
+      "matchedCount": 89,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d9ee78d1-4aca-4782-a643-9209cce92078",
       "timestamp": 1798486254,
@@ -5082,16 +5093,6 @@
       "matchedCount": 189,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "289b86a0-11ea-411c-81d9-e77e1ff1020a",
-      "timestamp": 1798466845,
-      "source": "auto",
-      "fetchedCount": 2178,
-      "matchedCount": 191,
-      "newMatchesCount": 2,
-      "sentCount": 2,
       "status": "ok"
     }
   ]
