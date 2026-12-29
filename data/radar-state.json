@@ -688,7 +688,8 @@
     40887949,
     40888030,
     40888063,
-    40888066
+    40888066,
+    40888071
   ],
   "sentTruelancerIds": [
     655222,
@@ -879,6 +880,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "d164df84-f9f5-4d3d-b32c-ec898ef0d3f2",
+      "jobId": 40888071,
+      "source": "freelancer",
+      "sourceKey": "40888071",
+      "jobTitle": "Beginner Tally Training for Staff",
+      "jobUrl": "https://www.freelancer.com/projects/training/Beginner-Tally-Training-for-Staff",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798528008,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "832efcab-fefa-4a33-9716-937dd241cdc5",
       "jobId": 40888066,
@@ -4114,24 +4131,19 @@
       "sentAt": 1798475114,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "0de3b86a-99c3-4d73-b9d2-d8784c320b10",
-      "jobId": 40885972,
-      "source": "freelancer",
-      "sourceKey": "40885972",
-      "jobTitle": "Location-Based Matching Web & Mobile Platform (Next.js, Flutter, PostgreSQL/PostGIS)",
-      "jobUrl": "https://www.freelancer.com/projects/android/Location-Based-Matching-Web-Mobile",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475113,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e994c2a5-094f-4870-9b3a-48a1e67e2433",
+      "timestamp": 1798528009,
+      "source": "auto",
+      "fetchedCount": 2256,
+      "matchedCount": 89,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "0eaf932b-b5bc-473c-b9fd-4761e254e46e",
       "timestamp": 1798527884,
@@ -5117,16 +5129,6 @@
       "timestamp": 1798516007,
       "source": "auto",
       "fetchedCount": 2273,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "a005cdcf-bbb2-4832-8937-b3579d4eac08",
-      "timestamp": 1798515878,
-      "source": "auto",
-      "fetchedCount": 2281,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
