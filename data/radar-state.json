@@ -692,7 +692,8 @@
     40888071,
     40888126,
     40888138,
-    40888280
+    40888280,
+    40888305
   ],
   "sentTruelancerIds": [
     655222,
@@ -883,6 +884,23 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "81967a12-4e0a-474f-8952-e3dd350e4c2e",
+      "jobId": 40888305,
+      "source": "freelancer",
+      "sourceKey": "40888305",
+      "jobTitle": "Copy Product Details into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Copy-Product-Details-into-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "into excel",
+        "data entry"
+      ],
+      "sentAt": 1798539884,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "78cb1d12-2620-4f82-85f3-3b68872d7470",
       "jobId": 40888280,
@@ -4118,25 +4136,19 @@
       "sentAt": 1798475119,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f3531b6a-1ddd-4193-8526-27a30b2bcfe3",
-      "jobId": 40886062,
-      "source": "freelancer",
-      "sourceKey": "40886062",
-      "jobTitle": "Manage LinkedIn Engagement and Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Manage-LinkedIn-Engagement-Leads",
-      "budgetLabel": "$30–$250 CAD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475118,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "871176d5-0883-4afe-9c53-5976b4783872",
+      "timestamp": 1798539884,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "148e001c-6a77-40dd-a066-3fabcff72da1",
       "timestamp": 1798539770,
@@ -5120,16 +5132,6 @@
     {
       "id": "0eaf932b-b5bc-473c-b9fd-4761e254e46e",
       "timestamp": 1798527884,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 88,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "6bc01685-8243-4b1d-bb38-0053effbde4c",
-      "timestamp": 1798527760,
       "source": "auto",
       "fetchedCount": 2256,
       "matchedCount": 88,
