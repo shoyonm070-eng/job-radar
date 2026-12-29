@@ -697,7 +697,8 @@
     40888329,
     40888356,
     40888354,
-    40888376
+    40888376,
+    40888410
   ],
   "sentTruelancerIds": [
     655222,
@@ -889,6 +890,28 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "3b0e3b38-9c82-4087-a862-b25f8b3f3956",
+      "jobId": 40888410,
+      "source": "freelancer",
+      "sourceKey": "40888410",
+      "jobTitle": "Login-Based Customer Data Scraper",
+      "jobUrl": "https://www.freelancer.com/projects/bot-development/Login-Based-Customer-Data-Scraper",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Data Extraction",
+        "Python",
+        "Automation",
+        "data scraper",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798546722,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "81e51a96-fdbf-42fc-af45-ad971ae00e59",
       "jobId": 40888376,
@@ -4128,25 +4151,19 @@
       "sentAt": 1798475221,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a265ce1b-6a55-4cec-b0a6-f917ef4e0339",
-      "jobId": 40885381,
-      "source": "freelancer",
-      "sourceKey": "40885381",
-      "jobTitle": "Rename PDFs From Spreadsheet",
-      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Rename-PDFs-From-Spreadsheet",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475220,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "88953326-e325-40d5-b7a2-4e009be94245",
+      "timestamp": 1798546723,
+      "source": "auto",
+      "fetchedCount": 2260,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "f8fea24c-256b-41a3-af67-afa87fec064a",
       "timestamp": 1798546601,
@@ -5132,16 +5149,6 @@
       "timestamp": 1798534978,
       "source": "auto",
       "fetchedCount": 2255,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "337cb038-4114-48e5-9a17-ac52eb1026f1",
-      "timestamp": 1798534870,
-      "source": "auto",
-      "fetchedCount": 2252,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
