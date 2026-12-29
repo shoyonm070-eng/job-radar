@@ -700,7 +700,8 @@
     40888376,
     40888410,
     40887066,
-    40888446
+    40888446,
+    40888504
   ],
   "sentTruelancerIds": [
     655222,
@@ -894,6 +895,24 @@
     "him:317486143"
   ],
   "deliveryHistory": [
+    {
+      "id": "a77ca3ec-857e-4af8-a430-d84ad223f0ea",
+      "jobId": 40888504,
+      "source": "freelancer",
+      "sourceKey": "40888504",
+      "jobTitle": "AI-Powered Medical Document Processing Website",
+      "jobUrl": "https://www.freelancer.com/projects/python/Powered-Medical-Document-Processing",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Python",
+        "data extraction",
+        "python automation",
+        "extract"
+      ],
+      "sentAt": 1798554281,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "1cec9a7c-c4a9-47d2-b0bd-4160162cb1c2",
       "jobId": 40888446,
@@ -4144,27 +4163,19 @@
       "sentAt": 1798475227,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "b6738e72-1745-4626-b0f3-932c38c515e4",
-      "jobId": 40885424,
-      "source": "freelancer",
-      "sourceKey": "40885424",
-      "jobTitle": "Business Contact Research and Organization",
-      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Business-Contact-Research-Organization",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data scraping",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798475226,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b745760a-7e33-4e99-bfbe-5a336279ea8a",
+      "timestamp": 1798554282,
+      "source": "auto",
+      "fetchedCount": 2261,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a06c9b14-13fb-41da-b1b6-4f0a6133fdb8",
       "timestamp": 1798554165,
@@ -5150,16 +5161,6 @@
       "timestamp": 1798542524,
       "source": "auto",
       "fetchedCount": 2259,
-      "matchedCount": 87,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "9f37b1b0-2977-4c9d-ac03-951518d71899",
-      "timestamp": 1798542397,
-      "source": "auto",
-      "fetchedCount": 2258,
       "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
