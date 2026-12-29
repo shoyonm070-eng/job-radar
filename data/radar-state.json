@@ -682,7 +682,8 @@
     40887715,
     40887898,
     40887911,
-    40887948
+    40887948,
+    40887973
   ],
   "sentTruelancerIds": [
     655222,
@@ -873,6 +874,24 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "54d47f66-f786-4afd-8d2f-78b473874a79",
+      "jobId": 40887973,
+      "source": "freelancer",
+      "sourceKey": "40887973",
+      "jobTitle": "Convert PDFs to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Convert-PDFs-Excel-40887973",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "to excel",
+        "data entry",
+        "extract"
+      ],
+      "sentAt": 1798523826,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f3c3f138-0f52-4094-9ff0-b9132f2b72a1",
       "jobId": 40887948,
@@ -4100,27 +4119,19 @@
       "sentAt": 1798475107,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d540169f-3003-4e10-90b6-2835bedfd153",
-      "jobId": 40885836,
-      "source": "freelancer",
-      "sourceKey": "40885836",
-      "jobTitle": "Bot Python per Alert Telegram",
-      "jobUrl": "https://www.freelancer.com/projects/api-integration/Bot-Python-per-Alert-Telegram",
-      "budgetLabel": "€100–€1,000 EUR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Python",
-        "web scraping",
-        "scraping"
-      ],
-      "sentAt": 1798475106,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f1965bb8-6587-48e5-ac68-1d564ebac3c5",
+      "timestamp": 1798523827,
+      "source": "auto",
+      "fetchedCount": 2159,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "788837dc-edd0-43ae-af66-cf83a8c255dc",
       "timestamp": 1798523694,
@@ -5107,16 +5118,6 @@
       "source": "auto",
       "fetchedCount": 2272,
       "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "98a1d1b5-ef4c-44ed-8cc6-478cc31ea2f8",
-      "timestamp": 1798511455,
-      "source": "auto",
-      "fetchedCount": 2273,
-      "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
