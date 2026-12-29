@@ -703,7 +703,8 @@
     40888446,
     40888504,
     40888616,
-    40887303
+    40887303,
+    40888704
   ],
   "sentTruelancerIds": [
     655222,
@@ -898,6 +899,23 @@
     "him:133461908"
   ],
   "deliveryHistory": [
+    {
+      "id": "b2d3a88a-2a5d-4a96-a796-cb7af941d9df",
+      "jobId": 40888704,
+      "source": "freelancer",
+      "sourceKey": "40888704",
+      "jobTitle": "Build My Sepo Multi-Vendor Platform",
+      "jobUrl": "https://www.freelancer.com/projects/mobile-app-development/Build-Sepo-Multi-Vendor-Platform",
+      "budgetLabel": "₹15,000–₹20,000 INR",
+      "matchedSkills": [
+        "Automation",
+        "copy paste",
+        "data entry"
+      ],
+      "sentAt": 1798563034,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "d48ba5dd-872e-4ea9-861f-c9b8df0f3455",
       "jobId": 40887303,
@@ -4153,25 +4171,19 @@
       "sentAt": 1798475232,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "47292020-46d2-4b67-9fcc-0d9547b0cbfe",
-      "jobId": 40883658,
-      "source": "freelancer",
-      "sourceKey": "40883658",
-      "jobTitle": "Convert English PDF to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-English-PDF-Word-40883658",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475231,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "09972fcb-f705-4811-93c9-65444b1f6e2e",
+      "timestamp": 1798563034,
+      "source": "auto",
+      "fetchedCount": 2264,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "614ea6e6-04a1-4c70-96d9-5ea01f419153",
       "timestamp": 1798562920,
@@ -5158,16 +5170,6 @@
       "source": "auto",
       "fetchedCount": 2244,
       "matchedCount": 87,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "dfc39ca8-fdf7-4630-a882-f4ae892996af",
-      "timestamp": 1798551054,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 88,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
