@@ -888,9 +888,45 @@
     "wwr:396818034",
     "wk:138115769",
     "him:30302871",
-    "jc:172899"
+    "jc:172899",
+    "him:662050871",
+    "him:317486143"
   ],
   "deliveryHistory": [
+    {
+      "id": "cb1e0286-32cf-4e13-8dea-ec66a6b47944",
+      "jobId": 317486143,
+      "source": "himalayas",
+      "sourceKey": "him:317486143",
+      "jobTitle": "Robotics Data Collection Specialist (CA, U.S) — micro1",
+      "jobUrl": "https://himalayas.app/companies/micro1/jobs/robotics-data-collection-specialist-ca-u-s?utm_source=api",
+      "budgetLabel": "USD 20–40/hourly",
+      "matchedSkills": [
+        "Data Extraction",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798549736,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d26c9a15-7038-4298-8979-170e9da03406",
+      "jobId": 662050871,
+      "source": "himalayas",
+      "sourceKey": "him:662050871",
+      "jobTitle": "Robotics Data Collection Specialist (California) — micro1",
+      "jobUrl": "https://himalayas.app/companies/micro1/jobs/robotics-data-collection-specialist-california?utm_source=api",
+      "budgetLabel": "USD 20–35/hourly",
+      "matchedSkills": [
+        "Data Extraction",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798549734,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "9d100a4d-20a4-407b-990c-7dcb6bcd7e0a",
       "jobId": 40887066,
@@ -4122,39 +4158,19 @@
       "sentAt": 1798475225,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c6091b5d-1dff-4d6a-8ea5-9a91b865d77b",
-      "jobId": 670799,
-      "source": "truelancer",
-      "sourceKey": "tl:670799",
-      "jobTitle": "Build Adaptive Learning Path Recommendation System",
-      "jobUrl": "https://www.truelancer.com/freelance-project/build-adaptive-learning-path-recommendation-system-670799",
-      "budgetLabel": "₹400 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475224,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "10a7fc6b-307c-448c-9bc6-c8fb50671e47",
-      "jobId": 40885390,
-      "source": "freelancer",
-      "sourceKey": "40885390",
-      "jobTitle": "AI Automation for Education Operations",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Automation-for-Education-Operations",
-      "budgetLabel": "₹100–₹500 INR/hr",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475222,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4bd399ae-d634-486e-8324-257a1f72e865",
+      "timestamp": 1798549737,
+      "source": "auto",
+      "fetchedCount": 2152,
+      "matchedCount": 82,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "6ba93f2b-c755-4300-84b7-f48fb8c6c80b",
       "timestamp": 1798549599,
@@ -5140,16 +5156,6 @@
       "timestamp": 1798537976,
       "source": "auto",
       "fetchedCount": 2240,
-      "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b1033785-8c8b-472f-869b-4f65dc39d89d",
-      "timestamp": 1798537852,
-      "source": "auto",
-      "fetchedCount": 2252,
       "matchedCount": 84,
       "newMatchesCount": 0,
       "sentCount": 0,
