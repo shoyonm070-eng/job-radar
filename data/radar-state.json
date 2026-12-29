@@ -679,7 +679,8 @@
     40887591,
     40887603,
     40887690,
-    40887715
+    40887715,
+    40887898
   ],
   "sentTruelancerIds": [
     655222,
@@ -870,6 +871,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "3df3bf0a-7980-409e-9fac-7755fdf85b39",
+      "jobId": 40887898,
+      "source": "freelancer",
+      "sourceKey": "40887898",
+      "jobTitle": "PDF Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-cleansing/PDF-Data-Entry-Excel-40887898",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798521046,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "d8268ad7-f8b4-49d1-a6b9-53ea9ef65cf2",
       "jobId": 172899,
@@ -4094,24 +4111,19 @@
       "sentAt": 1798475104,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "007e952b-a86a-4380-80dd-dd9d13e7d6a2",
-      "jobId": 40885746,
-      "source": "freelancer",
-      "sourceKey": "40885746",
-      "jobTitle": "Facebook Marketplace VIN Lead Automation",
-      "jobUrl": "https://www.freelancer.com/projects/ai-automation/Facebook-Marketplace-VIN-Lead-Automation",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475103,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "6bda0341-cf49-48e2-ba77-f7ffe50785fb",
+      "timestamp": 1798521047,
+      "source": "auto",
+      "fetchedCount": 2268,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "27e6b447-32cf-411a-84ce-5a3934c84e37",
       "timestamp": 1798520928,
@@ -5097,16 +5109,6 @@
       "timestamp": 1798508678,
       "source": "auto",
       "fetchedCount": 2272,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "06219fd8-e799-4684-a539-61f8f30d58d3",
-      "timestamp": 1798508562,
-      "source": "auto",
-      "fetchedCount": 2271,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
