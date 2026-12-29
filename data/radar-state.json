@@ -701,7 +701,8 @@
     40888410,
     40887066,
     40888446,
-    40888504
+    40888504,
+    40888616
   ],
   "sentTruelancerIds": [
     655222,
@@ -896,6 +897,22 @@
     "him:133461908"
   ],
   "deliveryHistory": [
+    {
+      "id": "586fa73d-3bce-4572-a51f-397043c6f83e",
+      "jobId": 40888616,
+      "source": "freelancer",
+      "sourceKey": "40888616",
+      "jobTitle": "Access Database Improvement",
+      "jobUrl": "https://www.freelancer.com/projects/compliance-auditing/Access-Database-Improvement",
+      "budgetLabel": "$1,500–$3,000 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798559318,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "92fb5ae2-7d6f-4fd7-9641-b6eed633cb69",
       "jobId": 133461908,
@@ -4150,24 +4167,19 @@
       "sentAt": 1798475229,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c3d1a6a3-b905-4c25-829a-a8fe0da2513f",
-      "jobId": 40885462,
-      "source": "freelancer",
-      "sourceKey": "40885462",
-      "jobTitle": "Financial Data Cleaning and Reporting",
-      "jobUrl": "https://www.freelancer.com/projects/sql/Financial-Data-Cleaning-Reporting",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475228,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f390b405-eec4-4282-92ba-2657f00de8c8",
+      "timestamp": 1798559319,
+      "source": "auto",
+      "fetchedCount": 2260,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "95dee671-ee1c-4d23-8683-864666838032",
       "timestamp": 1798559201,
@@ -5153,16 +5165,6 @@
       "timestamp": 1798547459,
       "source": "auto",
       "fetchedCount": 2251,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "49f0dec0-64a0-4dee-8e0d-398dd62035cb",
-      "timestamp": 1798547319,
-      "source": "auto",
-      "fetchedCount": 2256,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
