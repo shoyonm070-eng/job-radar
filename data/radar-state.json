@@ -710,7 +710,8 @@
     40888749,
     40888843,
     40888899,
-    40888907
+    40888907,
+    40889010
   ],
   "sentTruelancerIds": [
     655222,
@@ -906,6 +907,27 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "fcdd7bf0-0ed3-4f35-abda-ca6dcf18dfdb",
+      "jobId": 40889010,
+      "source": "freelancer",
+      "sourceKey": "40889010",
+      "jobTitle": "Java Website Text Capture Tool",
+      "jobUrl": "https://www.freelancer.com/projects/api-integration/Java-Website-Text-Capture-Tool",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "extract data",
+        "web automation",
+        "data extraction",
+        "python automation",
+        "extract"
+      ],
+      "sentAt": 1798582119,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "32370dd4-60ad-4192-99b9-7b9a93d14261",
       "jobId": 40888907,
@@ -4180,24 +4202,19 @@
       "sentAt": 1798475331,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d5784f19-7139-417a-8429-fb83f620a781",
-      "jobId": 40884999,
-      "source": "freelancer",
-      "sourceKey": "40884999",
-      "jobTitle": "Build PPSSPP Mod for PlayStation Classic",
-      "jobUrl": "https://www.freelancer.com/projects/arm/Build-PPSSPP-Mod-for-PlayStation",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475330,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "10e3b7bb-a408-42e3-bd44-b90b8cc7d94e",
+      "timestamp": 1798582120,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b434ac68-61b4-4f4c-a67a-10b4b4302be4",
       "timestamp": 1798582000,
@@ -5183,16 +5200,6 @@
       "timestamp": 1798570250,
       "source": "auto",
       "fetchedCount": 2260,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "726f93cb-436f-497d-b98f-b3b8dd78ff9e",
-      "timestamp": 1798570122,
-      "source": "auto",
-      "fetchedCount": 2261,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
