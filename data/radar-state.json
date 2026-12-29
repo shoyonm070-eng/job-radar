@@ -683,7 +683,8 @@
     40887898,
     40887911,
     40887948,
-    40887973
+    40887973,
+    40887991
   ],
   "sentTruelancerIds": [
     655222,
@@ -874,6 +875,27 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "249f3f3f-5a4b-4c2b-9dad-981a10231de4",
+      "jobId": 40887991,
+      "source": "freelancer",
+      "sourceKey": "40887991",
+      "jobTitle": "Global Web Scraping Partner Outreach",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Global-Web-Scraping-Partner-Outreach",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "Lead Generation",
+        "web scraping",
+        "email finding",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798524070,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "54d47f66-f786-4afd-8d2f-78b473874a79",
       "jobId": 40887973,
@@ -4103,25 +4125,19 @@
       "sentAt": 1798475108,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "714d5d51-0cd9-400c-8a2c-ad3a502ade02",
-      "jobId": 40885861,
-      "source": "freelancer",
-      "sourceKey": "40885861",
-      "jobTitle": "Compliant Facebook Ads for injections",
-      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Compliant-Facebook-Ads-for-injections",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475107,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "98a439c0-4929-4ccc-b500-b4324a69649a",
+      "timestamp": 1798524071,
+      "source": "auto",
+      "fetchedCount": 2211,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a3f63a15-d20b-46d3-b2c4-4a309c5c5e0d",
       "timestamp": 1798523920,
@@ -5105,16 +5121,6 @@
     {
       "id": "59a3bd77-e4ec-4afc-9637-bbf90997baed",
       "timestamp": 1798511800,
-      "source": "auto",
-      "fetchedCount": 2272,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f27d772c-3743-412e-a56a-4530c902f148",
-      "timestamp": 1798511676,
       "source": "auto",
       "fetchedCount": 2272,
       "matchedCount": 86,
