@@ -699,7 +699,8 @@
     40888354,
     40888376,
     40888410,
-    40887066
+    40887066,
+    40888446
   ],
   "sentTruelancerIds": [
     655222,
@@ -893,6 +894,24 @@
     "him:317486143"
   ],
   "deliveryHistory": [
+    {
+      "id": "1cec9a7c-c4a9-47d2-b0bd-4160162cb1c2",
+      "jobId": 40888446,
+      "source": "freelancer",
+      "sourceKey": "40888446",
+      "jobTitle": "Python + Android ADB Engineer — Stabilize Local QA Workbench (Two-Stage Project)",
+      "jobUrl": "https://www.freelancer.com/projects/android/Python-Android-ADB-Engineer-Stabilize",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "copy paste",
+        "data entry"
+      ],
+      "sentAt": 1798551295,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "cb1e0286-32cf-4e13-8dea-ec66a6b47944",
       "jobId": 317486143,
@@ -4143,24 +4162,19 @@
       "sentAt": 1798475226,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "2aa561ff-f324-4c8f-849d-17d202cfb2c3",
-      "jobId": 40885412,
-      "source": "freelancer",
-      "sourceKey": "40885412",
-      "jobTitle": "Cybersecurity Research Engineer - SAST Detection Engine, Vulnerability Rules & Security Benchmarking",
-      "jobUrl": "https://www.freelancer.com/projects/python/Cybersecurity-Research-Engineer-SAST",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475225,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ee52fc0a-e88f-4b47-8508-f7287f1035b7",
+      "timestamp": 1798551296,
+      "source": "auto",
+      "fetchedCount": 2263,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3aef94ed-ce6f-4476-9c86-9a450b2b26c4",
       "timestamp": 1798551162,
@@ -5147,16 +5161,6 @@
       "source": "auto",
       "fetchedCount": 2253,
       "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "a29bfcf8-1b63-4eb1-9c97-016b35ab401f",
-      "timestamp": 1798539398,
-      "source": "auto",
-      "fetchedCount": 2253,
-      "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
