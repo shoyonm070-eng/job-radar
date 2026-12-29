@@ -695,7 +695,8 @@
     40888280,
     40888305,
     40888329,
-    40888356
+    40888356,
+    40888354
   ],
   "sentTruelancerIds": [
     655222,
@@ -887,6 +888,23 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "5acd5bb4-e173-44b0-b453-e79f1c92aed3",
+      "jobId": 40888354,
+      "source": "freelancer",
+      "sourceKey": "40888354",
+      "jobTitle": "Clean Numeric Data in Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Clean-Numeric-Data-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Scraping",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798543979,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "1dd9b166-8cd1-45f7-ac04-6a164f988104",
       "jobId": 40888356,
@@ -4125,24 +4143,19 @@
       "sentAt": 1798475219,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "facb9a50-222f-4816-895e-859786edad79",
-      "jobId": 40885347,
-      "source": "freelancer",
-      "sourceKey": "40885347",
-      "jobTitle": "Marketplace Order Automation System",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Marketplace-Order-Automation-System",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475218,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "17a24104-6d92-4eb5-8861-2dab6d048a75",
+      "timestamp": 1798543980,
+      "source": "auto",
+      "fetchedCount": 2264,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2cc727fb-9825-463e-8876-fc93763fd247",
       "timestamp": 1798543861,
@@ -5126,16 +5139,6 @@
     {
       "id": "89fed5e9-688d-416c-8114-3d4a4c710709",
       "timestamp": 1798532199,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7a8ad902-0616-402f-8c12-f6091bce9610",
-      "timestamp": 1798532076,
       "source": "auto",
       "fetchedCount": 2256,
       "matchedCount": 85,
