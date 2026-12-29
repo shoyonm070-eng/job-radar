@@ -706,7 +706,8 @@
     40887303,
     40888704,
     40888710,
-    40888732
+    40888732,
+    40888749
   ],
   "sentTruelancerIds": [
     655222,
@@ -902,6 +903,25 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "ee6d1a88-da72-4810-87b2-12322533c39e",
+      "jobId": 40888749,
+      "source": "freelancer",
+      "sourceKey": "40888749",
+      "jobTitle": "Extract PDF Data Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-PDF-Data-Into-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into excel",
+        "data entry",
+        "extract"
+      ],
+      "sentAt": 1798565078,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "bf72fb23-8f15-44f8-896e-8f7446f256a3",
       "jobId": 40888732,
@@ -4172,25 +4192,19 @@
       "sentAt": 1798475236,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "fadf48f1-0a15-466c-b0af-67d2f5174fc9",
-      "jobId": 40885553,
-      "source": "freelancer",
-      "sourceKey": "40885553",
-      "jobTitle": "Amazon Store Owner Partnership",
-      "jobUrl": "https://www.freelancer.com/projects/amazon/Amazon-Store-Owner-Partnership",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475235,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9d891786-671c-4980-84a8-571e2745e4a6",
+      "timestamp": 1798565079,
+      "source": "auto",
+      "fetchedCount": 2267,
+      "matchedCount": 89,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c0d0353d-c0e6-4610-b886-1f1c5921a3fe",
       "timestamp": 1798564956,
@@ -5177,16 +5191,6 @@
       "source": "auto",
       "fetchedCount": 2234,
       "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "8761e524-eb73-4643-86b2-ae3a2bc1c40e",
-      "timestamp": 1798553077,
-      "source": "auto",
-      "fetchedCount": 2260,
-      "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
