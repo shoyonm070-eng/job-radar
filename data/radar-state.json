@@ -678,7 +678,8 @@
     40887590,
     40887591,
     40887603,
-    40887690
+    40887690,
+    40887715
   ],
   "sentTruelancerIds": [
     655222,
@@ -868,6 +869,26 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "5a0be945-32b4-4d0e-a5a6-ac093d2907cf",
+      "jobId": 40887715,
+      "source": "freelancer",
+      "sourceKey": "40887715",
+      "jobTitle": "Fix Yahoo Finance Python Scraper",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Fix-Yahoo-Finance-Python-Scraper",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "python scraper",
+        "scraping",
+        "python web scraping"
+      ],
+      "sentAt": 1798508804,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "54fc7033-b9db-443c-be2b-9b96a19e2b0a",
       "jobId": 40887690,
@@ -4085,25 +4106,19 @@
       "sentAt": 1798475101,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c1579335-c83f-40b1-ad0a-485e44844736",
-      "jobId": 40885640,
-      "source": "freelancer",
-      "sourceKey": "40885640",
-      "jobTitle": "Janitorial Sales Specialist Needed",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Janitorial-Sales-Specialist-Needed",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475100,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "15a9e2b7-f71c-429f-b075-0bd1809b7f27",
+      "timestamp": 1798508805,
+      "source": "auto",
+      "fetchedCount": 2268,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "6ebe02b9-33c2-4ca5-bbed-dc0e3df298f5",
       "timestamp": 1798508678,
@@ -5089,16 +5104,6 @@
       "timestamp": 1798496201,
       "source": "auto",
       "fetchedCount": 2272,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "41107d3a-1c62-41e1-a042-ad51ba6ddbad",
-      "timestamp": 1798496079,
-      "source": "auto",
-      "fetchedCount": 2271,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
