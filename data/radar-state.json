@@ -681,7 +681,8 @@
     40887690,
     40887715,
     40887898,
-    40887911
+    40887911,
+    40887948
   ],
   "sentTruelancerIds": [
     655222,
@@ -872,6 +873,25 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "f3c3f138-0f52-4094-9ff0-b9132f2b72a1",
+      "jobId": 40887948,
+      "source": "freelancer",
+      "sourceKey": "40887948",
+      "jobTitle": "Extract PDF Products to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Extract-PDF-Products-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "to excel",
+        "data entry",
+        "extract"
+      ],
+      "sentAt": 1798523463,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "6c8de8c6-5d7f-4aed-b753-f2b75d99e253",
       "jobId": 40887911,
@@ -4098,25 +4118,19 @@
       "sentAt": 1798475106,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "88260c63-3f9c-42d5-91f3-9a62f4b08715",
-      "jobId": 40885781,
-      "source": "freelancer",
-      "sourceKey": "40885781",
-      "jobTitle": "Social Media Growth Specialist",
-      "jobUrl": "https://www.freelancer.com/projects/video-editing/Social-Media-Growth-Specialist-40885781",
-      "budgetLabel": "$8–$15 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475105,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ffa438fb-34fa-4bd5-90fb-5bbf015e72d1",
+      "timestamp": 1798523464,
+      "source": "auto",
+      "fetchedCount": 2172,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c4817ed4-356b-4e8a-a525-af6db4986ab7",
       "timestamp": 1798523334,
@@ -5100,16 +5114,6 @@
     {
       "id": "7c7d7c05-e7ed-42b2-94f5-19caa8175168",
       "timestamp": 1798511081,
-      "source": "auto",
-      "fetchedCount": 2272,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "17f36489-0db2-423e-895d-b85ed8b7d70a",
-      "timestamp": 1798510954,
       "source": "auto",
       "fetchedCount": 2272,
       "matchedCount": 85,
