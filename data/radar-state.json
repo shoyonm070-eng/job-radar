@@ -698,7 +698,8 @@
     40888356,
     40888354,
     40888376,
-    40888410
+    40888410,
+    40887066
   ],
   "sentTruelancerIds": [
     655222,
@@ -890,6 +891,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "9d100a4d-20a4-407b-990c-7dcb6bcd7e0a",
+      "jobId": 40887066,
+      "source": "freelancer",
+      "sourceKey": "40887066",
+      "jobTitle": "Contractor Partnership Onboarding Specialist",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Contractor-Partnership-Onboarding-40887066",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "lead list"
+      ],
+      "sentAt": 1798546853,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "3b0e3b38-9c82-4087-a862-b25f8b3f3956",
       "jobId": 40888410,
@@ -4135,25 +4152,19 @@
       "sentAt": 1798475222,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "6674f648-1792-4f9a-a470-3092c0d29d15",
-      "jobId": 40885380,
-      "source": "freelancer",
-      "sourceKey": "40885380",
-      "jobTitle": "Type Phone-Photo Notes",
-      "jobUrl": "https://www.freelancer.com/projects/content-writing/Type-Phone-Photo-Notes",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475221,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "400725e3-205a-4327-9572-13b2d57012f7",
+      "timestamp": 1798546854,
+      "source": "auto",
+      "fetchedCount": 2257,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "88953326-e325-40d5-b7a2-4e009be94245",
       "timestamp": 1798546723,
@@ -5139,16 +5150,6 @@
       "timestamp": 1798535076,
       "source": "auto",
       "fetchedCount": 2253,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "e74f2cd2-5a18-410a-a442-48923dbbac04",
-      "timestamp": 1798534978,
-      "source": "auto",
-      "fetchedCount": 2255,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
