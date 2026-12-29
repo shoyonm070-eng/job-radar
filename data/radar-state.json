@@ -687,7 +687,8 @@
     40887991,
     40887949,
     40888030,
-    40888063
+    40888063,
+    40888066
   ],
   "sentTruelancerIds": [
     655222,
@@ -878,6 +879,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "832efcab-fefa-4a33-9716-937dd241cdc5",
+      "jobId": 40888066,
+      "source": "freelancer",
+      "sourceKey": "40888066",
+      "jobTitle": "One-Time Tally Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/One-Time-Tally-Data-Entry",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798527520,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f224e27d-1591-4d98-b669-d069523a3501",
       "jobId": 40888063,
@@ -4112,25 +4129,19 @@
       "sentAt": 1798475113,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5fd4d67a-28d7-4d0a-9d51-09149cad7e38",
-      "jobId": 40885966,
-      "source": "freelancer",
-      "sourceKey": "40885966",
-      "jobTitle": "Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads",
-      "jobUrl": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-siwan",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475112,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "56d37023-91b6-4810-bba0-d057c83b0ae2",
+      "timestamp": 1798527521,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "65d86e5c-b291-43f9-ab41-b19cdea5416f",
       "timestamp": 1798527408,
@@ -5116,16 +5127,6 @@
       "timestamp": 1798515397,
       "source": "auto",
       "fetchedCount": 2274,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "14ce3839-811a-4801-8aff-05a5eaf19ffb",
-      "timestamp": 1798515283,
-      "source": "auto",
-      "fetchedCount": 2266,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
