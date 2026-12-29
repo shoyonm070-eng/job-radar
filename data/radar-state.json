@@ -707,7 +707,8 @@
     40888704,
     40888710,
     40888732,
-    40888749
+    40888749,
+    40888843
   ],
   "sentTruelancerIds": [
     655222,
@@ -903,6 +904,22 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "419c600d-b26d-4d73-8e3b-cfbc2565d1ea",
+      "jobId": 40888843,
+      "source": "freelancer",
+      "sourceKey": "40888843",
+      "jobTitle": "Excel Contact Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Contact-Data-Entry-40888843",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798571087,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ee6d1a88-da72-4810-87b2-12322533c39e",
       "jobId": 40888749,
@@ -4176,25 +4193,19 @@
       "sentAt": 1798475238,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "86c47c4f-c670-4e60-ab29-996946a1ea75",
-      "jobId": 40885541,
-      "source": "freelancer",
-      "sourceKey": "40885541",
-      "jobTitle": "Manage Rental Applications",
-      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Manage-Rental-Applications",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475236,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d99d4edb-42a6-4de8-99c7-1b106e5f605f",
+      "timestamp": 1798571088,
+      "source": "auto",
+      "fetchedCount": 2227,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "39aea653-6b62-4d04-b598-247438d83542",
       "timestamp": 1798570970,
@@ -5180,16 +5191,6 @@
       "timestamp": 1798559201,
       "source": "auto",
       "fetchedCount": 2263,
-      "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "4b3981f4-4b74-4647-8260-b091ea58ddc7",
-      "timestamp": 1798559082,
-      "source": "auto",
-      "fetchedCount": 2250,
       "matchedCount": 84,
       "newMatchesCount": 0,
       "sentCount": 0,
