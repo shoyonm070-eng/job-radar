@@ -696,7 +696,8 @@
     40888305,
     40888329,
     40888356,
-    40888354
+    40888354,
+    40888376
   ],
   "sentTruelancerIds": [
     655222,
@@ -888,6 +889,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "81e51a96-fdbf-42fc-af45-ad971ae00e59",
+      "jobId": 40888376,
+      "source": "freelancer",
+      "sourceKey": "40888376",
+      "jobTitle": "Ticket market data analyst, Victory Live / Automatiq / seat data",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Ticket-market-data-analyst-Victory",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Scraping",
+        "scraping"
+      ],
+      "sentAt": 1798544445,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5acd5bb4-e173-44b0-b453-e79f1c92aed3",
       "jobId": 40888354,
@@ -4127,25 +4144,19 @@
       "sentAt": 1798475220,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "0b314e59-2686-43e6-a377-019aee5a953e",
-      "jobId": 670792,
-      "source": "truelancer",
-      "sourceKey": "tl:670792",
-      "jobTitle": "Python AI Developer for Bilingual Biodata Parser",
-      "jobUrl": "https://www.truelancer.com/freelance-project/python-ai-developer-for-bilingual-biodata-parser-670792",
-      "budgetLabel": "₹1,000 INR",
-      "matchedSkills": [
-        "Python",
-        "extract"
-      ],
-      "sentAt": 1798475219,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c791eda8-a270-4cd2-843c-6f49f06d4a2c",
+      "timestamp": 1798544446,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a9d06aa2-8b7a-4e37-89f5-387b22fe8e33",
       "timestamp": 1798544322,
@@ -5131,16 +5142,6 @@
       "timestamp": 1798532700,
       "source": "auto",
       "fetchedCount": 2262,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ecad41e5-28cc-471a-a766-d25c31933123",
-      "timestamp": 1798532560,
-      "source": "auto",
-      "fetchedCount": 2253,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
