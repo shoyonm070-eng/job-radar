@@ -694,7 +694,8 @@
     40888138,
     40888280,
     40888305,
-    40888329
+    40888329,
+    40888356
   ],
   "sentTruelancerIds": [
     655222,
@@ -886,6 +887,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "1dd9b166-8cd1-45f7-ac04-6a164f988104",
+      "jobId": 40888356,
+      "source": "freelancer",
+      "sourceKey": "40888356",
+      "jobTitle": "Excel Data Entry and Cleanup",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Cleanup-40888356",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798543361,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7431690f-936a-4eaf-9dc5-cb9fb06d0998",
       "jobId": 40888329,
@@ -4123,24 +4140,19 @@
       "sentAt": 1798475218,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ed4be6a6-4575-4f94-b706-6977bf1924f7",
-      "jobId": 40884740,
-      "source": "freelancer",
-      "sourceKey": "40884740",
-      "jobTitle": "Plant Disease Detection Streamlit App",
-      "jobUrl": "https://www.freelancer.com/projects/data-augmentation/Plant-Disease-Detection-Streamlit-App",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475217,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "36cbf0af-89d5-4741-ab63-4a1479e806ac",
+      "timestamp": 1798543362,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b331136d-56ac-4e5c-8f05-e2b5dcb9418e",
       "timestamp": 1798543246,
@@ -5129,16 +5141,6 @@
       "matchedCount": 86,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "357eacbd-2966-4f61-a275-1bbc7901fed0",
-      "timestamp": 1798531365,
-      "source": "auto",
-      "fetchedCount": 2268,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
