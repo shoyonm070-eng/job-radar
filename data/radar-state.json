@@ -704,7 +704,8 @@
     40888504,
     40888616,
     40887303,
-    40888704
+    40888704,
+    40888710
   ],
   "sentTruelancerIds": [
     655222,
@@ -899,6 +900,25 @@
     "him:133461908"
   ],
   "deliveryHistory": [
+    {
+      "id": "399d2218-630a-4a44-9899-bc0cd16ce6e8",
+      "jobId": 40888710,
+      "source": "freelancer",
+      "sourceKey": "40888710",
+      "jobTitle": "Python CSV and Excel Merger",
+      "jobUrl": "https://www.freelancer.com/projects/python/Python-CSV-Excel-Merger",
+      "budgetLabel": "$10–$15 USD",
+      "matchedSkills": [
+        "Python",
+        "Data Mining",
+        "Data Entry",
+        "python automation",
+        "manual data"
+      ],
+      "sentAt": 1798563281,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b2d3a88a-2a5d-4a96-a796-cb7af941d9df",
       "jobId": 40888704,
@@ -4156,24 +4176,19 @@
       "sentAt": 1798475233,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e6ec19e0-4846-4241-8daf-82128b93400e",
-      "jobId": 40885536,
-      "source": "freelancer",
-      "sourceKey": "40885536",
-      "jobTitle": "KSA Career Search Support",
-      "jobUrl": "https://www.freelancer.com/projects/career-coaching/KSA-Career-Search-Support",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475232,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "7617609b-8f31-434f-8b10-e95d23e95bcc",
+      "timestamp": 1798563282,
+      "source": "auto",
+      "fetchedCount": 2263,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "0a58ba9d-768e-4962-99e6-e4ceb21131c0",
       "timestamp": 1798563158,
@@ -5162,16 +5177,6 @@
       "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ee52fc0a-e88f-4b47-8508-f7287f1035b7",
-      "timestamp": 1798551296,
-      "source": "auto",
-      "fetchedCount": 2263,
-      "matchedCount": 87,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
