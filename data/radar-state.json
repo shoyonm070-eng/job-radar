@@ -708,7 +708,8 @@
     40888710,
     40888732,
     40888749,
-    40888843
+    40888843,
+    40888899
   ],
   "sentTruelancerIds": [
     655222,
@@ -904,6 +905,22 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "699bbbc9-79f9-4998-9ad0-5e1997a3adca",
+      "jobId": 40888899,
+      "source": "freelancer",
+      "sourceKey": "40888899",
+      "jobTitle": "Google Ads Setup for B2B Leads",
+      "jobUrl": "https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Leads-40888899",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Lead Generation",
+        "b2b leads"
+      ],
+      "sentAt": 1798573973,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "419c600d-b26d-4d73-8e3b-cfbc2565d1ea",
       "jobId": 40888843,
@@ -4177,25 +4194,19 @@
       "sentAt": 1798475239,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f078af14-df37-4793-ab2b-3a890148feb3",
-      "jobId": 40885586,
-      "source": "freelancer",
-      "sourceKey": "40885586",
-      "jobTitle": "Assistant job for my business",
-      "jobUrl": "https://www.freelancer.com/projects/account-management/Assistant-job-for-business",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475238,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "1a3111fe-98b8-4258-8bb0-1b490e45f974",
+      "timestamp": 1798573973,
+      "source": "auto",
+      "fetchedCount": 2244,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "31d2607f-16ab-4b5c-8fa6-0b4d0b766532",
       "timestamp": 1798573848,
@@ -5179,16 +5190,6 @@
     {
       "id": "55a83ba5-fdda-401f-8958-1dbbbdf79ac4",
       "timestamp": 1798562085,
-      "source": "auto",
-      "fetchedCount": 2261,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "48a153e7-cb90-4219-8b1a-cee83a6b0bd7",
-      "timestamp": 1798561963,
       "source": "auto",
       "fetchedCount": 2261,
       "matchedCount": 85,
