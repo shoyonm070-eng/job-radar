@@ -689,7 +689,8 @@
     40888030,
     40888063,
     40888066,
-    40888071
+    40888071,
+    40888126
   ],
   "sentTruelancerIds": [
     655222,
@@ -880,6 +881,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "0311e502-88bf-4646-90cc-7f7b7fff4d2c",
+      "jobId": 40888126,
+      "source": "freelancer",
+      "sourceKey": "40888126",
+      "jobTitle": "Handwritten PDF to Word Transcription",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Word-Transcription-40888126",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "pdf to word"
+      ],
+      "sentAt": 1798530398,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "d164df84-f9f5-4d3d-b32c-ec898ef0d3f2",
       "jobId": 40888071,
@@ -4115,25 +4132,19 @@
       "sentAt": 1798475115,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "b0c8da77-0a45-4f3a-83aa-9f762326718a",
-      "jobId": 40885971,
-      "source": "freelancer",
-      "sourceKey": "40885971",
-      "jobTitle": "Convert PDF Into Editable Word",
-      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Into-Editable-Word",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475114,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "63be5df7-7dca-4009-a486-24f17750a8f2",
+      "timestamp": 1798530399,
+      "source": "auto",
+      "fetchedCount": 2247,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "5f103837-16c8-4773-81fe-1ed1b393df94",
       "timestamp": 1798530297,
@@ -5120,16 +5131,6 @@
       "source": "auto",
       "fetchedCount": 2271,
       "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d2bae130-ae2e-4c5e-82df-a3e03d3ce223",
-      "timestamp": 1798518282,
-      "source": "auto",
-      "fetchedCount": 2270,
-      "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
