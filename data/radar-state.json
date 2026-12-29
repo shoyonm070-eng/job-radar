@@ -693,7 +693,8 @@
     40888126,
     40888138,
     40888280,
-    40888305
+    40888305,
+    40888329
   ],
   "sentTruelancerIds": [
     655222,
@@ -885,6 +886,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "7431690f-936a-4eaf-9dc5-cb9fb06d0998",
+      "jobId": 40888329,
+      "source": "freelancer",
+      "sourceKey": "40888329",
+      "jobTitle": "Transcribe Handwritten PDF to Word",
+      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word-40888329",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "pdf to word"
+      ],
+      "sentAt": 1798541376,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "352226c9-cce9-4733-a424-c4458b0e507f",
       "jobId": 671092,
@@ -4121,25 +4138,19 @@
       "sentAt": 1798475217,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "2293ab6e-add8-4d51-b616-c59a8f1145f1",
-      "jobId": 40886104,
-      "source": "freelancer",
-      "sourceKey": "40886104",
-      "jobTitle": "Commission-Based Legal Subscription Closers",
-      "jobUrl": "https://www.freelancer.com/projects/customer-service/Commission-Based-Legal-Subscription",
-      "budgetLabel": "$5,000–$10,000 CAD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475120,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9ca53595-0123-44ea-a989-68ad8e88aa64",
+      "timestamp": 1798541377,
+      "source": "auto",
+      "fetchedCount": 2258,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b53a6abf-45a3-49d9-a9b1-a7adc180efaf",
       "timestamp": 1798541214,
@@ -5126,16 +5137,6 @@
       "source": "auto",
       "fetchedCount": 2250,
       "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "28e99f83-4e72-499c-9094-b2e8e3be09c5",
-      "timestamp": 1798529202,
-      "source": "auto",
-      "fetchedCount": 2256,
-      "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
