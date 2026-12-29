@@ -691,7 +691,8 @@
     40888066,
     40888071,
     40888126,
-    40888138
+    40888138,
+    40888280
   ],
   "sentTruelancerIds": [
     655222,
@@ -882,6 +883,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "78cb1d12-2620-4f82-85f3-3b68872d7470",
+      "jobId": 40888280,
+      "source": "freelancer",
+      "sourceKey": "40888280",
+      "jobTitle": "Claude Team Automation Setup",
+      "jobUrl": "https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup",
+      "budgetLabel": "£18–£36 GBP/hr",
+      "matchedSkills": [
+        "Automation",
+        "python automation"
+      ],
+      "sentAt": 1798538464,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7632673d-7baa-4bc3-9e02-2386a6f5ec31",
       "jobId": 40888138,
@@ -4117,25 +4134,19 @@
       "sentAt": 1798475118,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "b11adbff-5325-420c-88ff-3fdc030f5cc2",
-      "jobId": 40884829,
-      "source": "freelancer",
-      "sourceKey": "40884829",
-      "jobTitle": "Commission-Only Closer + Referral Partners — $500 Per Closed Client",
-      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Commission-Only-Cold-Caller-Closer",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475116,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "61eb827a-eb9f-4b64-aa81-c2c1abc4dc66",
+      "timestamp": 1798538465,
+      "source": "auto",
+      "fetchedCount": 2201,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "1117f6a5-3eb7-47c3-a288-fc3dceaf1544",
       "timestamp": 1798538320,
@@ -5121,16 +5132,6 @@
       "timestamp": 1798526448,
       "source": "auto",
       "fetchedCount": 2248,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d69abb91-2985-40a6-8151-1f8ac5b0d1ae",
-      "timestamp": 1798526319,
-      "source": "auto",
-      "fetchedCount": 2254,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
