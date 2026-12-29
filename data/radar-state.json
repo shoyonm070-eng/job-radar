@@ -897,9 +897,28 @@
     "jc:172899",
     "him:662050871",
     "him:317486143",
-    "him:133461908"
+    "him:133461908",
+    "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "061975f6-ae99-4e9f-b440-67961a2c9488",
+      "jobId": 132116581,
+      "source": "himalayas",
+      "sourceKey": "him:132116581",
+      "jobTitle": "Senior SDET (Java & Selenium) — Oowlish Technology",
+      "jobUrl": "https://himalayas.app/companies/oowlish-technology/jobs/senior-sdet-java-selenium?utm_source=api",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Selenium",
+        "selenium",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798564251,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "399d2218-630a-4a44-9899-bc0cd16ce6e8",
       "jobId": 40888710,
@@ -4160,25 +4179,19 @@
       "sentAt": 1798475234,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f180ef87-7067-43fb-8b58-8981bbcce131",
-      "jobId": 40885544,
-      "source": "freelancer",
-      "sourceKey": "40885544",
-      "jobTitle": "Cold Callers for Real Estate Leads",
-      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Cold-Callers-for-Real-Estate",
-      "budgetLabel": "₹10,000–₹20,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475233,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "926bfdfa-a448-4d50-b7a4-9053810c00dd",
+      "timestamp": 1798564252,
+      "source": "auto",
+      "fetchedCount": 2267,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "7215f07f-5be5-44ef-aa0c-3afe82aa5a2e",
       "timestamp": 1798564119,
@@ -5164,16 +5177,6 @@
       "timestamp": 1798552362,
       "source": "auto",
       "fetchedCount": 2258,
-      "matchedCount": 87,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ecb3015d-3582-4b79-a611-6fe972ad34d8",
-      "timestamp": 1798552253,
-      "source": "auto",
-      "fetchedCount": 2251,
       "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
