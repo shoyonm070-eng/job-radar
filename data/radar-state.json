@@ -838,7 +838,8 @@
     644580,
     644653,
     644814,
-    644821
+    644821,
+    671092
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -884,6 +885,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "352226c9-cce9-4733-a424-c4458b0e507f",
+      "jobId": 671092,
+      "source": "truelancer",
+      "sourceKey": "tl:671092",
+      "jobTitle": "Data Entry Specialist for Leads and Sales in Excel",
+      "jobUrl": "https://www.truelancer.com/freelance-project/data-entry-specialist-for-leads-and-sales-in-excel-671092",
+      "budgetLabel": "₹2,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798541214,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "81967a12-4e0a-474f-8952-e3dd350e4c2e",
       "jobId": 40888305,
@@ -4120,25 +4137,19 @@
       "sentAt": 1798475120,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "da4539c9-5f20-4445-a276-7753691d6ba4",
-      "jobId": 40886071,
-      "source": "freelancer",
-      "sourceKey": "40886071",
-      "jobTitle": "广东本地包裹验货拍摄助手",
-      "jobUrl": "https://www.freelancer.com/projects/photography/project-40886071",
-      "budgetLabel": "€250–€750 EUR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475119,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b53a6abf-45a3-49d9-a9b1-a7adc180efaf",
+      "timestamp": 1798541214,
+      "source": "auto",
+      "fetchedCount": 2258,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "626c3f7f-d34c-43f2-8dba-63a8c137691b",
       "timestamp": 1798541077,
@@ -5125,16 +5136,6 @@
       "source": "auto",
       "fetchedCount": 2256,
       "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f723790e-8c9a-4865-8062-9cc7a5078a48",
-      "timestamp": 1798529079,
-      "source": "auto",
-      "fetchedCount": 2255,
-      "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
