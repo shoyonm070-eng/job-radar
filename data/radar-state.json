@@ -686,7 +686,8 @@
     40887973,
     40887991,
     40887949,
-    40888030
+    40888030,
+    40888063
   ],
   "sentTruelancerIds": [
     655222,
@@ -877,6 +878,22 @@
     "jc:172899"
   ],
   "deliveryHistory": [
+    {
+      "id": "f224e27d-1591-4d98-b669-d069523a3501",
+      "jobId": 40888063,
+      "source": "freelancer",
+      "sourceKey": "40888063",
+      "jobTitle": "Excel Data Cleaning and Inventory MIS",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Inventory-MIS",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data cleaning"
+      ],
+      "sentAt": 1798527407,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "4260e9cd-f1fe-43c5-924d-8679fc6fc1ae",
       "jobId": 40888030,
@@ -4111,25 +4128,19 @@
       "sentAt": 1798475112,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d6861a47-0ed9-4607-9e04-944b778e72c5",
-      "jobId": 40885941,
-      "source": "freelancer",
-      "sourceKey": "40885941",
-      "jobTitle": "Combine Code Into Complete Workflow",
-      "jobUrl": "https://www.freelancer.com/projects/coding/Combine-Code-Into-Complete-Workflow",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798475111,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "65d86e5c-b291-43f9-ab41-b19cdea5416f",
+      "timestamp": 1798527408,
+      "source": "auto",
+      "fetchedCount": 2242,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d65b4273-f86a-4bfd-8dd6-05c7b8bce68b",
       "timestamp": 1798527296,
@@ -5115,16 +5126,6 @@
       "timestamp": 1798515283,
       "source": "auto",
       "fetchedCount": 2266,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0ff41bc3-540a-442c-bd0d-1052dce4f53c",
-      "timestamp": 1798515159,
-      "source": "auto",
-      "fetchedCount": 2272,
       "matchedCount": 85,
       "newMatchesCount": 0,
       "sentCount": 0,
