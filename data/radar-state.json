@@ -677,7 +677,8 @@
     40887507,
     40887590,
     40887591,
-    40887603
+    40887603,
+    40887690
   ],
   "sentTruelancerIds": [
     655222,
@@ -867,6 +868,25 @@
     "him:30302871"
   ],
   "deliveryHistory": [
+    {
+      "id": "54fc7033-b9db-443c-be2b-9b96a19e2b0a",
+      "jobId": 40887690,
+      "source": "freelancer",
+      "sourceKey": "40887690",
+      "jobTitle": "India Business Data Collection",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/India-Business-Data-Collection",
+      "budgetLabel": "€250–€750 EUR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Entry",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798505678,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "9d6b747a-351e-4b80-bcd7-ca6204c3b925",
       "jobId": 40887603,
@@ -4081,25 +4101,19 @@
       "sentAt": 1798475100,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c4096dfc-97c3-4156-b6cf-1b9d4d46d5e8",
-      "jobId": 40885641,
-      "source": "freelancer",
-      "sourceKey": "40885641",
-      "jobTitle": "Tally Prime Sales & Reconciliation",
-      "jobUrl": "https://www.freelancer.com/projects/bookkeeping/Tally-Prime-Sales-Reconciliation",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475099,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "6e5ad2ae-cc6d-446d-aa37-9939480f5ba6",
+      "timestamp": 1798505679,
+      "source": "auto",
+      "fetchedCount": 2281,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "84a3130b-0b45-482f-89f2-4cd16eff04e4",
       "timestamp": 1798505567,
@@ -5083,16 +5097,6 @@
     {
       "id": "74b5628e-ef77-406d-a0e1-6a87bf840d7e",
       "timestamp": 1798493195,
-      "source": "auto",
-      "fetchedCount": 2275,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1acb2a77-2f7e-422f-8ced-86e0dc233d54",
-      "timestamp": 1798493146,
       "source": "auto",
       "fetchedCount": 2275,
       "matchedCount": 86,
