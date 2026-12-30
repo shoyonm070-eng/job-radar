@@ -735,7 +735,8 @@
     40889758,
     40889779,
     40889783,
-    40889823
+    40889823,
+    40889834
   ],
   "sentTruelancerIds": [
     655222,
@@ -933,6 +934,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "2c71f15f-2277-4e43-a33f-daf4618fe055",
+      "jobId": 40889834,
+      "source": "freelancer",
+      "sourceKey": "40889834",
+      "jobTitle": "Accurate Virtual Assistant for Blog Tasks",
+      "jobUrl": "https://www.freelancer.com/projects/blog-writing/Accurate-Virtual-Assistant-for-Blog",
+      "budgetLabel": "$2–$8 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "online research",
+        "data entry"
+      ],
+      "sentAt": 1798629284,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "219e2d21-5187-4bf4-b137-05de2d6eb67d",
       "jobId": 40889823,
@@ -4232,24 +4250,19 @@
       "sentAt": 1798475435,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "2add79d8-0dda-4541-8162-6df4ec0d2250",
-      "jobId": 40884588,
-      "source": "freelancer",
-      "sourceKey": "40884588",
-      "jobTitle": "Develop an Electromechanical Product",
-      "jobUrl": "https://www.freelancer.com/projects/mechanical-engineering/Develop-Electromechanical-Product",
-      "budgetLabel": "₹37,500–₹75,000 INR",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475434,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "593d3804-83d2-4ec4-bf18-f7875cbcb81b",
+      "timestamp": 1798629284,
+      "source": "auto",
+      "fetchedCount": 2223,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "9f899fec-08a8-419c-9235-05cfba67af89",
       "timestamp": 1798629160,
@@ -5235,16 +5248,6 @@
       "timestamp": 1798617673,
       "source": "auto",
       "fetchedCount": 2178,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b4edf065-7973-426b-b88d-ebe66d5f7fea",
-      "timestamp": 1798617520,
-      "source": "auto",
-      "fetchedCount": 2219,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
