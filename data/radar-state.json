@@ -721,7 +721,8 @@
     40889461,
     40889475,
     40889490,
-    40889551
+    40889551,
+    40889612
   ],
   "sentTruelancerIds": [
     655222,
@@ -919,6 +920,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "0462cb4c-e4df-4c50-9c01-1b92dee01bc7",
+      "jobId": 40889612,
+      "source": "freelancer",
+      "sourceKey": "40889612",
+      "jobTitle": "Data Entry Into Excel Within 3 Days",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Data-Entry-Into-Excel-Within",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798619079,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "eeb3d658-e1cd-4bcb-adc6-514bf247a184",
       "jobId": 40889551,
@@ -4207,25 +4224,19 @@
       "sentAt": 1798475346,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ddf878b5-1d8e-4829-8fdd-4d6ad7311027",
-      "jobId": 40885069,
-      "source": "freelancer",
-      "sourceKey": "40885069",
-      "jobTitle": "Hiring International Commission-Based Sales Agents for Export Business",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Find-European-Buyers-for-Agri",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475345,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b62c7107-b006-4a23-8df3-75b3f426fa67",
+      "timestamp": 1798619080,
+      "source": "auto",
+      "fetchedCount": 2211,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "4fe251d3-a869-4aaa-9e3a-a9f9eaa22688",
       "timestamp": 1798618957,
@@ -5211,16 +5222,6 @@
       "timestamp": 1798607321,
       "source": "auto",
       "fetchedCount": 2251,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "24a3b8af-4e8c-4192-9e57-d7051b81a58d",
-      "timestamp": 1798607200,
-      "source": "auto",
-      "fetchedCount": 2250,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
