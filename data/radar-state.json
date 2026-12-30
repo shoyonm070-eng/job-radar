@@ -944,9 +944,28 @@
     "him:132116581",
     "him:330243077",
     "fdw:197362274",
-    "fdw:838547372"
+    "fdw:838547372",
+    "him:49468227"
   ],
   "deliveryHistory": [
+    {
+      "id": "718d51de-afe2-41cb-9d9b-7555e6d84eb8",
+      "jobId": 49468227,
+      "source": "himalayas",
+      "sourceKey": "him:49468227",
+      "jobTitle": "Senior Data Acquisition Engineer — Web Scraping & Automation — Wisepath Group",
+      "jobUrl": "https://himalayas.app/companies/wisepath-group/jobs/senior-data-acquisition-engineer-web-scraping-automation?utm_source=api",
+      "budgetLabel": "USD 125,000–145,000/annual",
+      "matchedSkills": [
+        "Web Scraping",
+        "Automation",
+        "web scraping",
+        "scraping"
+      ],
+      "sentAt": 1798657849,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f32d5c80-e656-4d10-aec8-11b1ffadad2c",
       "jobId": 40890176,
@@ -4256,25 +4275,19 @@
       "sentAt": 1798475602,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4a074915-3993-4afc-9ac6-8e5915805720",
-      "jobId": 40883880,
-      "source": "freelancer",
-      "sourceKey": "40883880",
-      "jobTitle": "Convert Scanned PDF to Word",
-      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Convert-Scanned-PDF-Word-40883880",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475600,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f19de8a9-f8f7-4dc0-a749-24ddfceb93e8",
+      "timestamp": 1798657850,
+      "source": "auto",
+      "fetchedCount": 2228,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "de7114b7-176f-428d-99af-12fe0121a6a9",
       "timestamp": 1798657725,
@@ -5260,16 +5273,6 @@
       "timestamp": 1798646199,
       "source": "auto",
       "fetchedCount": 2240,
-      "matchedCount": 82,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "5cac5598-2265-4c61-a12f-a0fe07530985",
-      "timestamp": 1798646077,
-      "source": "auto",
-      "fetchedCount": 2241,
       "matchedCount": 82,
       "newMatchesCount": 0,
       "sentCount": 0,
