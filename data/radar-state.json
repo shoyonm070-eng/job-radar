@@ -727,7 +727,9 @@
     40889647,
     40889651,
     40889661,
-    40889663
+    40889663,
+    36836983,
+    36837003
   ],
   "sentTruelancerIds": [
     655222,
@@ -925,6 +927,43 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "08e6dacf-0cb9-481b-b568-d1dd212a0f1d",
+      "jobId": 36837003,
+      "source": "freelancer",
+      "sourceKey": "36837003",
+      "jobTitle": "Data Entry & Email Collecting",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/Data-Entry-Email-Collecting",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Mining",
+        "Data Entry",
+        "data mining",
+        "email collection",
+        "data entry",
+        "data scraping"
+      ],
+      "sentAt": 1798621270,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ef585cb8-57dd-42a8-9200-f7a321074a7f",
+      "jobId": 36836983,
+      "source": "freelancer",
+      "sourceKey": "36836983",
+      "jobTitle": "Data Entry -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/excel/Data-Entry-36836983",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798621268,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c1fd4908-cd38-4085-ae44-bf13d98c000f",
       "jobId": 40889663,
@@ -4197,41 +4236,19 @@
       "sentAt": 1798475427,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "04a74bab-c3de-4b5d-bf1e-ad7f90578448",
-      "jobId": 40884496,
-      "source": "freelancer",
-      "sourceKey": "40884496",
-      "jobTitle": "Secure Paid Venue Promotion Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Secure-Paid-Venue-Promotion-Leads",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475426,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "2fc644cf-a578-470d-9912-dedaf56c4ef3",
-      "jobId": 40885288,
-      "source": "freelancer",
-      "sourceKey": "40885288",
-      "jobTitle": "Add Multi-Day Tours to Viator",
-      "jobUrl": "https://www.freelancer.com/projects/content-management-system/Add-Multi-Day-Tours-Viator",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475352,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4dbbd6a4-1aa1-4fe5-af3f-776d362ec011",
+      "timestamp": 1798621270,
+      "source": "auto",
+      "fetchedCount": 2197,
+      "matchedCount": 85,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "bb8664b6-40e3-478d-b8ab-c33d7510b781",
       "timestamp": 1798621125,
@@ -5217,16 +5234,6 @@
       "timestamp": 1798609473,
       "source": "auto",
       "fetchedCount": 2247,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c23c6b1c-ed40-4920-934b-d1ec46c511a2",
-      "timestamp": 1798609375,
-      "source": "auto",
-      "fetchedCount": 2235,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
