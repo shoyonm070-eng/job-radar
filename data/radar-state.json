@@ -717,7 +717,8 @@
     40889242,
     40889237,
     40889389,
-    40889390
+    40889390,
+    40889461
   ],
   "sentTruelancerIds": [
     655222,
@@ -915,6 +916,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "a8adfcfa-ac43-44a3-81f2-296b1d134f95",
+      "jobId": 40889461,
+      "source": "freelancer",
+      "sourceKey": "40889461",
+      "jobTitle": "Convert PDF Data to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Convert-PDF-Data-Excel-40889461",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "to excel",
+        "data entry"
+      ],
+      "sentAt": 1798613200,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "71b6c4a0-e8cd-4414-aa0f-81e01a7554fe",
       "jobId": 40889390,
@@ -4200,25 +4219,19 @@
       "sentAt": 1798475341,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5ddb73c8-3712-4503-8fd5-d7436c62b25d",
-      "jobId": 40885163,
-      "source": "freelancer",
-      "sourceKey": "40885163",
-      "jobTitle": "US Medical Billing Sales Partner - Commission Only",
-      "jobUrl": "https://www.freelancer.com/projects/healthcare-sales/Medical-Billing-Sales-Partner-Commission",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475340,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f45d3ef6-a897-40e5-b768-8923d2a626b5",
+      "timestamp": 1798613201,
+      "source": "auto",
+      "fetchedCount": 2230,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a96643c8-1888-4f21-984d-dffb607b543b",
       "timestamp": 1798613080,
@@ -5204,16 +5217,6 @@
       "timestamp": 1798601455,
       "source": "auto",
       "fetchedCount": 2252,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "2c3dba64-6228-4046-86a5-31eb429cef30",
-      "timestamp": 1798601335,
-      "source": "auto",
-      "fetchedCount": 2260,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
