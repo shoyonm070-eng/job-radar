@@ -724,7 +724,8 @@
     40889551,
     40889612,
     40889618,
-    40889647
+    40889647,
+    40889651
   ],
   "sentTruelancerIds": [
     655222,
@@ -922,6 +923,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "d4c3ed4f-b2f7-499b-a79b-b323f3e5b7a7",
+      "jobId": 40889651,
+      "source": "freelancer",
+      "sourceKey": "40889651",
+      "jobTitle": "JioMart Excel CSV Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/JioMart-Excel-CSV-Data-Entry",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798620286,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "44b8d9f9-7421-406f-9147-23d769ad6779",
       "jobId": 40889647,
@@ -4210,25 +4227,19 @@
       "sentAt": 1798475349,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "3f5e37f3-2ded-4185-8a83-37ee924397d6",
-      "jobId": 40885247,
-      "source": "freelancer",
-      "sourceKey": "40885247",
-      "jobTitle": "Sales Partner | US, UK, EU, Australia, Middle East | 10% Commission",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Sales-Partner-Australia-Middle-East",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475348,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "5c948a4f-651f-48d6-adbf-703de455b4a1",
+      "timestamp": 1798620287,
+      "source": "auto",
+      "fetchedCount": 2210,
+      "matchedCount": 82,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c23f366c-8891-4c47-908b-60d8dfebd29f",
       "timestamp": 1798620168,
@@ -5215,16 +5226,6 @@
       "source": "auto",
       "fetchedCount": 2254,
       "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0d6ba58b-9a36-481f-aefd-046c549d1f83",
-      "timestamp": 1798608414,
-      "source": "auto",
-      "fetchedCount": 2117,
-      "matchedCount": 73,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
