@@ -726,7 +726,8 @@
     40889618,
     40889647,
     40889651,
-    40889661
+    40889661,
+    40889663
   ],
   "sentTruelancerIds": [
     655222,
@@ -924,6 +925,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "c1fd4908-cd38-4085-ae44-bf13d98c000f",
+      "jobId": 40889663,
+      "source": "freelancer",
+      "sourceKey": "40889663",
+      "jobTitle": "PDF Data Entry Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40889663",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798621124,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "826055c6-6625-4068-946b-83ec2da7b6ec",
       "jobId": 40889661,
@@ -4212,25 +4229,19 @@
       "sentAt": 1798475352,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "03228cd6-18c0-4e8f-98dc-cef558082fa1",
-      "jobId": 40885254,
-      "source": "freelancer",
-      "sourceKey": "40885254",
-      "jobTitle": "Workflow Productivity Assistant / Deep Work / Virtual Assistance",
-      "jobUrl": "https://www.freelancer.com/projects/ai-workflow-automation/Workflow-Productivity-Assistant-Deep",
-      "budgetLabel": "₹400–₹750 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475351,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bb8664b6-40e3-478d-b8ab-c33d7510b781",
+      "timestamp": 1798621125,
+      "source": "auto",
+      "fetchedCount": 2218,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "213430cf-27aa-4371-889b-65528ee08421",
       "timestamp": 1798621003,
@@ -5216,16 +5227,6 @@
       "timestamp": 1798609375,
       "source": "auto",
       "fetchedCount": 2235,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0e9970fb-a68c-41fd-81b1-762fb0a8bed9",
-      "timestamp": 1798609254,
-      "source": "auto",
-      "fetchedCount": 2247,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
