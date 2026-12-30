@@ -718,7 +718,8 @@
     40889237,
     40889389,
     40889390,
-    40889461
+    40889461,
+    40889475
   ],
   "sentTruelancerIds": [
     655222,
@@ -916,6 +917,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "9085906d-8cd0-4e5d-8bc3-d98d501b1f7d",
+      "jobId": 40889475,
+      "source": "freelancer",
+      "sourceKey": "40889475",
+      "jobTitle": "Accurate Invoice Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-Invoice-Data-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798613805,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "a8adfcfa-ac43-44a3-81f2-296b1d134f95",
       "jobId": 40889461,
@@ -4203,25 +4220,19 @@
       "sentAt": 1798475342,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "1a4793eb-fdf3-42bb-a774-93c3df9a7a21",
-      "jobId": 40885195,
-      "source": "freelancer",
-      "sourceKey": "40885195",
-      "jobTitle": "Tamil Digital Marketer for MapVu Growth",
-      "jobUrl": "https://www.freelancer.com/projects/digital-marketing/Tamil-Digital-Marketer-for-MapVu",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475341,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d94586ab-93e5-4582-98b7-38d4c237a9dd",
+      "timestamp": 1798613806,
+      "source": "auto",
+      "fetchedCount": 2236,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a887df6c-71ee-4dfb-9035-a917f6ac1753",
       "timestamp": 1798613679,
@@ -5207,16 +5218,6 @@
       "timestamp": 1798602062,
       "source": "auto",
       "fetchedCount": 2262,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b4ccfce6-3810-4a43-9380-be786a93bdf6",
-      "timestamp": 1798601916,
-      "source": "auto",
-      "fetchedCount": 2254,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
