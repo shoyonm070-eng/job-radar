@@ -720,7 +720,8 @@
     40889390,
     40889461,
     40889475,
-    40889490
+    40889490,
+    40889551
   ],
   "sentTruelancerIds": [
     655222,
@@ -918,6 +919,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "eeb3d658-e1cd-4bcb-adc6-514bf247a184",
+      "jobId": 40889551,
+      "source": "freelancer",
+      "sourceKey": "40889551",
+      "jobTitle": "Jio Mart Product Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry-40889551",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798616939,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "1d21bcd4-8507-4fb3-8bff-88d6553b79be",
       "jobId": 40889490,
@@ -4206,27 +4223,19 @@
       "sentAt": 1798475345,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "52addf80-cfd2-4eb2-8ef5-0b145474b148",
-      "jobId": 40885210,
-      "source": "freelancer",
-      "sourceKey": "40885210",
-      "jobTitle": "Philippines Factory Contact Research",
-      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Philippines-Factory-Contact-Research",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798475344,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ee2ce4b8-67e3-451e-b153-46320de6ec8f",
+      "timestamp": 1798616940,
+      "source": "auto",
+      "fetchedCount": 2222,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "bdfa05b2-58be-428c-8209-1628e33ebbb0",
       "timestamp": 1798616798,
@@ -5212,16 +5221,6 @@
       "timestamp": 1798605159,
       "source": "auto",
       "fetchedCount": 2250,
-      "matchedCount": 82,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "de512557-9f7c-40a3-ab46-d817d623cc64",
-      "timestamp": 1798605064,
-      "source": "auto",
-      "fetchedCount": 2258,
       "matchedCount": 82,
       "newMatchesCount": 0,
       "sentCount": 0,
