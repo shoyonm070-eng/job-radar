@@ -715,7 +715,8 @@
     40889194,
     40889236,
     40889242,
-    40889237
+    40889237,
+    40889389
   ],
   "sentTruelancerIds": [
     655222,
@@ -913,6 +914,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "18f8e56f-f95c-4810-abd2-46c255c92459",
+      "jobId": 40889389,
+      "source": "freelancer",
+      "sourceKey": "40889389",
+      "jobTitle": "Automate PDF Freight Invoice Extraction",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-PDF-Freight-Invoice-Extraction",
+      "budgetLabel": "$8–$15 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Automation",
+        "data entry",
+        "extract"
+      ],
+      "sentAt": 1798609862,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c6509552-525f-48bc-b707-4da376b682dc",
       "jobId": 197362274,
@@ -4197,25 +4216,19 @@
       "sentAt": 1798475339,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "7ba5bb5e-7a2e-49b7-8b8b-69d5e1117c62",
-      "jobId": 40885140,
-      "source": "freelancer",
-      "sourceKey": "40885140",
-      "jobTitle": "Excel आणि ऑनलाइन डेटा एंट्री",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-40885140",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475338,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "104de40d-01a5-4626-a9de-5b7eb0772012",
+      "timestamp": 1798609862,
+      "source": "auto",
+      "fetchedCount": 2255,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c66d474f-47b1-4208-af8b-c2a27fe6ca12",
       "timestamp": 1798609719,
@@ -5199,16 +5212,6 @@
     {
       "id": "f8040166-b7de-4508-9911-da21971fc719",
       "timestamp": 1798598077,
-      "source": "auto",
-      "fetchedCount": 2253,
-      "matchedCount": 82,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "97e97b0a-288c-4bff-a4e0-5aa6920eb015",
-      "timestamp": 1798597944,
       "source": "auto",
       "fetchedCount": 2253,
       "matchedCount": 82,
