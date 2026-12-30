@@ -909,9 +909,25 @@
     "him:317486143",
     "him:133461908",
     "him:132116581",
-    "him:330243077"
+    "him:330243077",
+    "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "c6509552-525f-48bc-b707-4da376b682dc",
+      "jobId": 197362274,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:197362274",
+      "jobTitle": "Team Lead Data Architecture IT — Sprinkenhof",
+      "jobUrl": "https://4dayweek.io/job/team-lead-data-architecture-it-at-sprinkenhof-158acb90",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "lead data"
+      ],
+      "sentAt": 1798604683,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "361a97ec-afe6-4419-b8e0-a50b89d63c74",
       "jobId": 330243077,
@@ -4197,25 +4213,19 @@
       "sentAt": 1798475338,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9008b6a9-dd80-4d2f-a74e-834376495af3",
-      "jobId": 40885137,
-      "source": "freelancer",
-      "sourceKey": "40885137",
-      "jobTitle": "Organize and Rename PDF Documents",
-      "jobUrl": "https://www.freelancer.com/projects/project-management/Organize-Rename-PDF-Documents-40885137",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475337,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "cff88a5f-3aa7-40e8-b544-a2be529e79a6",
+      "timestamp": 1798604683,
+      "source": "auto",
+      "fetchedCount": 2248,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3070f95d-6466-4887-8a11-f120770a9119",
       "timestamp": 1798604559,
@@ -5201,16 +5211,6 @@
       "timestamp": 1798592925,
       "source": "auto",
       "fetchedCount": 2246,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b3a094ff-8779-4c65-9a3e-67323354d0f1",
-      "timestamp": 1798592803,
-      "source": "auto",
-      "fetchedCount": 2258,
       "matchedCount": 83,
       "newMatchesCount": 0,
       "sentCount": 0,
