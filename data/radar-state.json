@@ -743,7 +743,8 @@
     40889997,
     40890021,
     40890075,
-    40890104
+    40890104,
+    40890108
   ],
   "sentTruelancerIds": [
     655222,
@@ -941,6 +942,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "c0f15ae2-bc20-4fe1-8d3c-a2f258267f8a",
+      "jobId": 40890108,
+      "source": "freelancer",
+      "sourceKey": "40890108",
+      "jobTitle": "Nightly Facebook Group Scraping Utility",
+      "jobUrl": "https://www.freelancer.com/projects/api/Nightly-Facebook-Group-Scraping-Utility",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Automation",
+        "scraping"
+      ],
+      "sentAt": 1798642867,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "311f1b01-9ce0-4716-9234-c7ab6a39aa9d",
       "jobId": 40890104,
@@ -4243,25 +4262,19 @@
       "sentAt": 1798475445,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a4a37828-6fa2-4689-a2e9-927b9944151c",
-      "jobId": 40884886,
-      "source": "freelancer",
-      "sourceKey": "40884886",
-      "jobTitle": "Website Screenshot Taker",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Website-Screenshot-Taker-40884886",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475443,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "72e94e68-eb5e-4fc9-9e16-2cfdbc1d2b6e",
+      "timestamp": 1798642868,
+      "source": "auto",
+      "fetchedCount": 2199,
+      "matchedCount": 82,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "479b69fb-6d60-4eab-b8e2-44aecf1bc158",
       "timestamp": 1798642722,
@@ -5245,16 +5258,6 @@
     {
       "id": "3d3b1462-c8e9-4141-b15f-78b2731f561c",
       "timestamp": 1798631322,
-      "source": "auto",
-      "fetchedCount": 2226,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "18622105-713f-409c-b8ed-a48d91188ca9",
-      "timestamp": 1798631202,
       "source": "auto",
       "fetchedCount": 2226,
       "matchedCount": 86,
