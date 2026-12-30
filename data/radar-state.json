@@ -716,7 +716,8 @@
     40889236,
     40889242,
     40889237,
-    40889389
+    40889389,
+    40889390
   ],
   "sentTruelancerIds": [
     655222,
@@ -914,6 +915,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "71b6c4a0-e8cd-4414-aa0f-81e01a7554fe",
+      "jobId": 40889390,
+      "source": "freelancer",
+      "sourceKey": "40889390",
+      "jobTitle": "Convert PDF Tables to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Convert-PDF-Tables-Excel-40889390",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798610691,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "18f8e56f-f95c-4810-abd2-46c255c92459",
       "jobId": 40889389,
@@ -4198,27 +4216,19 @@
       "sentAt": 1798475340,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "8281557f-3e64-437f-bff7-9793e7f790ed",
-      "jobId": 40885151,
-      "source": "freelancer",
-      "sourceKey": "40885151",
-      "jobTitle": "Philippines Factory Cold Calling",
-      "jobUrl": "https://www.freelancer.com/projects/cold-calling/Philippines-Factory-Cold-Calling",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798475339,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "135c5e0f-f2b6-4158-93db-dadba437db1c",
+      "timestamp": 1798610691,
+      "source": "auto",
+      "fetchedCount": 2254,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d5763ebe-e367-45ce-8414-f806b0829070",
       "timestamp": 1798610558,
@@ -5207,16 +5217,6 @@
       "matchedCount": 81,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "36c1d90d-c7b7-4c4f-b96c-32ec618280ce",
-      "timestamp": 1798598805,
-      "source": "auto",
-      "fetchedCount": 2253,
-      "matchedCount": 81,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
