@@ -736,7 +736,8 @@
     40889779,
     40889783,
     40889823,
-    40889834
+    40889834,
+    40889855
   ],
   "sentTruelancerIds": [
     655222,
@@ -934,6 +935,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "579a1ce5-076a-4d56-b3be-a54ef26a6cec",
+      "jobId": 40889855,
+      "source": "freelancer",
+      "sourceKey": "40889855",
+      "jobTitle": "Miscarriage Genetic Testing Meta-Analysis",
+      "jobUrl": "https://www.freelancer.com/projects/academic-writing/Miscarriage-Genetic-Testing-Meta",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data extraction"
+      ],
+      "sentAt": 1798630360,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "2c71f15f-2277-4e43-a33f-daf4618fe055",
       "jobId": 40889834,
@@ -4234,25 +4251,19 @@
       "sentAt": 1798475436,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "31fc90eb-ef79-49b9-8f04-336ba1474b7d",
-      "jobId": 40884656,
-      "source": "freelancer",
-      "sourceKey": "40884656",
-      "jobTitle": "Outbound Calling for Dental CAD Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Outbound-Calling-for-Dental-CAD",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475435,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "05e7a99c-3874-4ce1-bdc1-6c5c4bf85fd8",
+      "timestamp": 1798630360,
+      "source": "auto",
+      "fetchedCount": 2227,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "19a02a96-90ea-4276-84b3-a60783cd4f6a",
       "timestamp": 1798630252,
@@ -5238,16 +5249,6 @@
       "timestamp": 1798618721,
       "source": "auto",
       "fetchedCount": 2214,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1b7510ec-df1b-4d30-84e8-818105bdd2be",
-      "timestamp": 1798618588,
-      "source": "auto",
-      "fetchedCount": 2213,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
