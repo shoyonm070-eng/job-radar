@@ -730,7 +730,8 @@
     40889663,
     36836983,
     36837003,
-    40889734
+    40889734,
+    40889739
   ],
   "sentTruelancerIds": [
     655222,
@@ -928,6 +929,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "008c89c9-5da9-4932-8af2-eb6acd3bc5d6",
+      "jobId": 40889739,
+      "source": "freelancer",
+      "sourceKey": "40889739",
+      "jobTitle": "AI-Powered Bulk Email Campaign -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/marketing/Powered-Bulk-Email-Campaign",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "email list",
+        "data scraping"
+      ],
+      "sentAt": 1798624319,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b08a82f8-6fb8-40fc-9669-34a86c43a44c",
       "jobId": 40889734,
@@ -4222,25 +4240,19 @@
       "sentAt": 1798475429,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e7a1e26a-33f8-480a-a43c-f70251ecbd99",
-      "jobId": 40884245,
-      "source": "freelancer",
-      "sourceKey": "40884245",
-      "jobTitle": "Convert Handwritten Notes to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884245",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475428,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e2e99e8a-b719-446d-94a5-66d0b3aab031",
+      "timestamp": 1798624320,
+      "source": "auto",
+      "fetchedCount": 2212,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b204831c-9205-4b21-82b7-50d42c938595",
       "timestamp": 1798624246,
@@ -5224,16 +5236,6 @@
     {
       "id": "0a47dcb7-b18f-45f6-8999-3d3a99fab6a5",
       "timestamp": 1798612600,
-      "source": "auto",
-      "fetchedCount": 2231,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7d6209d2-9f8d-4657-8071-1bf20d27f511",
-      "timestamp": 1798612481,
       "source": "auto",
       "fetchedCount": 2231,
       "matchedCount": 78,
