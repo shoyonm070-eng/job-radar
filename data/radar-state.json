@@ -740,7 +740,8 @@
     40889855,
     40889893,
     40889929,
-    40889997
+    40889997,
+    40890021
   ],
   "sentTruelancerIds": [
     655222,
@@ -938,6 +939,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "10c79b86-c5a3-4d2e-b59d-103ac186dc80",
+      "jobId": 40890021,
+      "source": "freelancer",
+      "sourceKey": "40890021",
+      "jobTitle": "Ongoing Business Operations Support",
+      "jobUrl": "https://www.freelancer.com/projects/business-writing/Ongoing-Business-Operations-Support",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798639854,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "038eadcd-2103-4c32-bc9f-2256071e7ff7",
       "jobId": 40889997,
@@ -4242,25 +4259,19 @@
       "sentAt": 1798475441,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "96cba5b9-62b1-489e-ba4f-1240a9459653",
-      "jobId": 40884751,
-      "source": "freelancer",
-      "sourceKey": "40884751",
-      "jobTitle": "Professional Client Communication Assistant",
-      "jobUrl": "https://www.freelancer.com/projects/email-handling/Professional-Client-Communication",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475440,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0618d073-9be7-4fc7-8b43-1587601104ff",
+      "timestamp": 1798639855,
+      "source": "auto",
+      "fetchedCount": 2242,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "cb5c2bdc-c1ed-49b5-911d-5cb35840b92e",
       "timestamp": 1798639731,
@@ -5246,16 +5257,6 @@
       "timestamp": 1798628201,
       "source": "auto",
       "fetchedCount": 2213,
-      "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1a4a34d8-1951-46bf-9ea5-e2b451f3e1aa",
-      "timestamp": 1798628075,
-      "source": "auto",
-      "fetchedCount": 2214,
       "matchedCount": 84,
       "newMatchesCount": 0,
       "sentCount": 0,
