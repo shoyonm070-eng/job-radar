@@ -732,7 +732,8 @@
     36837003,
     40889734,
     40889739,
-    40889758
+    40889758,
+    40889779
   ],
   "sentTruelancerIds": [
     655222,
@@ -930,6 +931,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "ae9bebca-f411-4ada-95d1-edce0ef05462",
+      "jobId": 40889779,
+      "source": "freelancer",
+      "sourceKey": "40889779",
+      "jobTitle": "Text Entry into Google Sheets -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/data-processing/Text-Entry-into-Google-Sheets-40889779",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into google sheets"
+      ],
+      "sentAt": 1798626417,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "735f07c9-2c69-471e-b93e-06f5824136ed",
       "jobId": 40889758,
@@ -4226,25 +4244,19 @@
       "sentAt": 1798475432,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d0c45730-2e04-4a67-8ce6-4b914420be85",
-      "jobId": 40884560,
-      "source": "freelancer",
-      "sourceKey": "40884560",
-      "jobTitle": "Tentage & Decoration Portfolio Presentation",
-      "jobUrl": "https://www.freelancer.com/projects/content-creation/Tentage-Decoration-Portfolio",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475430,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ed6cf101-7cc7-454d-8218-2497968b8d09",
+      "timestamp": 1798626418,
+      "source": "auto",
+      "fetchedCount": 2234,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "230a3a2b-7bc5-4a0f-bbce-ed6ff55845f2",
       "timestamp": 1798626286,
@@ -5230,16 +5242,6 @@
       "timestamp": 1798614777,
       "source": "auto",
       "fetchedCount": 2206,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "e1783b0e-27ff-4db7-9b56-41da19667da6",
-      "timestamp": 1798614647,
-      "source": "auto",
-      "fetchedCount": 2219,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
