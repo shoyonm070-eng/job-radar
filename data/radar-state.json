@@ -714,7 +714,8 @@
     40889010,
     40889194,
     40889236,
-    40889242
+    40889242,
+    40889237
   ],
   "sentTruelancerIds": [
     655222,
@@ -910,6 +911,24 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "35024bc6-6114-457a-9b62-c6240cfa6aa4",
+      "jobId": 40889237,
+      "source": "freelancer",
+      "sourceKey": "40889237",
+      "jobTitle": "Automate Freight Invoice Processing",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-Freight-Invoice-Processing",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Automation",
+        "spreadsheet entry",
+        "data entry"
+      ],
+      "sentAt": 1798603364,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "3a1ec5fe-60e9-4df7-bdb9-0bd006c091a5",
       "jobId": 40889242,
@@ -4192,25 +4211,19 @@
       "sentAt": 1798475336,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9c47ca2d-81b8-472f-a29b-060e18cb23df",
-      "jobId": 40885103,
-      "source": "freelancer",
-      "sourceKey": "40885103",
-      "jobTitle": "Commission Sales for Maths App",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Sales-for-Maths-App",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475335,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "a04b2e1e-753a-46b6-88e2-4b0b65a0929e",
+      "timestamp": 1798603364,
+      "source": "auto",
+      "fetchedCount": 2249,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "78f9e52c-a495-4060-b551-9e3543044ff7",
       "timestamp": 1798603267,
@@ -5194,16 +5207,6 @@
     {
       "id": "72556dec-51f3-43ee-b5a9-f21388f1850e",
       "timestamp": 1798591599,
-      "source": "auto",
-      "fetchedCount": 2258,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "fa741359-36f8-4428-b662-e7818e933b12",
-      "timestamp": 1798591482,
       "source": "auto",
       "fetchedCount": 2258,
       "matchedCount": 83,
