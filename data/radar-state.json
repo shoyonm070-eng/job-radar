@@ -742,7 +742,8 @@
     40889929,
     40889997,
     40890021,
-    40890075
+    40890075,
+    40890104
   ],
   "sentTruelancerIds": [
     655222,
@@ -940,6 +941,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "311f1b01-9ce0-4716-9234-c7ab6a39aa9d",
+      "jobId": 40890104,
+      "source": "freelancer",
+      "sourceKey": "40890104",
+      "jobTitle": "AI Document Processing Model",
+      "jobUrl": "https://www.freelancer.com/projects/ai-model-development/Document-Processing-Model",
+      "budgetLabel": "$30–$250 SGD",
+      "matchedSkills": [
+        "Data Extraction",
+        "extract"
+      ],
+      "sentAt": 1798642721,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e4f387f3-2193-4dfe-afd9-86785e823402",
       "jobId": 40890075,
@@ -4242,27 +4259,19 @@
       "sentAt": 1798475443,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "3006ac70-fcee-45e2-9294-2fa566dca3e7",
-      "jobId": 40884825,
-      "source": "freelancer",
-      "sourceKey": "40884825",
-      "jobTitle": "Verify Small Business Sales Leads",
-      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Verify-Small-Business-Sales-Leads",
-      "budgetLabel": "£20–£250 GBP",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798475442,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "479b69fb-6d60-4eab-b8e2-44aecf1bc158",
+      "timestamp": 1798642722,
+      "source": "auto",
+      "fetchedCount": 2241,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "e5fc78e8-42c9-4f7d-a0e7-e849e07a11a3",
       "timestamp": 1798642597,
@@ -5248,16 +5257,6 @@
       "timestamp": 1798631202,
       "source": "auto",
       "fetchedCount": 2226,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c511d714-9606-41b5-aecb-65afdf583fcd",
-      "timestamp": 1798631076,
-      "source": "auto",
-      "fetchedCount": 2225,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
