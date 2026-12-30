@@ -747,7 +747,8 @@
     40890108,
     40889201,
     40890231,
-    40890176
+    40890176,
+    40890571
   ],
   "sentTruelancerIds": [
     655222,
@@ -949,6 +950,23 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "94b927d3-e99d-42a6-a1e0-83fa6ece36e0",
+      "jobId": 40890571,
+      "source": "freelancer",
+      "sourceKey": "40890571",
+      "jobTitle": "VialBench Research Community Outreach — New Year follow-up",
+      "jobUrl": "https://www.freelancer.com/projects/community-management/VialBench-Research-Community-Outreach",
+      "budgetLabel": "$44–$45 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "copy paste",
+        "data entry"
+      ],
+      "sentAt": 1798674160,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f1a7a186-54ab-447a-b3ce-7537df17beeb",
       "jobId": 93159953,
@@ -4261,24 +4279,19 @@
       "sentAt": 1798475604,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "98ae7d0b-8b5e-4342-8f7a-05153b8322b6",
-      "jobId": 40883982,
-      "source": "freelancer",
-      "sourceKey": "40883982",
-      "jobTitle": "Motorized MK7 Iron Man Suit",
-      "jobUrl": "https://www.freelancer.com/projects/robotics/Motorized-Iron-Man-Suit",
-      "budgetLabel": "$10–$100,000 USD",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475603,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "da502756-fb00-4d56-9064-65f81b9f3422",
+      "timestamp": 1798674161,
+      "source": "auto",
+      "fetchedCount": 2226,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "4e751826-8c33-4d14-8762-c34c0f5b1b18",
       "timestamp": 1798674047,
@@ -5264,16 +5277,6 @@
       "timestamp": 1798662654,
       "source": "auto",
       "fetchedCount": 2232,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "08f10d66-e95c-4500-af8a-1ec63afa09bc",
-      "timestamp": 1798662536,
-      "source": "auto",
-      "fetchedCount": 2123,
       "matchedCount": 83,
       "newMatchesCount": 0,
       "sentCount": 0,
