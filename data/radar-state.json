@@ -739,7 +739,8 @@
     40889834,
     40889855,
     40889893,
-    40889929
+    40889929,
+    40889997
   ],
   "sentTruelancerIds": [
     655222,
@@ -937,6 +938,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "038eadcd-2103-4c32-bc9f-2256071e7ff7",
+      "jobId": 40889997,
+      "source": "freelancer",
+      "sourceKey": "40889997",
+      "jobTitle": "Instagram Automation Bot & Dashboard",
+      "jobUrl": "https://www.freelancer.com/projects/bot-development/Instagram-Automation-Bot-Dashboard",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Python",
+        "Automation",
+        "automation bot",
+        "python automation"
+      ],
+      "sentAt": 1798637511,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "07a9a668-f0ea-4413-862f-90f3ee045851",
       "jobId": 40889929,
@@ -4239,25 +4258,19 @@
       "sentAt": 1798475440,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9d2af190-cf16-497b-b2e5-fda3b1115086",
-      "jobId": 40884729,
-      "source": "freelancer",
-      "sourceKey": "40884729",
-      "jobTitle": "Book Astrology Consultation Appointments",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Book-Astrology-Consultation-Appointments",
-      "budgetLabel": "₹5,000–₹20,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475439,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9b523d32-b0c5-4459-a675-45e3643f9905",
+      "timestamp": 1798637512,
+      "source": "auto",
+      "fetchedCount": 2242,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b524ee7b-c6c5-46fc-bbb6-31227df4fc19",
       "timestamp": 1798637459,
@@ -5243,16 +5256,6 @@
       "timestamp": 1798625804,
       "source": "auto",
       "fetchedCount": 2224,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3c7b6786-b528-436c-8502-a91633f7239c",
-      "timestamp": 1798625683,
-      "source": "auto",
-      "fetchedCount": 2223,
       "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
