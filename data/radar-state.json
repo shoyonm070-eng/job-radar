@@ -719,7 +719,8 @@
     40889389,
     40889390,
     40889461,
-    40889475
+    40889475,
+    40889490
   ],
   "sentTruelancerIds": [
     655222,
@@ -917,6 +918,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "1d21bcd4-8507-4fb3-8bff-88d6553b79be",
+      "jobId": 40889490,
+      "source": "freelancer",
+      "sourceKey": "40889490",
+      "jobTitle": "Online Business Contact Data Collection",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Online-Business-Contact-Data-Collection",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798614401,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "9085906d-8cd0-4e5d-8bc3-d98d501b1f7d",
       "jobId": 40889475,
@@ -4205,24 +4224,19 @@
       "sentAt": 1798475344,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "406af6af-be37-4dc3-9160-b5a266c300bb",
-      "jobId": 40885203,
-      "source": "freelancer",
-      "sourceKey": "40885203",
-      "jobTitle": "Lab Water Purification Controller",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Lab-Water-Purification-Controller",
-      "budgetLabel": "₹37,500–₹75,000 INR",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475342,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bb7f6a5b-0834-42ca-93db-43b99fac2249",
+      "timestamp": 1798614401,
+      "source": "auto",
+      "fetchedCount": 2220,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d0625aa5-9f6c-4644-b8d1-3ef8971a55ae",
       "timestamp": 1798614278,
@@ -5206,16 +5220,6 @@
     {
       "id": "f47fe1b6-77f0-42bd-8f46-1c443c9de57e",
       "timestamp": 1798602649,
-      "source": "auto",
-      "fetchedCount": 2248,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f410482f-e79c-40f2-9aa1-1d693404fb67",
-      "timestamp": 1798602520,
       "source": "auto",
       "fetchedCount": 2248,
       "matchedCount": 78,
