@@ -737,7 +737,8 @@
     40889783,
     40889823,
     40889834,
-    40889855
+    40889855,
+    40889893
   ],
   "sentTruelancerIds": [
     655222,
@@ -935,6 +936,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "b872352d-784b-4aa3-915e-66acc701ed2f",
+      "jobId": 40889893,
+      "source": "freelancer",
+      "sourceKey": "40889893",
+      "jobTitle": "I need done - 30/12/2026 06:58 EST",
+      "jobUrl": "https://www.freelancer.com/projects/data-entry/need-done-EST",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798632774,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "579a1ce5-076a-4d56-b3be-a54ef26a6cec",
       "jobId": 40889855,
@@ -4236,24 +4253,19 @@
       "sentAt": 1798475437,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "39f34df3-19b0-4c7b-9997-028bb628d7b6",
-      "jobId": 40884689,
-      "source": "freelancer",
-      "sourceKey": "40884689",
-      "jobTitle": "Independent Pre-Launch Review: PHP, JavaScript, PostgreSQL, Stripe",
-      "jobUrl": "https://www.freelancer.com/projects/postgresql/Independent-Pre-Launch-Review-PHP",
-      "budgetLabel": "$599–$600 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475436,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "044559d8-b1dd-4a9b-b2ce-5280e83534ff",
+      "timestamp": 1798632775,
+      "source": "auto",
+      "fetchedCount": 2247,
+      "matchedCount": 87,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "af2c4cdc-ef60-4523-9ba1-b97080bd68b6",
       "timestamp": 1798632651,
@@ -5242,16 +5254,6 @@
       "matchedCount": 85,
       "newMatchesCount": 2,
       "sentCount": 2,
-      "status": "ok"
-    },
-    {
-      "id": "bb8664b6-40e3-478d-b8ab-c33d7510b781",
-      "timestamp": 1798621125,
-      "source": "auto",
-      "fetchedCount": 2218,
-      "matchedCount": 83,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
