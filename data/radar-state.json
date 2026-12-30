@@ -722,7 +722,8 @@
     40889475,
     40889490,
     40889551,
-    40889612
+    40889612,
+    40889618
   ],
   "sentTruelancerIds": [
     655222,
@@ -920,6 +921,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "bdd75fc9-9f7c-490b-aaad-ad7381626a4b",
+      "jobId": 40889618,
+      "source": "freelancer",
+      "sourceKey": "40889618",
+      "jobTitle": "Clothing Inventory Spreadsheet Entry",
+      "jobUrl": "https://www.freelancer.com/projects/inventory-management/Clothing-Inventory-Spreadsheet-Entry",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "spreadsheet entry",
+        "data entry"
+      ],
+      "sentAt": 1798619197,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "0462cb4c-e4df-4c50-9c01-1b92dee01bc7",
       "jobId": 40889612,
@@ -4208,25 +4226,19 @@
       "sentAt": 1798475347,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "28a1a3f2-248b-44ee-9527-3b888a3955e9",
-      "jobId": 40885218,
-      "source": "freelancer",
-      "sourceKey": "40885218",
-      "jobTitle": "Transcribe Handwritten PDF to Word",
-      "jobUrl": "https://www.freelancer.com/projects/content-writing/Transcribe-Handwritten-PDF-Word-40885218",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475346,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3824d838-81c4-4626-a11a-25aa19c295d3",
+      "timestamp": 1798619198,
+      "source": "auto",
+      "fetchedCount": 2211,
+      "matchedCount": 82,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b62c7107-b006-4a23-8df3-75b3f426fa67",
       "timestamp": 1798619080,
@@ -5213,16 +5225,6 @@
       "source": "auto",
       "fetchedCount": 2248,
       "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1b2ebb56-3432-4659-ae62-f52b6a3f38a1",
-      "timestamp": 1798607321,
-      "source": "auto",
-      "fetchedCount": 2251,
-      "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
