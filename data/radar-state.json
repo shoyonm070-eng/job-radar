@@ -746,7 +746,8 @@
     40890104,
     40890108,
     40889201,
-    40890231
+    40890231,
+    40890176
   ],
   "sentTruelancerIds": [
     655222,
@@ -946,6 +947,22 @@
     "fdw:838547372"
   ],
   "deliveryHistory": [
+    {
+      "id": "f32d5c80-e656-4d10-aec8-11b1ffadad2c",
+      "jobId": 40890176,
+      "source": "freelancer",
+      "sourceKey": "40890176",
+      "jobTitle": "Ongoing Virtual Assistant Support",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Ongoing-Virtual-Assistant-Support-40890176",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798649201,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b83f65ee-b37c-48a2-a298-6cc079490e63",
       "jobId": 40890231,
@@ -4255,25 +4272,19 @@
       "sentAt": 1798475600,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "51d705bd-e1cf-4798-80bc-6720aa2691c9",
-      "jobId": 40883863,
-      "source": "freelancer",
-      "sourceKey": "40883863",
-      "jobTitle": "Clean Sales Data Power BI Dashboard",
-      "jobUrl": "https://www.freelancer.com/projects/power-bi/Clean-Sales-Data-Power-Dashboard",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475599,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4e8fe1f7-b6f0-476b-87c1-d727e1423158",
+      "timestamp": 1798649202,
+      "source": "auto",
+      "fetchedCount": 2236,
+      "matchedCount": 85,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "1e5c5d57-a498-4de1-bce5-461a04ce513d",
       "timestamp": 1798649095,
@@ -5262,16 +5273,6 @@
       "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "9b523d32-b0c5-4459-a675-45e3643f9905",
-      "timestamp": 1798637512,
-      "source": "auto",
-      "fetchedCount": 2242,
-      "matchedCount": 87,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
