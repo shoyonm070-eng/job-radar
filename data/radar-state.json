@@ -744,7 +744,8 @@
     40890021,
     40890075,
     40890104,
-    40890108
+    40890108,
+    40889201
   ],
   "sentTruelancerIds": [
     655222,
@@ -942,6 +943,24 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "4e4d2c9d-6d41-43e2-b94e-85cbe454fbd6",
+      "jobId": 40889201,
+      "source": "freelancer",
+      "sourceKey": "40889201",
+      "jobTitle": "Convert PDF Data Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Convert-PDF-Data-Into-Excel",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into excel",
+        "data entry"
+      ],
+      "sentAt": 1798647766,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c0f15ae2-bc20-4fe1-8d3c-a2f258267f8a",
       "jobId": 40890108,
@@ -4247,24 +4266,19 @@
       "sentAt": 1798475446,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "8d62c23f-eb6d-4ce1-bd4e-9d7c82e8bb00",
-      "jobId": 40884958,
-      "source": "freelancer",
-      "sourceKey": "40884958",
-      "jobTitle": "Automated Indian Trading Bot Development",
-      "jobUrl": "https://www.freelancer.com/projects/rest-api/Automated-Indian-Trading-Bot-Development",
-      "budgetLabel": "₹600–₹30,000 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475445,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "a8d327a9-0b0c-4bc7-9ab0-e9fc6ad9e8f6",
+      "timestamp": 1798647767,
+      "source": "auto",
+      "fetchedCount": 2234,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "1ffd93a1-306e-456a-be04-60eee292ae54",
       "timestamp": 1798647652,
@@ -5250,16 +5264,6 @@
       "timestamp": 1798636114,
       "source": "auto",
       "fetchedCount": 2244,
-      "matchedCount": 87,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b81b2fc0-320d-4f3d-b7e2-b957b205b187",
-      "timestamp": 1798636015,
-      "source": "auto",
-      "fetchedCount": 2252,
       "matchedCount": 87,
       "newMatchesCount": 0,
       "sentCount": 0,
