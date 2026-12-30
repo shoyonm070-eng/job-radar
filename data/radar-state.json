@@ -738,7 +738,8 @@
     40889823,
     40889834,
     40889855,
-    40889893
+    40889893,
+    40889929
   ],
   "sentTruelancerIds": [
     655222,
@@ -936,6 +937,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "07a9a668-f0ea-4413-862f-90f3ee045851",
+      "jobId": 40889929,
+      "source": "freelancer",
+      "sourceKey": "40889929",
+      "jobTitle": "Department Employee Data Collection Form",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Department-Employee-Data-Collection-Form",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798634085,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b872352d-784b-4aa3-915e-66acc701ed2f",
       "jobId": 40889893,
@@ -4237,25 +4255,19 @@
       "sentAt": 1798475439,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9303721d-2079-4dd9-bcdc-fc01eee9609e",
-      "jobId": 670713,
-      "source": "truelancer",
-      "sourceKey": "tl:670713",
-      "jobTitle": "Merge 10 Years of Monthly Sheets into One",
-      "jobUrl": "https://www.truelancer.com/freelance-project/merge-10-years-of-monthly-sheets-into-one-670713",
-      "budgetLabel": "₹500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475437,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9d285e3a-253b-48e3-bdd8-a14f0f237613",
+      "timestamp": 1798634086,
+      "source": "auto",
+      "fetchedCount": 2226,
+      "matchedCount": 88,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "725897b2-0d4a-44f7-9781-f685e4f153bd",
       "timestamp": 1798633959,
@@ -5239,16 +5251,6 @@
     {
       "id": "16b2a204-1bdd-42f9-89f2-2ac3e9a6e2c3",
       "timestamp": 1798622450,
-      "source": "auto",
-      "fetchedCount": 2219,
-      "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "65a37be7-43cd-4664-8e10-7bb65215998d",
-      "timestamp": 1798622327,
       "source": "auto",
       "fetchedCount": 2219,
       "matchedCount": 85,
