@@ -734,7 +734,8 @@
     40889739,
     40889758,
     40889779,
-    40889783
+    40889783,
+    40889823
   ],
   "sentTruelancerIds": [
     655222,
@@ -932,6 +933,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "219e2d21-5187-4bf4-b137-05de2d6eb67d",
+      "jobId": 40889823,
+      "source": "freelancer",
+      "sourceKey": "40889823",
+      "jobTitle": "Enter PDF Invoice Data into Sheets",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Enter-PDF-Invoice-Data-into",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "into google sheets"
+      ],
+      "sentAt": 1798628811,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "3ca50aea-3380-4258-af66-00696f8818aa",
       "jobId": 40889783,
@@ -4230,25 +4247,19 @@
       "sentAt": 1798475434,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e9433055-b1ba-4d8d-bc20-5c495d75ad25",
-      "jobId": 40884583,
-      "source": "freelancer",
-      "sourceKey": "40884583",
-      "jobTitle": "eBook Sales Representatives Wanted",
-      "jobUrl": "https://www.freelancer.com/projects/affiliate-marketing/eBook-Sales-Representatives-Wanted",
-      "budgetLabel": "₹1,500–₹3,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475433,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "e40ddd71-ccbe-4312-8b11-55e4291e3ccc",
+      "timestamp": 1798628812,
+      "source": "auto",
+      "fetchedCount": 2130,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "e2753247-e89f-449f-806f-58965f7054a1",
       "timestamp": 1798628680,
@@ -5232,16 +5243,6 @@
     {
       "id": "9884e689-ea9c-4d55-9141-2cd3eb7d23d6",
       "timestamp": 1798617153,
-      "source": "auto",
-      "fetchedCount": 2215,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "8f328a75-a62b-4476-ad76-2a4a2a961fc2",
-      "timestamp": 1798617042,
       "source": "auto",
       "fetchedCount": 2215,
       "matchedCount": 80,
