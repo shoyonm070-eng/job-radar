@@ -908,9 +908,26 @@
     "him:662050871",
     "him:317486143",
     "him:133461908",
-    "him:132116581"
+    "him:132116581",
+    "him:330243077"
   ],
   "deliveryHistory": [
+    {
+      "id": "361a97ec-afe6-4419-b8e0-a50b89d63c74",
+      "jobId": 330243077,
+      "source": "himalayas",
+      "sourceKey": "him:330243077",
+      "jobTitle": "Data Entry Specialist — VJC International",
+      "jobUrl": "https://himalayas.app/companies/vjc-international/jobs/data-entry-specialist?utm_source=api",
+      "budgetLabel": "USD 30–35/hourly",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798603477,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "35024bc6-6114-457a-9b62-c6240cfa6aa4",
       "jobId": 40889237,
@@ -4196,24 +4213,19 @@
       "sentAt": 1798475337,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e43236c0-9007-4374-8c5d-e28dea790901",
-      "jobId": 40885124,
-      "source": "freelancer",
-      "sourceKey": "40885124",
-      "jobTitle": "Blender Python Course Script Library",
-      "jobUrl": "https://www.freelancer.com/projects/blender/Blender-Python-Course-Script-Library",
-      "budgetLabel": "$30–$250 CAD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475336,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "800d2ac9-e3c3-4fc5-b686-10c66fbdef0a",
+      "timestamp": 1798603478,
+      "source": "auto",
+      "fetchedCount": 2250,
+      "matchedCount": 82,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a04b2e1e-753a-46b6-88e2-4b0b65a0929e",
       "timestamp": 1798603364,
@@ -5199,16 +5211,6 @@
       "timestamp": 1798591719,
       "source": "auto",
       "fetchedCount": 2257,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "72556dec-51f3-43ee-b5a9-f21388f1850e",
-      "timestamp": 1798591599,
-      "source": "auto",
-      "fetchedCount": 2258,
       "matchedCount": 83,
       "newMatchesCount": 0,
       "sentCount": 0,
