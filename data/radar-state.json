@@ -945,9 +945,26 @@
     "him:330243077",
     "fdw:197362274",
     "fdw:838547372",
-    "him:49468227"
+    "him:49468227",
+    "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "f1a7a186-54ab-447a-b3ce-7537df17beeb",
+      "jobId": 93159953,
+      "source": "himalayas",
+      "sourceKey": "him:93159953",
+      "jobTitle": "Data Entry Specialist — ReWorks Solutions",
+      "jobUrl": "https://himalayas.app/companies/reworks-solutions/jobs/data-entry-specialist?utm_source=api",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798665051,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "718d51de-afe2-41cb-9d9b-7555e6d84eb8",
       "jobId": 49468227,
@@ -4259,25 +4276,19 @@
       "sentAt": 1798475603,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "75f0ef4d-ef2c-4adb-bbdd-9d6b33ce26cc",
-      "jobId": 40883931,
-      "source": "freelancer",
-      "sourceKey": "40883931",
-      "jobTitle": "General Public Survey Participants Needed",
-      "jobUrl": "https://www.freelancer.com/projects/survey-research/General-Public-Survey-Participants",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475602,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bea9f41e-77f4-492b-bd6e-1c13be528c4c",
+      "timestamp": 1798665052,
+      "source": "auto",
+      "fetchedCount": 2232,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "e1cb48d3-9d34-4a8a-9261-fe2a091a0a62",
       "timestamp": 1798664917,
@@ -5263,16 +5274,6 @@
       "timestamp": 1798653160,
       "source": "auto",
       "fetchedCount": 2249,
-      "matchedCount": 84,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "f120cfd1-46c8-44e2-99dc-6a096fd4eddc",
-      "timestamp": 1798653043,
-      "source": "auto",
-      "fetchedCount": 2248,
       "matchedCount": 84,
       "newMatchesCount": 0,
       "sentCount": 0,
