@@ -711,7 +711,8 @@
     40888843,
     40888899,
     40888907,
-    40889010
+    40889010,
+    40889194
   ],
   "sentTruelancerIds": [
     655222,
@@ -907,6 +908,22 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "63f49a68-7dff-4ab9-b672-e971dd46ea2d",
+      "jobId": 40889194,
+      "source": "freelancer",
+      "sourceKey": "40889194",
+      "jobTitle": "Invoice Data Entry in Excel",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Invoice-Data-Entry-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798598804,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "fcdd7bf0-0ed3-4f35-abda-ca6dcf18dfdb",
       "jobId": 40889010,
@@ -4186,25 +4203,19 @@
       "sentAt": 1798475332,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "740f34ed-3278-4c80-a6cb-97fd30f478c9",
-      "jobId": 40885002,
-      "source": "freelancer",
-      "sourceKey": "40885002",
-      "jobTitle": "Product Image Box Annotation",
-      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Product-Image-Box-Annotation",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475331,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "36c1d90d-c7b7-4c4f-b96c-32ec618280ce",
+      "timestamp": 1798598805,
+      "source": "auto",
+      "fetchedCount": 2253,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "fb671cde-39e7-4971-8ee7-81ef6725cf04",
       "timestamp": 1798598678,
@@ -5190,16 +5201,6 @@
       "timestamp": 1798587166,
       "source": "auto",
       "fetchedCount": 2254,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "18ec22f3-7484-4735-b175-8568b31b962d",
-      "timestamp": 1798587056,
-      "source": "auto",
-      "fetchedCount": 2256,
       "matchedCount": 83,
       "newMatchesCount": 0,
       "sentCount": 0,
