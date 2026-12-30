@@ -745,7 +745,8 @@
     40890075,
     40890104,
     40890108,
-    40889201
+    40889201,
+    40890231
   ],
   "sentTruelancerIds": [
     655222,
@@ -945,6 +946,25 @@
     "fdw:838547372"
   ],
   "deliveryHistory": [
+    {
+      "id": "b83f65ee-b37c-48a2-a298-6cc079490e63",
+      "jobId": 40890231,
+      "source": "freelancer",
+      "sourceKey": "40890231",
+      "jobTitle": "Canadian Insurance Brokerage Contact Research",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Canadian-Insurance-Brokerage-Contact",
+      "budgetLabel": "$250–$750 CAD",
+      "matchedSkills": [
+        "Data Entry",
+        "Lead Generation",
+        "contact list",
+        "copy and paste",
+        "data scraping"
+      ],
+      "sentAt": 1798649094,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "d0ca0104-d0c1-4b3d-9b48-8d69fde8bbdd",
       "jobId": 671350,
@@ -4251,25 +4271,19 @@
       "sentAt": 1798475599,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ff44a936-659e-4dff-9c03-971c82ca2ef6",
-      "jobId": 40884973,
-      "source": "freelancer",
-      "sourceKey": "40884973",
-      "jobTitle": "Excel Date Validation Setup",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Excel-Date-Validation-Setup",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475448,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "1e5c5d57-a498-4de1-bce5-461a04ce513d",
+      "timestamp": 1798649095,
+      "source": "auto",
+      "fetchedCount": 2223,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2fbc0a83-1f89-4816-b6a7-2ad44da90a35",
       "timestamp": 1798649044,
@@ -5258,16 +5272,6 @@
       "matchedCount": 87,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "b524ee7b-c6c5-46fc-bbb6-31227df4fc19",
-      "timestamp": 1798637459,
-      "source": "auto",
-      "fetchedCount": 2244,
-      "matchedCount": 86,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
