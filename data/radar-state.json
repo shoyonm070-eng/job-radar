@@ -741,7 +741,8 @@
     40889893,
     40889929,
     40889997,
-    40890021
+    40890021,
+    40890075
   ],
   "sentTruelancerIds": [
     655222,
@@ -939,6 +940,25 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "e4f387f3-2193-4dfe-afd9-86785e823402",
+      "jobId": 40890075,
+      "source": "freelancer",
+      "sourceKey": "40890075",
+      "jobTitle": "Game Data Scraping Tool",
+      "jobUrl": "https://www.freelancer.com/projects/data-scraping/Game-Data-Scraping-Tool",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Scraping",
+        "Python",
+        "data scraping",
+        "scraping"
+      ],
+      "sentAt": 1798641530,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "10c79b86-c5a3-4d2e-b59d-103ac186dc80",
       "jobId": 40890021,
@@ -4240,28 +4260,19 @@
       "sentAt": 1798475442,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ebd28fc6-33f2-446e-bf87-583b8e3c4e7c",
-      "jobId": 670726,
-      "source": "truelancer",
-      "sourceKey": "tl:670726",
-      "jobTitle": "We are looking for an experienced freelance developer to automate our sales customer communication",
-      "jobUrl": "https://www.truelancer.com/freelance-project/we-are-looking-for-an-experienced-freelance-developer-to-automate-our-sales-customer-communication-670726",
-      "budgetLabel": "$2,000 USD",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "data extraction",
-        "python automation",
-        "extract"
-      ],
-      "sentAt": 1798475441,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "f4a6db67-c2ab-433c-8065-114c37514380",
+      "timestamp": 1798641531,
+      "source": "auto",
+      "fetchedCount": 2244,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "36a364bd-aa84-4b19-8be5-6bc0cf885dc3",
       "timestamp": 1798641399,
@@ -5248,16 +5259,6 @@
       "source": "auto",
       "fetchedCount": 2232,
       "matchedCount": 85,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0ad31ecb-d9ba-45eb-b396-6ae2ecffce2a",
-      "timestamp": 1798629882,
-      "source": "auto",
-      "fetchedCount": 2223,
-      "matchedCount": 86,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
