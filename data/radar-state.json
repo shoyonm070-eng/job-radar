@@ -723,7 +723,8 @@
     40889490,
     40889551,
     40889612,
-    40889618
+    40889618,
+    40889647
   ],
   "sentTruelancerIds": [
     655222,
@@ -921,6 +922,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "44b8d9f9-7421-406f-9147-23d769ad6779",
+      "jobId": 40889647,
+      "source": "freelancer",
+      "sourceKey": "40889647",
+      "jobTitle": "Vietnam Phone Verification Calling",
+      "jobUrl": "https://www.freelancer.com/projects/phone-support/Vietnam-Phone-Verification-Calling",
+      "budgetLabel": "$80–$240 HKD",
+      "matchedSkills": [
+        "Data Entry",
+        "spreadsheet entry",
+        "data entry"
+      ],
+      "sentAt": 1798620167,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "bdd75fc9-9f7c-490b-aaad-ad7381626a4b",
       "jobId": 40889618,
@@ -4208,27 +4226,19 @@
       "sentAt": 1798475348,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "674f72a6-d0fe-42b0-8e31-652a45399baa",
-      "jobId": 40885246,
-      "source": "freelancer",
-      "sourceKey": "40885246",
-      "jobTitle": "Virtual Appointment Call Representative",
-      "jobUrl": "https://www.freelancer.com/projects/customer-service/Virtual-Appointment-Call-Representative",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "Lead Generation",
-        "data entry",
-        "lead generation"
-      ],
-      "sentAt": 1798475347,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c23f366c-8891-4c47-908b-60d8dfebd29f",
+      "timestamp": 1798620168,
+      "source": "auto",
+      "fetchedCount": 2210,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "9f4d4afb-9923-4d41-a8ca-bba32f6fec86",
       "timestamp": 1798620048,
@@ -5215,16 +5225,6 @@
       "source": "auto",
       "fetchedCount": 2117,
       "matchedCount": 73,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7fd70c6f-707d-4d8b-aff0-3c9ea372e4e6",
-      "timestamp": 1798608278,
-      "source": "auto",
-      "fetchedCount": 2247,
-      "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
