@@ -731,7 +731,8 @@
     36836983,
     36837003,
     40889734,
-    40889739
+    40889739,
+    40889758
   ],
   "sentTruelancerIds": [
     655222,
@@ -929,6 +930,23 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "735f07c9-2c69-471e-b93e-06f5824136ed",
+      "jobId": 40889758,
+      "source": "freelancer",
+      "sourceKey": "40889758",
+      "jobTitle": "Text Entry into Google Sheets",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Text-Entry-into-Google-Sheets-40889758",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into google sheets"
+      ],
+      "sentAt": 1798625451,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "008c89c9-5da9-4932-8af2-eb6acd3bc5d6",
       "jobId": 40889739,
@@ -4224,25 +4242,19 @@
       "sentAt": 1798475430,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "feefff08-3727-466c-8f93-1d45ca84dcb9",
-      "jobId": 40884558,
-      "source": "freelancer",
-      "sourceKey": "40884558",
-      "jobTitle": "Type Paper Surveys Into Phone",
-      "jobUrl": "https://www.freelancer.com/projects/typing/Type-Paper-Surveys-Into-Phone",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475429,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9a34cd94-e5d0-4b8a-9d5f-b8b0575583f6",
+      "timestamp": 1798625452,
+      "source": "auto",
+      "fetchedCount": 2223,
+      "matchedCount": 86,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d958a1bc-7920-459a-a4d9-62dd2f3a32e5",
       "timestamp": 1798625323,
@@ -5231,16 +5243,6 @@
       "matchedCount": 80,
       "newMatchesCount": 1,
       "sentCount": 1,
-      "status": "ok"
-    },
-    {
-      "id": "a887df6c-71ee-4dfb-9035-a917f6ac1753",
-      "timestamp": 1798613679,
-      "source": "auto",
-      "fetchedCount": 2231,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
       "status": "ok"
     }
   ]
