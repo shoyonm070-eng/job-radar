@@ -729,7 +729,8 @@
     40889661,
     40889663,
     36836983,
-    36837003
+    36837003,
+    40889734
   ],
   "sentTruelancerIds": [
     655222,
@@ -927,6 +928,22 @@
     "fdw:197362274"
   ],
   "deliveryHistory": [
+    {
+      "id": "b08a82f8-6fb8-40fc-9669-34a86c43a44c",
+      "jobId": 40889734,
+      "source": "freelancer",
+      "sourceKey": "40889734",
+      "jobTitle": "B2B Lead Generation Email Campaign",
+      "jobUrl": "https://www.freelancer.com/projects/lead-generation/Lead-Generation-Email-Campaign-40889734",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "b2b lead"
+      ],
+      "sentAt": 1798623763,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "08e6dacf-0cb9-481b-b568-d1dd212a0f1d",
       "jobId": 36837003,
@@ -4221,24 +4238,19 @@
       "sentAt": 1798475428,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5e71555b-1a65-45ee-a449-05be3b6af88b",
-      "jobId": 40884528,
-      "source": "freelancer",
-      "sourceKey": "40884528",
-      "jobTitle": "Python Tutorial Video Creator",
-      "jobUrl": "https://www.freelancer.com/projects/python/Python-Tutorial-Video-Creator",
-      "budgetLabel": "£250–£750 GBP",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475427,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bff4596b-9d46-49b4-b526-e8d88dad71f8",
+      "timestamp": 1798623764,
+      "source": "auto",
+      "fetchedCount": 2213,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b8751497-f85b-41b8-b58e-8e5f794c6f74",
       "timestamp": 1798623641,
@@ -5222,16 +5234,6 @@
     {
       "id": "3883eb5a-6ba6-4d25-8e47-8bea61f703a1",
       "timestamp": 1798611999,
-      "source": "auto",
-      "fetchedCount": 2231,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d4f00cac-6872-4f35-bf8b-80ec03a0483e",
-      "timestamp": 1798611878,
       "source": "auto",
       "fetchedCount": 2231,
       "matchedCount": 78,
