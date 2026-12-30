@@ -712,7 +712,8 @@
     40888899,
     40888907,
     40889010,
-    40889194
+    40889194,
+    40889236
   ],
   "sentTruelancerIds": [
     655222,
@@ -908,6 +909,24 @@
     "him:132116581"
   ],
   "deliveryHistory": [
+    {
+      "id": "08ac1de4-b6de-46db-86c8-70e3963eef4b",
+      "jobId": 40889236,
+      "source": "freelancer",
+      "sourceKey": "40889236",
+      "jobTitle": "Convert PDF Tables to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Convert-PDF-Tables-Excel-40889236",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "tables to excel",
+        "data entry"
+      ],
+      "sentAt": 1798603128,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "63f49a68-7dff-4ab9-b672-e971dd46ea2d",
       "jobId": 40889194,
@@ -4187,25 +4206,19 @@
       "sentAt": 1798475333,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "0e9c341f-2eac-4ce2-bcf0-2434848769da",
-      "jobId": 40885033,
-      "source": "freelancer",
-      "sourceKey": "40885033",
-      "jobTitle": "Convert Scanned PDF to Editable Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Editable-Word-40885033",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475332,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0a459728-6d7a-4011-8804-3a2498416b50",
+      "timestamp": 1798603128,
+      "source": "auto",
+      "fetchedCount": 2118,
+      "matchedCount": 73,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "40ec1f1b-0b2f-4399-b7e7-51a07a955d1a",
       "timestamp": 1798603000,
@@ -5191,16 +5204,6 @@
       "timestamp": 1798591359,
       "source": "auto",
       "fetchedCount": 2258,
-      "matchedCount": 83,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "bdeb7622-5309-4d5c-a6cf-277d6d73d09c",
-      "timestamp": 1798591249,
-      "source": "auto",
-      "fetchedCount": 2257,
       "matchedCount": 83,
       "newMatchesCount": 0,
       "sentCount": 0,
