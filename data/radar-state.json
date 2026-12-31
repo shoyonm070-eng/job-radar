@@ -750,7 +750,8 @@
     40890176,
     40890571,
     40890639,
-    40890681
+    40890681,
+    40890808
   ],
   "sentTruelancerIds": [
     655222,
@@ -952,6 +953,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "29f36116-44f1-4c1b-9f2c-49ad8ee8210c",
+      "jobId": 40890808,
+      "source": "freelancer",
+      "sourceKey": "40890808",
+      "jobTitle": "Excel Product Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Product-Data-Entry-40890808",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798693365,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ab71ce55-d42e-4fd7-87d6-0e08ad024eb5",
       "jobId": 40890681,
@@ -4273,25 +4290,19 @@
       "sentAt": 1798475608,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "61efdd37-204d-42fe-a5e7-d4dae98d5aa1",
-      "jobId": 40884104,
-      "source": "freelancer",
-      "sourceKey": "40884104",
-      "jobTitle": "Indeed Job Posting Support",
-      "jobUrl": "https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Support-40884104",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475606,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b3039b2a-95e7-4dd2-80e6-63d854257867",
+      "timestamp": 1798693366,
+      "source": "auto",
+      "fetchedCount": 2230,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "713a464a-cfde-4130-b5ab-e9619c44c263",
       "timestamp": 1798693269,
@@ -5277,16 +5288,6 @@
       "timestamp": 1798681482,
       "source": "auto",
       "fetchedCount": 2216,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "139502cd-dbdb-4d38-947b-cc6ddf5a4c85",
-      "timestamp": 1798681359,
-      "source": "auto",
-      "fetchedCount": 2217,
       "matchedCount": 78,
       "newMatchesCount": 0,
       "sentCount": 0,
