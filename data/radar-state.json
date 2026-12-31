@@ -765,7 +765,8 @@
     40891423,
     40891440,
     40891471,
-    40891490
+    40891490,
+    40891542
   ],
   "sentTruelancerIds": [
     655222,
@@ -970,6 +971,25 @@
     "him:803570302"
   ],
   "deliveryHistory": [
+    {
+      "id": "7c04c9f8-d238-4497-9b7e-a3ecc9ad01e6",
+      "jobId": 40891542,
+      "source": "freelancer",
+      "sourceKey": "40891542",
+      "jobTitle": "Customer Contact Data Collection",
+      "jobUrl": "https://www.freelancer.com/projects/data-collection/Customer-Contact-Data-Collection-40891542",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Entry",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798739448,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "c071c86d-d3c7-4421-a72d-1313360f8487",
       "jobId": 803570302,
@@ -4320,24 +4340,19 @@
       "sentAt": 1798475701,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "818baf26-c235-478d-9aa8-082a7f7769ce",
-      "jobId": 40883149,
-      "source": "freelancer",
-      "sourceKey": "40883149",
-      "jobTitle": "Teach Python Through Small Projects",
-      "jobUrl": "https://www.freelancer.com/projects/teaching-lecturing/Teach-Python-Through-Small-Projects",
-      "budgetLabel": "$10–$30 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475700,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "91d0b9d9-de80-461c-a80f-b8fb10c80111",
+      "timestamp": 1798739448,
+      "source": "auto",
+      "fetchedCount": 2216,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a31b53a4-5250-469e-8bba-479fe0b3407c",
       "timestamp": 1798739333,
@@ -5323,16 +5338,6 @@
       "timestamp": 1798727674,
       "source": "auto",
       "fetchedCount": 2217,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3c40e4a3-e47e-4f49-a15c-2a709b1545fb",
-      "timestamp": 1798727559,
-      "source": "auto",
-      "fetchedCount": 2218,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
