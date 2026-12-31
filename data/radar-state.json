@@ -753,7 +753,8 @@
     40890681,
     40890808,
     40890819,
-    40890888
+    40890888,
+    40890876
   ],
   "sentTruelancerIds": [
     655222,
@@ -955,6 +956,23 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "889a13f0-00e3-4cd1-96e3-3381d07ef296",
+      "jobId": 40890876,
+      "source": "freelancer",
+      "sourceKey": "40890876",
+      "jobTitle": "PDF Tables to Excel Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/PDF-Tables-Excel-Data-Entry",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798697448,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "383a8e2f-afa1-4894-8bd0-e4bf9df651dd",
       "jobId": 40890888,
@@ -4278,25 +4296,19 @@
       "sentAt": 1798475611,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "a93278ec-9a77-4fd5-b753-e985bf678135",
-      "jobId": 40884187,
-      "source": "freelancer",
-      "sourceKey": "40884187",
-      "jobTitle": "Enter 100+ Google Form Responses",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Google-Form-Responses",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475610,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "49c4bdde-197a-4208-8eba-99a0d03363b7",
+      "timestamp": 1798697449,
+      "source": "auto",
+      "fetchedCount": 2214,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "dbf14d7d-6f00-47dd-89e9-6f5f5966cd76",
       "timestamp": 1798697330,
@@ -5280,16 +5292,6 @@
     {
       "id": "3af035cd-9222-46ef-a148-eb6cec7ddda1",
       "timestamp": 1798685680,
-      "source": "auto",
-      "fetchedCount": 2220,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b9d6bd78-ceb4-4bd7-8ecd-10f1e544303c",
-      "timestamp": 1798685556,
       "source": "auto",
       "fetchedCount": 2220,
       "matchedCount": 79,
