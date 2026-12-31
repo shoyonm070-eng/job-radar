@@ -966,9 +966,26 @@
     "him:49468227",
     "him:93159953",
     "fdw:28303760",
-    "fdw:339585019"
+    "fdw:339585019",
+    "him:803570302"
   ],
   "deliveryHistory": [
+    {
+      "id": "c071c86d-d3c7-4421-a72d-1313360f8487",
+      "jobId": 803570302,
+      "source": "himalayas",
+      "sourceKey": "him:803570302",
+      "jobTitle": "Data Entry Clerk — Soleo Health",
+      "jobUrl": "https://himalayas.app/companies/soleo-health/jobs/data-entry-clerk?utm_source=api",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798737054,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b790d65d-6ad1-439d-a0f3-0f4ef58c0518",
       "jobId": 40891490,
@@ -4318,24 +4335,19 @@
       "sentAt": 1798475700,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "642b46b9-e317-4bd3-9205-769430dfa64a",
-      "jobId": 40883134,
-      "source": "freelancer",
-      "sourceKey": "40883134",
-      "jobTitle": "Senior Security Engineer – Zero Trust, Auth0, JWT, Python, AWS & Terraform",
-      "jobUrl": "https://www.freelancer.com/projects/oauth/Senior-Security-Engineer-Zero-Trust",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475699,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d7784a81-9ada-45db-8b99-4e2a101eef98",
+      "timestamp": 1798737055,
+      "source": "auto",
+      "fetchedCount": 2221,
+      "matchedCount": 84,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2fb7defd-a5c4-4040-bc7d-7cfe256515d3",
       "timestamp": 1798736927,
@@ -5321,16 +5333,6 @@
       "timestamp": 1798725403,
       "source": "auto",
       "fetchedCount": 2218,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "85a954b9-d4dd-4b30-848f-4309f4d2b222",
-      "timestamp": 1798725286,
-      "source": "auto",
-      "fetchedCount": 2206,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
