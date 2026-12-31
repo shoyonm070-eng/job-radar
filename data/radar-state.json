@@ -755,7 +755,8 @@
     40890819,
     40890888,
     40890876,
-    40890917
+    40890917,
+    40891069
   ],
   "sentTruelancerIds": [
     655222,
@@ -957,6 +958,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "37af5b97-3cb7-4e9f-8865-37a762c2e346",
+      "jobId": 40891069,
+      "source": "freelancer",
+      "sourceKey": "40891069",
+      "jobTitle": "Evening Product Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Evening-Product-Data-Entry-Support",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798706315,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "0e89e23d-64f5-4bca-89a3-05db90c5556c",
       "jobId": 40890917,
@@ -4285,25 +4302,19 @@
       "sentAt": 1798475614,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "22481c77-cf90-40db-a1f1-26a42a96dc23",
-      "jobId": 40884209,
-      "source": "freelancer",
-      "sourceKey": "40884209",
-      "jobTitle": "Luxury Real Estate WordPress Website",
-      "jobUrl": "https://www.freelancer.com/projects/web-design/Luxury-Real-Estate-WordPress-Website",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475612,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d3681c75-fd2d-447a-bf74-c6a01998b87e",
+      "timestamp": 1798706316,
+      "source": "auto",
+      "fetchedCount": 2211,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c7623cbb-97b6-46e2-afa2-a70403333398",
       "timestamp": 1798706200,
@@ -5287,16 +5298,6 @@
     {
       "id": "937fd089-433e-422b-be35-4b6c59afa1d4",
       "timestamp": 1798694560,
-      "source": "auto",
-      "fetchedCount": 2231,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "d783a48a-09ee-4e11-8972-41d6f3ac2792",
-      "timestamp": 1798694455,
       "source": "auto",
       "fetchedCount": 2231,
       "matchedCount": 79,
