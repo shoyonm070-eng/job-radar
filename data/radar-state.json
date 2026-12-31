@@ -763,7 +763,8 @@
     40891221,
     40891218,
     40891423,
-    40891440
+    40891440,
+    40891471
   ],
   "sentTruelancerIds": [
     655222,
@@ -965,6 +966,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "7cb94d5e-d2a7-4c07-ae52-417b174fbf26",
+      "jobId": 40891471,
+      "source": "freelancer",
+      "sourceKey": "40891471",
+      "jobTitle": "Accurate Data Entry and Spreadsheet Organisation",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Spreadsheet-40891471",
+      "budgetLabel": "$10–$11 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798734655,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "83b413ff-0347-43e9-a08b-8ab8f3e77256",
       "jobId": 40891440,
@@ -4302,25 +4319,19 @@
       "sentAt": 1798475695,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c4d9a5ba-2ad6-4754-b8ab-ace213ecf5ff",
-      "jobId": 40884472,
-      "source": "freelancer",
-      "sourceKey": "40884472",
-      "jobTitle": "Convert Scanned PDF to Word",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40884472",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475622,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "a33b9c19-34c6-434e-ad0f-87f64f3b3461",
+      "timestamp": 1798734656,
+      "source": "auto",
+      "fetchedCount": 2219,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3a6e504b-539a-48a1-a5c4-021813edc0a9",
       "timestamp": 1798734519,
@@ -5306,16 +5317,6 @@
       "timestamp": 1798722899,
       "source": "auto",
       "fetchedCount": 2230,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "cb8a2de2-aaa7-4275-bc46-660ea5854f29",
-      "timestamp": 1798722760,
-      "source": "auto",
-      "fetchedCount": 2222,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
