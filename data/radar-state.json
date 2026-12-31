@@ -757,7 +757,8 @@
     40890876,
     40890917,
     40891069,
-    40891070
+    40891070,
+    40891082
   ],
   "sentTruelancerIds": [
     655222,
@@ -959,6 +960,28 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "f640f594-8d0e-4a4b-9464-8499cb7c8654",
+      "jobId": 40891082,
+      "source": "freelancer",
+      "sourceKey": "40891082",
+      "jobTitle": "Scrape ThreeBestRated Business Listings",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/Scrape-ThreeBestRated-Business-Listings",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Data Mining",
+        "web scraping",
+        "data scraping",
+        "data extraction",
+        "scraping",
+        "extract"
+      ],
+      "sentAt": 1798706923,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "6b124dad-f4c3-4df6-b170-f6d8540082d0",
       "jobId": 40891070,
@@ -4287,25 +4310,19 @@
       "sentAt": 1798475616,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "3f827114-7fe2-479a-aee4-0f680428a105",
-      "jobId": 40884271,
-      "source": "freelancer",
-      "sourceKey": "40884271",
-      "jobTitle": "B2B Broker for Luxury Platform Sale",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Broker-for-Luxury-Platform-Sale",
-      "budgetLabel": "€250–€750 EUR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475615,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c26d2eff-09cf-424f-888e-f3011292e50e",
+      "timestamp": 1798706924,
+      "source": "auto",
+      "fetchedCount": 2203,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3b476e02-e75e-4d38-ab2b-f1b0ad889ddc",
       "timestamp": 1798706801,
@@ -5291,16 +5308,6 @@
       "timestamp": 1798695159,
       "source": "auto",
       "fetchedCount": 2226,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "9e2d1665-f826-40cc-8deb-7da8559fc62b",
-      "timestamp": 1798695056,
-      "source": "auto",
-      "fetchedCount": 2227,
       "matchedCount": 78,
       "newMatchesCount": 0,
       "sentCount": 0,
