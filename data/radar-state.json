@@ -761,7 +761,8 @@
     40891082,
     40891191,
     40891221,
-    40891218
+    40891218,
+    40891423
   ],
   "sentTruelancerIds": [
     655222,
@@ -963,6 +964,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "af0b13f8-cac3-479c-9887-e83dd4d143f0",
+      "jobId": 40891423,
+      "source": "freelancer",
+      "sourceKey": "40891423",
+      "jobTitle": "QuickBooks Payroll Specialist Needed",
+      "jobUrl": "https://www.freelancer.com/projects/payroll/QuickBooks-Payroll-Specialist-Needed",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Intuit QuickBooks",
+        "quickbooks"
+      ],
+      "sentAt": 1798730820,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "aba83a4c-c909-421a-8fef-79ca287d0293",
       "jobId": 40891218,
@@ -4299,25 +4316,19 @@
       "sentAt": 1798475621,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "696da126-69bf-46c9-b4e6-52537fcba2b1",
-      "jobId": 40884421,
-      "source": "freelancer",
-      "sourceKey": "40884421",
-      "jobTitle": "Create PDF From Scanned Notes",
-      "jobUrl": "https://www.freelancer.com/projects/adobe-acrobat/Create-PDF-From-Scanned-Notes",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475620,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4a0c62bc-e0b8-4466-b438-51a2f1e2a460",
+      "timestamp": 1798730821,
+      "source": "auto",
+      "fetchedCount": 2190,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "6f80fd87-c18a-4606-9a56-7fd1ce624a8b",
       "timestamp": 1798730697,
@@ -5303,16 +5314,6 @@
       "timestamp": 1798719049,
       "source": "auto",
       "fetchedCount": 2220,
-      "matchedCount": 82,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "dba71f11-0b6b-4dfc-a123-dd4ac5487a07",
-      "timestamp": 1798718917,
-      "source": "auto",
-      "fetchedCount": 2221,
       "matchedCount": 82,
       "newMatchesCount": 0,
       "sentCount": 0,
