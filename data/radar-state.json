@@ -751,7 +751,8 @@
     40890571,
     40890639,
     40890681,
-    40890808
+    40890808,
+    40890819
   ],
   "sentTruelancerIds": [
     655222,
@@ -953,6 +954,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "29642b2b-0cb5-4513-89b8-4fa3ca83e3dd",
+      "jobId": 40890819,
+      "source": "freelancer",
+      "sourceKey": "40890819",
+      "jobTitle": "Spreadsheet Data Entry and CCTV Review -- 2",
+      "jobUrl": "https://www.freelancer.com/projects/report-writing/Spreadsheet-Data-Entry-CCTV-Review",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798694079,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "29f36116-44f1-4c1b-9f2c-49ad8ee8210c",
       "jobId": 40890808,
@@ -4274,25 +4291,19 @@
       "sentAt": 1798475609,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "22ba71d6-8d5a-4289-bffc-2e2706c1b1fa",
-      "jobId": 40884138,
-      "source": "freelancer",
-      "sourceKey": "40884138",
-      "jobTitle": "Clean and Consolidate Excel Data",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Clean-Consolidate-Excel-Data",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475608,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "6fcd3a12-4809-4d72-b715-2e7bef4dd518",
+      "timestamp": 1798694080,
+      "source": "auto",
+      "fetchedCount": 2231,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "4a34052d-51dd-4e42-90de-3fa702f100b0",
       "timestamp": 1798693961,
@@ -5276,16 +5287,6 @@
     {
       "id": "d7700e91-fe98-44fe-8a83-9af9cf426646",
       "timestamp": 1798682200,
-      "source": "auto",
-      "fetchedCount": 2216,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "74c6dcd9-0e45-4e0e-b19a-951ca6e96f68",
-      "timestamp": 1798682084,
       "source": "auto",
       "fetchedCount": 2216,
       "matchedCount": 79,
