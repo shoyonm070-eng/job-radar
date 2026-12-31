@@ -756,7 +756,8 @@
     40890888,
     40890876,
     40890917,
-    40891069
+    40891069,
+    40891070
   ],
   "sentTruelancerIds": [
     655222,
@@ -958,6 +959,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "6b124dad-f4c3-4df6-b170-f6d8540082d0",
+      "jobId": 40891070,
+      "source": "freelancer",
+      "sourceKey": "40891070",
+      "jobTitle": "Data Entry and Spreadsheet Support",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Data-Entry-Spreadsheet-Support",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798706447,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "37af5b97-3cb7-4e9f-8865-37a762c2e346",
       "jobId": 40891069,
@@ -4286,25 +4303,19 @@
       "sentAt": 1798475615,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "200ffd66-b6f2-482b-ad7f-9b50418cba5b",
-      "jobId": 40884210,
-      "source": "freelancer",
-      "sourceKey": "40884210",
-      "jobTitle": "US B2B Cold Caller for AI Leads",
-      "jobUrl": "https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Leads-40884210",
-      "budgetLabel": "$750–$1,500 AUD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475614,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9c0f8d28-83b5-42a6-9192-77ef8f828d31",
+      "timestamp": 1798706448,
+      "source": "auto",
+      "fetchedCount": 2211,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d3681c75-fd2d-447a-bf74-c6a01998b87e",
       "timestamp": 1798706316,
@@ -5290,16 +5301,6 @@
       "timestamp": 1798694679,
       "source": "auto",
       "fetchedCount": 2230,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "937fd089-433e-422b-be35-4b6c59afa1d4",
-      "timestamp": 1798694560,
-      "source": "auto",
-      "fetchedCount": 2231,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
