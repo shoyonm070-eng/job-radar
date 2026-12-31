@@ -963,9 +963,45 @@
     "fdw:197362274",
     "fdw:838547372",
     "him:49468227",
-    "him:93159953"
+    "him:93159953",
+    "fdw:28303760",
+    "fdw:339585019"
   ],
   "deliveryHistory": [
+    {
+      "id": "b4d20891-db0b-4c49-9802-4c971f138efc",
+      "jobId": 339585019,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:339585019",
+      "jobTitle": "Robotics Data Collection Specialist — Micro1",
+      "jobUrl": "https://4dayweek.io/job/robotics-data-collection-specialist-at-micro1-bb972a02",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798735960,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "ee5a42b6-a2b5-4926-88bf-323d8f953c32",
+      "jobId": 28303760,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:28303760",
+      "jobTitle": "Robotics Data Collection Specialist — Micro1",
+      "jobUrl": "https://4dayweek.io/job/robotics-data-collection-specialist-at-micro1-bd718e3c",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798735958,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7cb94d5e-d2a7-4c07-ae52-417b174fbf26",
       "jobId": 40891471,
@@ -4289,39 +4325,19 @@
       "sentAt": 1798475698,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5d4adfb6-4c42-46f8-9fa4-4109fb3daa2f",
-      "jobId": 40882882,
-      "source": "freelancer",
-      "sourceKey": "40882882",
-      "jobTitle": "Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation",
-      "jobUrl": "https://www.freelancer.com/projects/quantum/Quantum-Optics-Multiphoton-Entanglement",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475696,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "96fec880-de20-4362-8be5-a81ce3073440",
-      "jobId": 40882653,
-      "source": "freelancer",
-      "sourceKey": "40882653",
-      "jobTitle": "Set Up Hostinger VPS Hosting",
-      "jobUrl": "https://www.freelancer.com/projects/virtual-private-server/Set-Hostinger-VPS-Hosting",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475695,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0468e4c4-00bf-4e46-838e-bf6e61deb31e",
+      "timestamp": 1798735960,
+      "source": "auto",
+      "fetchedCount": 2220,
+      "matchedCount": 82,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "6c26f71a-765a-4f37-b039-6f6e259e9e1b",
       "timestamp": 1798735839,
@@ -5305,16 +5321,6 @@
     {
       "id": "8b7906a3-ec8f-48e5-91b0-c7bdf75cc2fc",
       "timestamp": 1798724202,
-      "source": "auto",
-      "fetchedCount": 2220,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "cd4ef4a0-8a24-4144-bb94-c6c42648fe95",
-      "timestamp": 1798724076,
       "source": "auto",
       "fetchedCount": 2220,
       "matchedCount": 80,
