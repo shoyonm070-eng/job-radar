@@ -759,7 +759,8 @@
     40891069,
     40891070,
     40891082,
-    40891191
+    40891191,
+    40891221
   ],
   "sentTruelancerIds": [
     655222,
@@ -961,6 +962,22 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "b70a9240-5429-4f6f-ab2b-44253c6713ca",
+      "jobId": 40891221,
+      "source": "freelancer",
+      "sourceKey": "40891221",
+      "jobTitle": "Customer Data Entry From Online Sources",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Customer-Data-Entry-From-Online",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798715080,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "a122212a-a995-4074-9928-a4032e8b4cc8",
       "jobId": 40891191,
@@ -4296,25 +4313,19 @@
       "sentAt": 1798475618,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "c4365aa7-dddb-441e-8233-a751e5ca31b7",
-      "jobId": 40884374,
-      "source": "freelancer",
-      "sourceKey": "40884374",
-      "jobTitle": "Integrated Business Management systems excel/google sheets based for civil contractors business in Kolkata",
-      "jobUrl": "https://www.freelancer.com/projects/mobile-app-development/Integrated-Business-Management-systems",
-      "budgetLabel": "₹100–₹1,000 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475617,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4ffbf726-ba08-4b00-a230-8f358be54ca8",
+      "timestamp": 1798715081,
+      "source": "auto",
+      "fetchedCount": 2223,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "15fd958b-98fc-4865-b96b-52adbd214dcc",
       "timestamp": 1798714957,
@@ -5298,16 +5309,6 @@
     {
       "id": "6cdaf1c1-6c32-429a-a93c-a317bb36f47f",
       "timestamp": 1798703317,
-      "source": "auto",
-      "fetchedCount": 2205,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "30ad7366-543d-4841-979b-0aa8a737793b",
-      "timestamp": 1798703196,
       "source": "auto",
       "fetchedCount": 2205,
       "matchedCount": 78,
