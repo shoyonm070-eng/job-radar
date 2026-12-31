@@ -766,7 +766,8 @@
     40891440,
     40891471,
     40891490,
-    40891542
+    40891542,
+    40891581
   ],
   "sentTruelancerIds": [
     655222,
@@ -971,6 +972,23 @@
     "him:803570302"
   ],
   "deliveryHistory": [
+    {
+      "id": "5b8416e8-87d7-4920-b79c-a6720a123041",
+      "jobId": 40891581,
+      "source": "freelancer",
+      "sourceKey": "40891581",
+      "jobTitle": "Enter 200 Contacts into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Contacts-into-Excel-40891581",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "into excel",
+        "data entry"
+      ],
+      "sentAt": 1798743397,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7c04c9f8-d238-4497-9b7e-a3ecc9ad01e6",
       "jobId": 40891542,
@@ -4325,24 +4343,19 @@
       "sentAt": 1798475702,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d5e15992-7925-473f-91a6-4268de149e91",
-      "jobId": 40883302,
-      "source": "freelancer",
-      "sourceKey": "40883302",
-      "jobTitle": "Python + Android app, Junior Developer needed From Pakistan",
-      "jobUrl": "https://www.freelancer.com/projects/python/Python-Android-app-Junior-Developer",
-      "budgetLabel": "$2–$8 USD/hr",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475701,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "9a12c5f4-eab5-4639-99d0-de9fafeae442",
+      "timestamp": 1798743398,
+      "source": "auto",
+      "fetchedCount": 2201,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "1bd98652-ceb8-4272-9e3f-59b9a749d297",
       "timestamp": 1798743276,
@@ -5326,16 +5339,6 @@
     {
       "id": "203cfb5c-d66c-43e3-8459-5dcaa8e1b344",
       "timestamp": 1798731516,
-      "source": "auto",
-      "fetchedCount": 2220,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ff1a656f-c520-4b3c-87e0-4140e7b89f62",
-      "timestamp": 1798731397,
       "source": "auto",
       "fetchedCount": 2220,
       "matchedCount": 78,
