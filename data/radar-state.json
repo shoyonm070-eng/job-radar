@@ -764,7 +764,8 @@
     40891218,
     40891423,
     40891440,
-    40891471
+    40891471,
+    40891490
   ],
   "sentTruelancerIds": [
     655222,
@@ -968,6 +969,28 @@
     "fdw:339585019"
   ],
   "deliveryHistory": [
+    {
+      "id": "b790d65d-6ad1-439d-a0f3-0f4ef58c0518",
+      "jobId": 40891490,
+      "source": "freelancer",
+      "sourceKey": "40891490",
+      "jobTitle": "Automate Web Data Collection",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-Web-Data-Collection",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Extraction",
+        "Python",
+        "Automation",
+        "Data Mining",
+        "python automation",
+        "data collection",
+        "data extraction"
+      ],
+      "sentAt": 1798736562,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "b4d20891-db0b-4c49-9802-4c971f138efc",
       "jobId": 339585019,
@@ -4310,24 +4333,19 @@
       "sentAt": 1798475699,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "3f0e9d40-feea-4a3f-9c60-5c653804ee45",
-      "jobId": 670506,
-      "source": "truelancer",
-      "sourceKey": "tl:670506",
-      "jobTitle": "AI Powered Multi Language Exam & Interview System Development",
-      "jobUrl": "https://www.truelancer.com/freelance-project/ai-powered-multi-language-exam-interview-system-development-670506",
-      "budgetLabel": "₹25,000 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475698,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "238e7dee-6d2b-49bd-9719-395573ffd140",
+      "timestamp": 1798736562,
+      "source": "auto",
+      "fetchedCount": 2221,
+      "matchedCount": 83,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b01072b3-9eb5-4e2a-a5a1-412cfa14367f",
       "timestamp": 1798736469,
@@ -5313,16 +5331,6 @@
       "timestamp": 1798724919,
       "source": "auto",
       "fetchedCount": 2219,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b2575775-4e10-45ea-b9da-00d5a9cf5188",
-      "timestamp": 1798724808,
-      "source": "auto",
-      "fetchedCount": 2228,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
