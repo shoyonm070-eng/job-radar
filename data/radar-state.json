@@ -752,7 +752,8 @@
     40890639,
     40890681,
     40890808,
-    40890819
+    40890819,
+    40890888
   ],
   "sentTruelancerIds": [
     655222,
@@ -954,6 +955,24 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "383a8e2f-afa1-4894-8bd0-e4bf9df651dd",
+      "jobId": 40890888,
+      "source": "freelancer",
+      "sourceKey": "40890888",
+      "jobTitle": "Convert PDF Tables Into Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Convert-PDF-Tables-Into-Excel",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into excel",
+        "data entry"
+      ],
+      "sentAt": 1798697211,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "29642b2b-0cb5-4513-89b8-4fa3ca83e3dd",
       "jobId": 40890819,
@@ -4275,25 +4294,19 @@
       "sentAt": 1798475610,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "cba6c9fa-a28a-4a82-a985-50c09a112346",
-      "jobId": 40884154,
-      "source": "freelancer",
-      "sourceKey": "40884154",
-      "jobTitle": "Authorized Vehicle Records Investigation",
-      "jobUrl": "https://www.freelancer.com/projects/research/Authorized-Vehicle-Records-Investigation",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475609,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3a181753-1c0b-4e43-966c-36df18c1adeb",
+      "timestamp": 1798697212,
+      "source": "auto",
+      "fetchedCount": 2220,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "7fe9dddd-3300-46a2-98cf-e5a8c03f2ec1",
       "timestamp": 1798697083,
@@ -5279,16 +5292,6 @@
       "timestamp": 1798685450,
       "source": "auto",
       "fetchedCount": 2220,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "64d8d186-b555-42b5-9f92-974ac89e669e",
-      "timestamp": 1798685329,
-      "source": "auto",
-      "fetchedCount": 2231,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
