@@ -749,7 +749,8 @@
     40890231,
     40890176,
     40890571,
-    40890639
+    40890639,
+    40890681
   ],
   "sentTruelancerIds": [
     655222,
@@ -951,6 +952,25 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "ab71ce55-d42e-4fd7-87d6-0e08ad024eb5",
+      "jobId": 40890681,
+      "source": "freelancer",
+      "sourceKey": "40890681",
+      "jobTitle": "Power Automate Invoice Processing",
+      "jobUrl": "https://www.freelancer.com/projects/ai-integration/Power-Automate-Invoice-Processing",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Automation",
+        "extract data",
+        "data extraction",
+        "extract"
+      ],
+      "sentAt": 1798687249,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ae9102cd-c372-4467-982a-3b4d1ef38a25",
       "jobId": 40890639,
@@ -4269,25 +4289,19 @@
       "sentAt": 1798475606,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d2c9c569-4e5a-4b15-a98f-cf0bb8e125f8",
-      "jobId": 40884067,
-      "source": "freelancer",
-      "sourceKey": "40884067",
-      "jobTitle": "Convert English PDFs to Word",
-      "jobUrl": "https://www.freelancer.com/projects/indesign/Convert-English-PDFs-Word",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475605,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "ae2b839e-a99b-4e66-beff-6fc1ee9dbb00",
+      "timestamp": 1798687250,
+      "source": "auto",
+      "fetchedCount": 2222,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d0bff4e2-6004-4409-ad54-9e3961440c13",
       "timestamp": 1798687118,
@@ -5273,16 +5287,6 @@
       "timestamp": 1798675488,
       "source": "auto",
       "fetchedCount": 2190,
-      "matchedCount": 79,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "8a156629-bbbe-4efd-b4ff-9908fca41a3a",
-      "timestamp": 1798675386,
-      "source": "auto",
-      "fetchedCount": 2187,
       "matchedCount": 79,
       "newMatchesCount": 0,
       "sentCount": 0,
