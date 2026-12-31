@@ -758,7 +758,8 @@
     40890917,
     40891069,
     40891070,
-    40891082
+    40891082,
+    40891191
   ],
   "sentTruelancerIds": [
     655222,
@@ -960,6 +961,23 @@
     "him:93159953"
   ],
   "deliveryHistory": [
+    {
+      "id": "a122212a-a995-4074-9928-a4032e8b4cc8",
+      "jobId": 40891191,
+      "source": "freelancer",
+      "sourceKey": "40891191",
+      "jobTitle": "PDF Tables to Excel Data Entry - 31/12/2026 05:20 EST",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/PDF-Tables-Excel-Data-Entry-40891191",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798713282,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "f640f594-8d0e-4a4b-9464-8499cb7c8654",
       "jobId": 40891082,
@@ -4294,25 +4312,19 @@
       "sentAt": 1798475617,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "f89ef7d1-da08-47a7-8ade-cf5aaff452b5",
-      "jobId": 40884307,
-      "source": "freelancer",
-      "sourceKey": "40884307",
-      "jobTitle": "Convert PDF Tables and Forms",
-      "jobUrl": "https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Tables-Forms",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475616,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4c19604b-a4e7-40d6-ae66-833c4814731c",
+      "timestamp": 1798713283,
+      "source": "auto",
+      "fetchedCount": 2223,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "d92740d4-fb32-4854-b4a3-74b1d1584c2f",
       "timestamp": 1798713156,
@@ -5298,16 +5310,6 @@
       "timestamp": 1798701458,
       "source": "auto",
       "fetchedCount": 2202,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "904ff678-b49f-4e6e-8a64-c7e3ddb55f5f",
-      "timestamp": 1798701413,
-      "source": "auto",
-      "fetchedCount": 2113,
       "matchedCount": 77,
       "newMatchesCount": 0,
       "sentCount": 0,
