@@ -776,7 +776,8 @@
     40891979,
     40891990,
     40892068,
-    40892231
+    40892231,
+    40892291
   ],
   "sentTruelancerIds": [
     655222,
@@ -983,6 +984,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "ba687393-d2a2-472a-a4f0-e6d5643e49d9",
+      "jobId": 40892291,
+      "source": "freelancer",
+      "sourceKey": "40892291",
+      "jobTitle": "Pakistani Website Data Entry Needed",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Pakistani-Website-Data-Entry-Needed",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798810354,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5cf08d2d-3198-4b08-a226-030edb9aa16b",
       "jobId": 40892231,
@@ -4352,25 +4370,19 @@
       "sentAt": 1798475716,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "7e8fc72c-d7dc-4686-b34b-09c4b9c74dd3",
-      "jobId": 40883766,
-      "source": "freelancer",
-      "sourceKey": "40883766",
-      "jobTitle": "Transcribe Handwritten PDFs to Word",
-      "jobUrl": "https://www.freelancer.com/projects/data-entry/Transcribe-Handwritten-PDFs-Word",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475715,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "45ded4ef-fed4-4d8e-9547-b8bb5c6b4f3a",
+      "timestamp": 1798810355,
+      "source": "auto",
+      "fetchedCount": 2156,
+      "matchedCount": 77,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "f1f6c471-de43-485b-b358-9d482fdfac53",
       "timestamp": 1798810247,
@@ -5356,16 +5368,6 @@
       "timestamp": 1798798855,
       "source": "auto",
       "fetchedCount": 2173,
-      "matchedCount": 80,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "94acf5f2-8f74-49b2-9f75-ffc1a397290f",
-      "timestamp": 1798798712,
-      "source": "auto",
-      "fetchedCount": 2166,
       "matchedCount": 80,
       "newMatchesCount": 0,
       "sentCount": 0,
