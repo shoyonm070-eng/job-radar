@@ -768,7 +768,8 @@
     40891490,
     40891542,
     40891581,
-    40891806
+    40891806,
+    40891828
   ],
   "sentTruelancerIds": [
     655222,
@@ -973,6 +974,22 @@
     "him:803570302"
   ],
   "deliveryHistory": [
+    {
+      "id": "2f116628-ff27-4fbd-8501-0bef47339f04",
+      "jobId": 40891828,
+      "source": "freelancer",
+      "sourceKey": "40891828",
+      "jobTitle": "Excel Data Entry and Cleanup",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Cleanup-40891828",
+      "budgetLabel": "₹2,500 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798772804,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "94a686c3-d096-4d5c-83f5-990d4db17fd8",
       "jobId": 40891806,
@@ -4332,24 +4349,19 @@
       "sentAt": 1798475704,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "279fbb7b-13c4-4e12-8254-d3f46fba14de",
-      "jobId": 40883559,
-      "source": "freelancer",
-      "sourceKey": "40883559",
-      "jobTitle": "Software Engineering Technical Consultant",
-      "jobUrl": "https://www.freelancer.com/projects/software-development/Software-Engineering-Technical",
-      "budgetLabel": "$22–$25 USD/hr",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475703,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "06f472bd-b84a-46c4-960f-b9469ee45ccc",
+      "timestamp": 1798772805,
+      "source": "auto",
+      "fetchedCount": 2194,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "92eee276-0842-4362-ab0a-8f5f52475114",
       "timestamp": 1798772703,
@@ -5336,16 +5348,6 @@
       "source": "auto",
       "fetchedCount": 2199,
       "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "164cb29a-2bea-42eb-8bdb-242867f53cd5",
-      "timestamp": 1798761044,
-      "source": "auto",
-      "fetchedCount": 2193,
-      "matchedCount": 78,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
