@@ -773,7 +773,8 @@
     40891932,
     40891941,
     40891977,
-    40891979
+    40891979,
+    40891990
   ],
   "sentTruelancerIds": [
     655222,
@@ -980,6 +981,25 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "e072ac99-baca-4ad9-968d-7acb81062eff",
+      "jobId": 40891990,
+      "source": "freelancer",
+      "sourceKey": "40891990",
+      "jobTitle": "Maharashtra Business Data Mining",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Maharashtra-Business-Data-Mining",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Web Scraping",
+        "Data Mining",
+        "Data Entry",
+        "data mining",
+        "business email"
+      ],
+      "sentAt": 1798786868,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "655b8d6a-61d8-45c2-ac4a-c6dfc32709b3",
       "jobId": 40891979,
@@ -4345,25 +4365,19 @@
       "sentAt": 1798475713,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "60674729-18ea-4167-9616-4fc080cac791",
-      "jobId": 40883752,
-      "source": "freelancer",
-      "sourceKey": "40883752",
-      "jobTitle": "Research and Organize Contact Records",
-      "jobUrl": "https://www.freelancer.com/projects/data-management/Research-Organize-Contact-Records",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475711,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "dc993f6e-988b-462b-a78c-0ab28e4b9b42",
+      "timestamp": 1798786869,
+      "source": "auto",
+      "fetchedCount": 2136,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "aba58693-425e-4f97-b80d-55766cacbd37",
       "timestamp": 1798786720,
@@ -5347,16 +5361,6 @@
     {
       "id": "235b2180-098a-4cfd-b265-a253357483ae",
       "timestamp": 1798775194,
-      "source": "auto",
-      "fetchedCount": 2190,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "876c9841-a72c-4d52-b6b0-0db7635cb6e5",
-      "timestamp": 1798775074,
       "source": "auto",
       "fetchedCount": 2190,
       "matchedCount": 77,
