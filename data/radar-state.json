@@ -772,7 +772,8 @@
     40891828,
     40891932,
     40891941,
-    40891977
+    40891977,
+    40891979
   ],
   "sentTruelancerIds": [
     655222,
@@ -979,6 +980,22 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "655b8d6a-61d8-45c2-ac4a-c6dfc32709b3",
+      "jobId": 40891979,
+      "source": "freelancer",
+      "sourceKey": "40891979",
+      "jobTitle": "Malaysia Market Research Executive / Sale Agent: Premium Silk Products",
+      "jobUrl": "https://www.freelancer.com/projects/internet-marketing/Malaysia-Market-Research-Executive-Sale",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Lead Generation",
+        "online research"
+      ],
+      "sentAt": 1798786244,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "0322c585-a837-490b-97a4-b157a50d5e1e",
       "jobId": 40891977,
@@ -4344,26 +4361,19 @@
       "sentAt": 1798475711,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "586dd33d-3be1-4eeb-8863-264602284866",
-      "jobId": 40883750,
-      "source": "freelancer",
-      "sourceKey": "40883750",
-      "jobTitle": "Commission Sales Partner for AI Automation",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Automation",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Automation",
-        "python automation",
-        "data entry"
-      ],
-      "sentAt": 1798475710,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "83bf2df4-5e88-4c42-a7ce-0031dc791188",
+      "timestamp": 1798786245,
+      "source": "auto",
+      "fetchedCount": 2177,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "79f2ecf8-0f56-440a-a27a-dbc221e79fd7",
       "timestamp": 1798786117,
@@ -5349,16 +5359,6 @@
       "timestamp": 1798774602,
       "source": "auto",
       "fetchedCount": 2190,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "fa12b9ba-d5f7-413b-bc3c-6089fe5bd621",
-      "timestamp": 1798774476,
-      "source": "auto",
-      "fetchedCount": 2191,
       "matchedCount": 77,
       "newMatchesCount": 0,
       "sentCount": 0,
