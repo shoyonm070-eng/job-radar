@@ -4373,6 +4373,16 @@
   ],
   "scanLogs": [
     {
+      "id": "bbf4f502-76cd-4a5d-9c90-d5e9790487cc",
+      "timestamp": 1798834954,
+      "source": "auto",
+      "fetchedCount": 2131,
+      "matchedCount": 71,
+      "newMatchesCount": 0,
+      "sentCount": 0,
+      "status": "ok"
+    },
+    {
       "id": "e571f961-716f-462f-96fe-4d0e034bc87e",
       "timestamp": 1798834842,
       "source": "auto",
@@ -5357,16 +5367,6 @@
       "timestamp": 1798823311,
       "source": "auto",
       "fetchedCount": 2156,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1bf1a84c-c6c5-4f76-a35d-c90035400dab",
-      "timestamp": 1798823194,
-      "source": "auto",
-      "fetchedCount": 2151,
       "matchedCount": 74,
       "newMatchesCount": 0,
       "sentCount": 0,
