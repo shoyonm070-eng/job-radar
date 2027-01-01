@@ -769,7 +769,8 @@
     40891542,
     40891581,
     40891806,
-    40891828
+    40891828,
+    40891932
   ],
   "sentTruelancerIds": [
     655222,
@@ -976,6 +977,22 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "7aa3c8fa-7128-47e6-b3cd-374c13941617",
+      "jobId": 40891932,
+      "source": "freelancer",
+      "sourceKey": "40891932",
+      "jobTitle": "Match CCTV Records to Spreadsheet",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Match-CCTV-Records-Spreadsheet",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798782666,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "840f695b-b7dc-4f65-ba1c-deb05ef4c5a1",
       "jobId": 36359309,
@@ -4334,25 +4351,19 @@
       "sentAt": 1798475708,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5dcc175c-1c73-4c5f-a270-586d2dd6fb00",
-      "jobId": 40883614,
-      "source": "freelancer",
-      "sourceKey": "40883614",
-      "jobTitle": "Convert Scanned PDFs to Word",
-      "jobUrl": "https://www.freelancer.com/projects/content-writing/Convert-Scanned-PDFs-Word",
-      "budgetLabel": "₹600–₹1,500 INR",
-      "matchedSkills": [
-        "Data Entry",
-        "data entry"
-      ],
-      "sentAt": 1798475707,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "0ae40541-fb81-4125-9e05-ca4411ea797e",
+      "timestamp": 1798782666,
+      "source": "auto",
+      "fetchedCount": 2149,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "7a459f20-d7af-4ab1-ac93-c4acb508b508",
       "timestamp": 1798782520,
@@ -5339,16 +5350,6 @@
       "source": "auto",
       "fetchedCount": 2201,
       "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "87dbc555-27cc-418c-906f-bd9ab76f6229",
-      "timestamp": 1798770757,
-      "source": "auto",
-      "fetchedCount": 2194,
-      "matchedCount": 78,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
