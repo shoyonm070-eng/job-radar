@@ -971,9 +971,26 @@
     "him:93159953",
     "fdw:28303760",
     "fdw:339585019",
-    "him:803570302"
+    "him:803570302",
+    "fdw:363207390"
   ],
   "deliveryHistory": [
+    {
+      "id": "251bcad2-c521-4377-addc-89b52c9bf22c",
+      "jobId": 363207390,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:363207390",
+      "jobTitle": "Technical Product Manager, Data Extraction & Document Intelligence — Chronograph",
+      "jobUrl": "https://4dayweek.io/job/technical-product-manager-data-extraction-and-document-intelligence-at-chronograph-8b172953",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "data extraction"
+      ],
+      "sentAt": 1798776159,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "2f116628-ff27-4fbd-8501-0bef47339f04",
       "jobId": 40891828,
@@ -4332,26 +4349,19 @@
       "sentAt": 1798475706,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9df17d4c-cf07-4a84-bcbb-f2e584c1bade",
-      "jobId": 40883561,
-      "source": "freelancer",
-      "sourceKey": "40883561",
-      "jobTitle": "Python Developer",
-      "jobUrl": "https://www.freelancer.com/projects/fastapi/Python-Developer-40883561",
-      "budgetLabel": "₹1,500–₹12,500 INR",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798475704,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "4b5c5e4d-7ed2-4d7a-b14c-b68a5f0b1092",
+      "timestamp": 1798776160,
+      "source": "auto",
+      "fetchedCount": 2188,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "4df49bcf-4335-486a-a5c8-6241cc93f483",
       "timestamp": 1798776065,
@@ -5335,16 +5345,6 @@
     {
       "id": "1b470888-52a6-4363-af01-17ef8d8f16dd",
       "timestamp": 1798764283,
-      "source": "auto",
-      "fetchedCount": 2192,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "184517d6-b000-488c-bb82-d0e30de9e3a2",
-      "timestamp": 1798764159,
       "source": "auto",
       "fetchedCount": 2192,
       "matchedCount": 77,
