@@ -780,7 +780,8 @@
     40892291,
     40892393,
     40892524,
-    40892570
+    40892570,
+    40892622
   ],
   "sentTruelancerIds": [
     655222,
@@ -987,6 +988,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "3bb32cdb-44a2-45ff-8dab-b9210345ea3f",
+      "jobId": 40892622,
+      "source": "freelancer",
+      "sourceKey": "40892622",
+      "jobTitle": "Product Research and Data Gentry",
+      "jobUrl": "https://www.freelancer.com/projects/administrative-support/Product-Research-Data-Gentry",
+      "budgetLabel": "$15–$25 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "online research",
+        "data entry"
+      ],
+      "sentAt": 1798831807,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "fd6fedb9-d4a9-4993-976c-f778e8036638",
       "jobId": 40892570,
@@ -4351,29 +4369,19 @@
       "sentAt": 1798475821,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4ab528e1-0b62-4610-bdcc-eaf5ac7b5dc9",
-      "jobId": 40878809,
-      "source": "freelancer",
-      "sourceKey": "40878809",
-      "jobTitle": "High-Volume Google Search Data Scraper",
-      "jobUrl": "https://www.freelancer.com/projects/data-scraping/High-Volume-Google-Search-Data",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Scraping",
-        "Python",
-        "web scraping",
-        "data scraping",
-        "scraping"
-      ],
-      "sentAt": 1798475819,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bd27e150-c617-4c9c-8a56-3196820b3020",
+      "timestamp": 1798831807,
+      "source": "auto",
+      "fetchedCount": 2128,
+      "matchedCount": 73,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "9ce1189b-4832-4000-9bf8-d133a398d90c",
       "timestamp": 1798831718,
@@ -5359,16 +5367,6 @@
       "timestamp": 1798820203,
       "source": "auto",
       "fetchedCount": 2153,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "78be3985-31cd-49e4-945b-3ab99c8bd0b1",
-      "timestamp": 1798820123,
-      "source": "auto",
-      "fetchedCount": 2154,
       "matchedCount": 74,
       "newMatchesCount": 0,
       "sentCount": 0,
