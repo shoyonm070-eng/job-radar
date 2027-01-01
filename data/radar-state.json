@@ -988,9 +988,26 @@
     "fdw:363207390",
     "fdw:36359309",
     "fdw:149692418",
-    "fdw:62135086"
+    "fdw:62135086",
+    "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "004705b1-1e5a-41ff-9016-3d657cb19bd5",
+      "jobId": 256232110,
+      "source": "himalayas",
+      "sourceKey": "him:256232110",
+      "jobTitle": "Data Mining Ideation Specialist — MedReview Inc.",
+      "jobUrl": "https://himalayas.app/companies/medreview-inc/jobs/data-mining-ideation-specialist?utm_source=api",
+      "budgetLabel": "USD 90,000–110,000/annual",
+      "matchedSkills": [
+        "Data Mining",
+        "data mining"
+      ],
+      "sentAt": 1798845158,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5509208b-517c-46a7-ad88-213db4a09a39",
       "jobId": 62135086,
@@ -4346,27 +4363,19 @@
       "sentAt": 1798475825,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "496a52a0-16b8-4a89-ad66-7b62a13cdcb4",
-      "jobId": 40880066,
-      "source": "freelancer",
-      "sourceKey": "40880066",
-      "jobTitle": "Copy Website Text to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880066",
-      "budgetLabel": "$8–$15 USD/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction",
-        "data entry"
-      ],
-      "sentAt": 1798475824,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "03a34714-c95d-4a4d-a379-8f58da3de175",
+      "timestamp": 1798845159,
+      "source": "auto",
+      "fetchedCount": 2134,
+      "matchedCount": 71,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "7df51f26-2c33-4437-88d7-50c927c0473b",
       "timestamp": 1798845045,
@@ -5353,16 +5362,6 @@
       "source": "auto",
       "fetchedCount": 2127,
       "matchedCount": 73,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "119f6ddd-3aa6-4583-99df-743c40f93d8c",
-      "timestamp": 1798833276,
-      "source": "auto",
-      "fetchedCount": 2128,
-      "matchedCount": 74,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
