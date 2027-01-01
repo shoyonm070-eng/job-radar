@@ -778,7 +778,8 @@
     40892068,
     40892231,
     40892291,
-    40892393
+    40892393,
+    40892524
   ],
   "sentTruelancerIds": [
     655222,
@@ -985,6 +986,22 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "590d002c-4d4f-4c2a-b49e-1492d1858f70",
+      "jobId": 40892524,
+      "source": "freelancer",
+      "sourceKey": "40892524",
+      "jobTitle": "Remote Data Entry Opportunities Peru",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Remote-Data-Entry-Opportunities-Peru",
+      "budgetLabel": "$25–$50 USD/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798826212,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ae70cdb9-94a5-4880-9ac1-244be1e95dd2",
       "jobId": 40892393,
@@ -4356,25 +4373,19 @@
       "sentAt": 1798475818,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "cb08a8d0-8a5a-4964-924d-4ccc37d47eb9",
-      "jobId": 40883840,
-      "source": "freelancer",
-      "sourceKey": "40883840",
-      "jobTitle": "Field Sales Executive (Doctor-to-Doctor / Clinics & Hospitals) – Fixed Monthly Pay + Incentives",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Field-Sales-Executive-Doctor-Doctor",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475717,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "aa9832e4-0377-4443-b841-e2a722294a56",
+      "timestamp": 1798826213,
+      "source": "auto",
+      "fetchedCount": 2144,
+      "matchedCount": 74,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "3f7049ad-77c9-4dfc-b2b4-d0d54ee1e5cf",
       "timestamp": 1798826074,
@@ -5358,16 +5369,6 @@
     {
       "id": "7cd2bb9a-0c60-41a4-a248-ddd052495b65",
       "timestamp": 1798814552,
-      "source": "auto",
-      "fetchedCount": 2153,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "59cc3144-d2fb-495d-bb40-9cecc23cae1e",
-      "timestamp": 1798814451,
       "source": "auto",
       "fetchedCount": 2153,
       "matchedCount": 74,
