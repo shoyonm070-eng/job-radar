@@ -779,7 +779,8 @@
     40892231,
     40892291,
     40892393,
-    40892524
+    40892524,
+    40892570
   ],
   "sentTruelancerIds": [
     655222,
@@ -986,6 +987,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "fd6fedb9-d4a9-4993-976c-f778e8036638",
+      "jobId": 40892570,
+      "source": "freelancer",
+      "sourceKey": "40892570",
+      "jobTitle": "Smart Price Tracker & Deals App",
+      "jobUrl": "https://www.freelancer.com/projects/flutter/Smart-Price-Tracker-Deals-App",
+      "budgetLabel": "₹600–₹1,500 INR",
+      "matchedSkills": [
+        "Data Scraping",
+        "Python",
+        "scraping"
+      ],
+      "sentAt": 1798828112,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "590d002c-4d4f-4c2a-b49e-1492d1858f70",
       "jobId": 40892524,
@@ -4353,29 +4371,19 @@
       "sentAt": 1798475819,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9524bc2c-c7ac-4c98-9cd0-6bacfda0b1f5",
-      "jobId": 40878712,
-      "source": "freelancer",
-      "sourceKey": "40878712",
-      "jobTitle": "Automate End-to-End Playwright Flow - 22/12/2026 01:44 EST",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Automate-End-End-Playwright-Flow",
-      "budgetLabel": "₹100–₹400 INR/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Automation",
-        "web scraping",
-        "scraping",
-        "python web scraping",
-        "python automation"
-      ],
-      "sentAt": 1798475818,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bcf862ba-9af4-407e-b84b-1b86f43c7603",
+      "timestamp": 1798828113,
+      "source": "auto",
+      "fetchedCount": 2159,
+      "matchedCount": 74,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "223cb42f-dcce-4248-9f45-cc020b1b2b08",
       "timestamp": 1798827994,
@@ -5359,16 +5367,6 @@
     {
       "id": "00dd8069-6350-4eb4-8f60-cd784fa8e7ad",
       "timestamp": 1798816475,
-      "source": "auto",
-      "fetchedCount": 2151,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "ce55e545-82a8-442f-ae60-805530f06e29",
-      "timestamp": 1798816352,
       "source": "auto",
       "fetchedCount": 2151,
       "matchedCount": 74,
