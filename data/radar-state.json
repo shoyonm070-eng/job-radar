@@ -774,7 +774,8 @@
     40891941,
     40891977,
     40891979,
-    40891990
+    40891990,
+    40892068
   ],
   "sentTruelancerIds": [
     655222,
@@ -981,6 +982,22 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "2d62262a-edab-4bce-9fa2-51dd9e002219",
+      "jobId": 40892068,
+      "source": "freelancer",
+      "sourceKey": "40892068",
+      "jobTitle": "Invoice Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Invoice-Data-Entry-Excel-40892068",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798793795,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e072ac99-baca-4ad9-968d-7acb81062eff",
       "jobId": 40891990,
@@ -4349,25 +4366,19 @@
       "sentAt": 1798475714,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "5efaf575-3d51-4070-bd28-15a4ef9b483e",
-      "jobId": 40883774,
-      "source": "freelancer",
-      "sourceKey": "40883774",
-      "jobTitle": "Sales Executive for Web Development Leads",
-      "jobUrl": "https://www.freelancer.com/projects/sales/Sales-Executive-for-Web-Development-40883774",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475713,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "d078f7de-8e1b-43f0-8606-09c4768a03c1",
+      "timestamp": 1798793795,
+      "source": "auto",
+      "fetchedCount": 2168,
+      "matchedCount": 81,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "6ac6fcbd-e558-4ed4-b0c9-bdddaa6792a1",
       "timestamp": 1798793675,
@@ -5353,16 +5364,6 @@
       "timestamp": 1798782277,
       "source": "auto",
       "fetchedCount": 2187,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "735101f2-0499-4354-a440-ac6a6be485f7",
-      "timestamp": 1798782174,
-      "source": "auto",
-      "fetchedCount": 2195,
       "matchedCount": 77,
       "newMatchesCount": 0,
       "sentCount": 0,
