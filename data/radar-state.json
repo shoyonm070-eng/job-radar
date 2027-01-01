@@ -771,7 +771,8 @@
     40891806,
     40891828,
     40891932,
-    40891941
+    40891941,
+    40891977
   ],
   "sentTruelancerIds": [
     655222,
@@ -978,6 +979,27 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "0322c585-a837-490b-97a4-b157a50d5e1e",
+      "jobId": 40891977,
+      "source": "freelancer",
+      "sourceKey": "40891977",
+      "jobTitle": "Python / Playwright Developer for Form Testing and Windows Installer",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Python-Playwright-Developer-for-Form",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "playwright",
+        "web scraping",
+        "python web scraping",
+        "python automation"
+      ],
+      "sentAt": 1798785994,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5d7c13c3-4814-4c46-a334-cdf9a1c527e5",
       "jobId": 40891941,
@@ -4339,24 +4361,19 @@
       "sentAt": 1798475710,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "9720152c-1d6f-4246-a369-f1ff7c9cb96c",
-      "jobId": 40883646,
-      "source": "freelancer",
-      "sourceKey": "40883646",
-      "jobTitle": "Sales Data Trends Analysis",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Sales-Data-Trends-Analysis",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475709,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "efd63dc7-8245-4bdd-b62f-a0011d55c756",
+      "timestamp": 1798785995,
+      "source": "auto",
+      "fetchedCount": 2178,
+      "matchedCount": 80,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "9547462f-d778-47cb-86dd-265753c1351e",
       "timestamp": 1798785875,
@@ -5342,16 +5359,6 @@
       "timestamp": 1798774354,
       "source": "auto",
       "fetchedCount": 2192,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "dd7f4036-6b7b-420c-b6e5-faaec324fabe",
-      "timestamp": 1798774274,
-      "source": "auto",
-      "fetchedCount": 2180,
       "matchedCount": 77,
       "newMatchesCount": 0,
       "sentCount": 0,
