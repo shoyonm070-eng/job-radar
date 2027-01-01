@@ -777,7 +777,8 @@
     40891990,
     40892068,
     40892231,
-    40892291
+    40892291,
+    40892393
   ],
   "sentTruelancerIds": [
     655222,
@@ -984,6 +985,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "ae70cdb9-94a5-4880-9ac1-244be1e95dd2",
+      "jobId": 40892393,
+      "source": "freelancer",
+      "sourceKey": "40892393",
+      "jobTitle": "Accurate PDF Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Accurate-PDF-Data-Entry-Excel",
+      "budgetLabel": "$250–$750 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798818395,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "ba687393-d2a2-472a-a4f0-e6d5643e49d9",
       "jobId": 40892291,
@@ -4354,25 +4372,19 @@
       "sentAt": 1798475717,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "cda38428-fb80-46a6-8fe2-3b51a3bfc0a3",
-      "jobId": 40883810,
-      "source": "freelancer",
-      "sourceKey": "40883810",
-      "jobTitle": "Find Australian clients for Dynamic Soft web and software projects",
-      "jobUrl": "https://www.freelancer.com/projects/business-development/Find-Australian-clients-for-Dynamic",
-      "budgetLabel": "$250–$1,500 AUD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475716,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "8e777107-87d2-442b-a396-197221884bd0",
+      "timestamp": 1798818396,
+      "source": "auto",
+      "fetchedCount": 2147,
+      "matchedCount": 74,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "a50ef349-e111-46ec-b0f3-221ccd2dfbad",
       "timestamp": 1798818276,
@@ -5359,16 +5371,6 @@
       "source": "auto",
       "fetchedCount": 2165,
       "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "05200fe2-0f2c-4796-83c5-ff45023c77e4",
-      "timestamp": 1798806658,
-      "source": "auto",
-      "fetchedCount": 2166,
-      "matchedCount": 78,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
