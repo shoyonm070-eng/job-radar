@@ -770,7 +770,8 @@
     40891581,
     40891806,
     40891828,
-    40891932
+    40891932,
+    40891941
   ],
   "sentTruelancerIds": [
     655222,
@@ -977,6 +978,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "5d7c13c3-4814-4c46-a334-cdf9a1c527e5",
+      "jobId": 40891941,
+      "source": "freelancer",
+      "sourceKey": "40891941",
+      "jobTitle": "Enter Contact Details From Scans",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Enter-Contact-Details-From-Scans",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "extract"
+      ],
+      "sentAt": 1798783721,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "7aa3c8fa-7128-47e6-b3cd-374c13941617",
       "jobId": 40891932,
@@ -4336,24 +4354,19 @@
       "sentAt": 1798475709,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "8b88c150-3f39-4cc6-ae82-6daf08c1ae96",
-      "jobId": 40883640,
-      "source": "freelancer",
-      "sourceKey": "40883640",
-      "jobTitle": "Build WhatsApp Automation",
-      "jobUrl": "https://www.freelancer.com/projects/automation/Build-WhatsApp-Automation",
-      "budgetLabel": "£10–£20 GBP",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475708,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "45b1c511-01ed-4aab-860c-8a85660bdb27",
+      "timestamp": 1798783722,
+      "source": "auto",
+      "fetchedCount": 2185,
+      "matchedCount": 79,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "530ed963-0906-4c9b-a12f-47ad31fc80bb",
       "timestamp": 1798783599,
@@ -5337,16 +5350,6 @@
     {
       "id": "9c767251-fcde-4209-a6bb-6e1d71beba0b",
       "timestamp": 1798771958,
-      "source": "auto",
-      "fetchedCount": 2193,
-      "matchedCount": 78,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1a184f48-ba34-40a0-822b-0f7966a33a12",
-      "timestamp": 1798771854,
       "source": "auto",
       "fetchedCount": 2193,
       "matchedCount": 78,
