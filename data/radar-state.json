@@ -781,7 +781,8 @@
     40892393,
     40892524,
     40892570,
-    40892622
+    40892622,
+    40892648
   ],
   "sentTruelancerIds": [
     655222,
@@ -988,6 +989,22 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "402d4062-35ed-4c7c-be3c-52dbbb39b598",
+      "jobId": 40892648,
+      "source": "freelancer",
+      "sourceKey": "40892648",
+      "jobTitle": "Irish healthcare business Developer",
+      "jobUrl": "https://www.freelancer.com/projects/business-development/Irish-healthcare-business-Developer",
+      "budgetLabel": "€6–€12 EUR/hr",
+      "matchedSkills": [
+        "Lead Generation",
+        "contact lists"
+      ],
+      "sentAt": 1798832673,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "3bb32cdb-44a2-45ff-8dab-b9210345ea3f",
       "jobId": 40892622,
@@ -4352,26 +4369,19 @@
       "sentAt": 1798475822,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "d12eb417-20b6-4d3f-88e0-ea8dc0acea42",
-      "jobId": 138115769,
-      "source": "workable",
-      "sourceKey": "wk:138115769",
-      "jobTitle": "Senior Python Engineer (Django & Web Automation) — SPD Technology",
-      "jobUrl": "https://jobs.workable.com/view/kSpf7RvcPBPAYAW5WUXZQc/remote-senior-python-engineer-(django-%26-web-automation)-in-ukraine-at-spd-technology",
-      "budgetLabel": "$0 USD",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798475821,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "b178ce51-53f8-43a1-a717-7dce5f86698b",
+      "timestamp": 1798832674,
+      "source": "auto",
+      "fetchedCount": 2128,
+      "matchedCount": 74,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "77ba4b19-241f-4059-87ca-fdbdab3146fc",
       "timestamp": 1798832557,
@@ -5357,16 +5367,6 @@
       "timestamp": 1798821180,
       "source": "auto",
       "fetchedCount": 2132,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "1cbdd378-bdd4-4efa-b48c-161a04288de1",
-      "timestamp": 1798821051,
-      "source": "auto",
-      "fetchedCount": 2145,
       "matchedCount": 74,
       "newMatchesCount": 0,
       "sentCount": 0,
