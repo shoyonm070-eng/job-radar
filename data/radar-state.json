@@ -986,9 +986,41 @@
     "fdw:339585019",
     "him:803570302",
     "fdw:363207390",
-    "fdw:36359309"
+    "fdw:36359309",
+    "fdw:149692418",
+    "fdw:62135086"
   ],
   "deliveryHistory": [
+    {
+      "id": "5509208b-517c-46a7-ad88-213db4a09a39",
+      "jobId": 62135086,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:62135086",
+      "jobTitle": "Lead Data & AI Architect — Zühlke",
+      "jobUrl": "https://4dayweek.io/job/lead-data-and-ai-architect-at-zuhlke-76f4e780",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "lead data"
+      ],
+      "sentAt": 1798835467,
+      "mode": "auto",
+      "status": "sent"
+    },
+    {
+      "id": "d6393797-97de-4368-af48-5bcdc902fe39",
+      "jobId": 149692418,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:149692418",
+      "jobTitle": "Lead Data & AI Architect — Zühlke",
+      "jobUrl": "https://4dayweek.io/job/lead-data-and-ai-architect-at-zuhlke-36e460d4",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "lead data"
+      ],
+      "sentAt": 1798835466,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "402d4062-35ed-4c7c-be3c-52dbbb39b598",
       "jobId": 40892648,
@@ -4332,46 +4364,19 @@
       "sentAt": 1798475824,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e5f008d4-33d6-41cd-a752-5bffac91d23a",
-      "jobId": 40880039,
-      "source": "freelancer",
-      "sourceKey": "40880039",
-      "jobTitle": "Copy Website Text to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel",
-      "budgetLabel": "₹750–₹1,250 INR/hr",
-      "matchedSkills": [
-        "Data Extraction",
-        "Data Entry",
-        "data extraction",
-        "data entry"
-      ],
-      "sentAt": 1798475823,
-      "mode": "auto",
-      "status": "sent"
-    },
-    {
-      "id": "c3e8726e-4e39-4f64-b73f-e1f218c30a1b",
-      "jobId": 40879909,
-      "source": "freelancer",
-      "sourceKey": "40879909",
-      "jobTitle": "Ultra-Fast Depop Discord Listing Bot",
-      "jobUrl": "https://www.freelancer.com/projects/bot-development/Ultra-Fast-Depop-Discord-Listing",
-      "budgetLabel": "€30–€80 EUR",
-      "matchedSkills": [
-        "Web Scraping",
-        "Automation",
-        "web scraping",
-        "scraping",
-        "python automation"
-      ],
-      "sentAt": 1798475822,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c7ba8c98-53b7-4aa4-b446-176fce03b0d1",
+      "timestamp": 1798835468,
+      "source": "auto",
+      "fetchedCount": 2119,
+      "matchedCount": 73,
+      "newMatchesCount": 2,
+      "sentCount": 2,
+      "status": "ok"
+    },
     {
       "id": "cd84126e-90ca-4837-bf9c-6b62024f11dd",
       "timestamp": 1798835320,
@@ -5357,16 +5362,6 @@
       "timestamp": 1798823796,
       "source": "auto",
       "fetchedCount": 2156,
-      "matchedCount": 74,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "437ba357-a9e4-4bcb-a997-a03b0eac4627",
-      "timestamp": 1798823685,
-      "source": "auto",
-      "fetchedCount": 2144,
       "matchedCount": 74,
       "newMatchesCount": 0,
       "sentCount": 0,
