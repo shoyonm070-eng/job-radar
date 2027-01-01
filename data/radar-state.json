@@ -775,7 +775,8 @@
     40891977,
     40891979,
     40891990,
-    40892068
+    40892068,
+    40892231
   ],
   "sentTruelancerIds": [
     655222,
@@ -982,6 +983,23 @@
     "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "5cf08d2d-3198-4b08-a226-030edb9aa16b",
+      "jobId": 40892231,
+      "source": "freelancer",
+      "sourceKey": "40892231",
+      "jobTitle": "JSON to CSV converter with detailed audit and pending task management exe",
+      "jobUrl": "https://www.freelancer.com/projects/software-development/JSON-CSV-converter-with-detailed",
+      "budgetLabel": "₹1,500–₹12,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Python",
+        "to csv"
+      ],
+      "sentAt": 1798806040,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "2d62262a-edab-4bce-9fa2-51dd9e002219",
       "jobId": 40892068,
@@ -4350,25 +4368,19 @@
       "sentAt": 1798475715,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "701e6c37-13ff-4b84-869b-b2d32b83ed69",
-      "jobId": 40883775,
-      "source": "freelancer",
-      "sourceKey": "40883775",
-      "jobTitle": "URGENT — Needed Now! Sales Representatives Wanted — Earn ¥20,000 Per AI Music Video Sold",
-      "jobUrl": "https://www.freelancer.com/projects/sales/URGENT-Needed-Now-Sales-Representatives",
-      "budgetLabel": "$124–$125 USD",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475714,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c652037a-ce83-41a1-a794-ac61625e460d",
+      "timestamp": 1798806041,
+      "source": "auto",
+      "fetchedCount": 2158,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "da711bd4-8f96-4c3f-9469-c4a882071e1b",
       "timestamp": 1798805928,
@@ -5354,16 +5366,6 @@
       "timestamp": 1798794398,
       "source": "auto",
       "fetchedCount": 2169,
-      "matchedCount": 81,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3bc2148d-93d3-447b-ad1a-c7454dc31824",
-      "timestamp": 1798794277,
-      "source": "auto",
-      "fetchedCount": 2170,
       "matchedCount": 81,
       "newMatchesCount": 0,
       "sentCount": 0,
