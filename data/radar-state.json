@@ -972,9 +972,25 @@
     "fdw:28303760",
     "fdw:339585019",
     "him:803570302",
-    "fdw:363207390"
+    "fdw:363207390",
+    "fdw:36359309"
   ],
   "deliveryHistory": [
+    {
+      "id": "840f695b-b7dc-4f65-ba1c-deb05ef4c5a1",
+      "jobId": 36359309,
+      "source": "fourdayweek",
+      "sourceKey": "fdw:36359309",
+      "jobTitle": "Technical Project Lead - Data and Analytics — Collectiv",
+      "jobUrl": "https://4dayweek.io/job/technical-project-lead-data-and-analytics-at-collectiv-c15b1cd8",
+      "budgetLabel": "$0 USD",
+      "matchedSkills": [
+        "lead data"
+      ],
+      "sentAt": 1798777721,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "251bcad2-c521-4377-addc-89b52c9bf22c",
       "jobId": 363207390,
@@ -4334,24 +4350,19 @@
       "sentAt": 1798475707,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "00be66b2-274a-49a3-9568-6773f85cdbfd",
-      "jobId": 40883613,
-      "source": "freelancer",
-      "sourceKey": "40883613",
-      "jobTitle": "CAN bus, CAN FD, LIN, CANoe, CANalyzer, Vector, ECU diagnostics, UDS, OBD-II, J1939, DBC, LDF, CAN log analysis, CAN decoding, reverse engineering, automotive diagnostics, embedded systems, Python, remote, freelance.",
-      "jobUrl": "https://www.freelancer.com/projects/automotive/CAN-bus-CAN-LIN-CANoe",
-      "budgetLabel": "€8–€30 EUR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475706,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "cb642274-f05e-4960-952d-79ee761fc043",
+      "timestamp": 1798777722,
+      "source": "auto",
+      "fetchedCount": 2190,
+      "matchedCount": 78,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "b626b6ed-6d84-4206-9fc2-36e78d8bd5df",
       "timestamp": 1798777595,
@@ -5335,16 +5346,6 @@
     {
       "id": "5f2c8401-9bf5-46fd-a310-1d740777d2d8",
       "timestamp": 1798765956,
-      "source": "auto",
-      "fetchedCount": 2194,
-      "matchedCount": 77,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "204a3cb5-f6b9-40c7-8fbb-5bd06f9ded30",
-      "timestamp": 1798765842,
       "source": "auto",
       "fetchedCount": 2194,
       "matchedCount": 77,
