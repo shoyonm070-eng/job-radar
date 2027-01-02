@@ -792,7 +792,8 @@
     40893076,
     40893081,
     40893090,
-    40893106
+    40893106,
+    40893008
   ],
   "sentTruelancerIds": [
     655222,
@@ -1002,6 +1003,24 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "e095f8f6-9dda-4db7-af06-4df9ab755100",
+      "jobId": 40893008,
+      "source": "freelancer",
+      "sourceKey": "40893008",
+      "jobTitle": "PDF Tables to Excel Conversion",
+      "jobUrl": "https://www.freelancer.com/projects/data-analysis/PDF-Tables-Excel-Conversion-40893008",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "tables to excel",
+        "data entry"
+      ],
+      "sentAt": 1798875642,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "252b15a5-5975-46aa-90d6-b8b730147098",
       "jobId": 40893106,
@@ -4357,24 +4376,19 @@
       "sentAt": 1798475839,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "072ba2be-1eec-45c7-8dfa-d39222fb4276",
-      "jobId": 40881715,
-      "source": "freelancer",
-      "sourceKey": "40881715",
-      "jobTitle": "Build Bullion Trading ERP and Apps",
-      "jobUrl": "https://www.freelancer.com/projects/full-stack-development/Build-Bullion-Trading-ERP-Apps",
-      "budgetLabel": "₹12,500–₹37,500 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475837,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "6f0e7612-e4be-4253-a963-71cde583c336",
+      "timestamp": 1798875643,
+      "source": "auto",
+      "fetchedCount": 2100,
+      "matchedCount": 69,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "affeeb62-567a-419f-83fe-343be885f300",
       "timestamp": 1798875513,
@@ -5360,16 +5374,6 @@
       "timestamp": 1798864115,
       "source": "auto",
       "fetchedCount": 2116,
-      "matchedCount": 69,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "6cfb40af-18ec-40ae-94b0-eb53cbd7c293",
-      "timestamp": 1798863996,
-      "source": "auto",
-      "fetchedCount": 2119,
       "matchedCount": 69,
       "newMatchesCount": 0,
       "sentCount": 0,
