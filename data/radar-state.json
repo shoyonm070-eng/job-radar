@@ -800,7 +800,8 @@
     40893363,
     40893506,
     40893546,
-    40893560
+    40893560,
+    40893554
   ],
   "sentTruelancerIds": [
     655222,
@@ -1011,6 +1012,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "78ce189c-7a24-4cd1-b44f-5b66b559b1e0",
+      "jobId": 40893554,
+      "source": "freelancer",
+      "sourceKey": "40893554",
+      "jobTitle": "Accurate Typing and Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/copy-typing/Accurate-Typing-Data-Entry-40893554",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798899045,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "4e0f256c-2062-476a-a48b-ccb8f17a1134",
       "jobId": 40893560,
@@ -4385,26 +4402,19 @@
       "sentAt": 1798475955,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "2c6af5c3-8131-4037-af38-982df471eb60",
-      "jobId": 663099,
-      "source": "truelancer",
-      "sourceKey": "tl:663099",
-      "jobTitle": "Python API Automation",
-      "jobUrl": "https://www.truelancer.com/freelance-project/python-api-automation-663099",
-      "budgetLabel": "₹500 INR",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798475954,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "bf397d04-ad0c-480c-b8ba-e062e870913a",
+      "timestamp": 1798899046,
+      "source": "auto",
+      "fetchedCount": 2098,
+      "matchedCount": 68,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "1644e11b-8d57-48bb-8c88-fa1b09ea778a",
       "timestamp": 1798898918,
@@ -5390,16 +5400,6 @@
       "timestamp": 1798887657,
       "source": "auto",
       "fetchedCount": 2064,
-      "matchedCount": 67,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "09d1550f-ac94-432e-b0bf-4926817812bc",
-      "timestamp": 1798887516,
-      "source": "auto",
-      "fetchedCount": 2104,
       "matchedCount": 67,
       "newMatchesCount": 0,
       "sentCount": 0,
