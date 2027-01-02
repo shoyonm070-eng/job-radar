@@ -788,7 +788,8 @@
     40892941,
     40892973,
     40893002,
-    40893044
+    40893044,
+    40893076
   ],
   "sentTruelancerIds": [
     655222,
@@ -998,6 +999,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "32d30dbc-f8af-4787-96a9-65a2e5da6a8e",
+      "jobId": 40893076,
+      "source": "freelancer",
+      "sourceKey": "40893076",
+      "jobTitle": "Enter Sales Invoices in Tally",
+      "jobUrl": "https://www.freelancer.com/projects/accounting/Enter-Sales-Invoices-Tally-40893076",
+      "budgetLabel": "₹100–₹400 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798871201,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "0ac694c9-ce7b-46c4-9f1d-9d96dffa3a3e",
       "jobId": 40893044,
@@ -4349,24 +4366,19 @@
       "sentAt": 1798475834,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "52e59ff2-3b9d-47d9-8e8e-475b6e36f7fc",
-      "jobId": 40881086,
-      "source": "freelancer",
-      "sourceKey": "40881086",
-      "jobTitle": "ML Robotics Surat Mumbai",
-      "jobUrl": "https://www.freelancer.com/projects/computer-vision/Robotics-Surat-Mumbai",
-      "budgetLabel": "$250–$750 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475833,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "c12f50eb-4b87-4746-a5fe-a0031f0f8c03",
+      "timestamp": 1798871202,
+      "source": "auto",
+      "fetchedCount": 2107,
+      "matchedCount": 67,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "95c1021c-0612-4b55-81e2-17c5619dc412",
       "timestamp": 1798871076,
@@ -5352,16 +5364,6 @@
       "timestamp": 1798859693,
       "source": "auto",
       "fetchedCount": 2062,
-      "matchedCount": 69,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "b3755d3c-3732-4916-bfd1-917eca713d5e",
-      "timestamp": 1798859554,
-      "source": "auto",
-      "fetchedCount": 2131,
       "matchedCount": 69,
       "newMatchesCount": 0,
       "sentCount": 0,
