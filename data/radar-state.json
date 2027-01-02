@@ -787,7 +787,8 @@
     40892889,
     40892941,
     40892973,
-    40893002
+    40893002,
+    40893044
   ],
   "sentTruelancerIds": [
     655222,
@@ -997,6 +998,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "0ac694c9-ce7b-46c4-9f1d-9d96dffa3a3e",
+      "jobId": 40893044,
+      "source": "freelancer",
+      "sourceKey": "40893044",
+      "jobTitle": "Part-Time Data Entry Support",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Part-Time-Data-Entry-Support-40893044",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798869057,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "157530ab-19c9-4756-99b4-c074ed187d54",
       "jobId": 40893002,
@@ -4347,24 +4364,19 @@
       "sentAt": 1798475833,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "bde274c9-c954-4784-8958-328609b4dedb",
-      "jobId": 40880654,
-      "source": "freelancer",
-      "sourceKey": "40880654",
-      "jobTitle": "AI Platform Development on AWS",
-      "jobUrl": "https://www.freelancer.com/projects/ai-development/Platform-Development-AWS",
-      "budgetLabel": "₹37,500–₹75,000 INR",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475831,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "8caf6ec8-bcb0-4437-af23-f1fac3604d3e",
+      "timestamp": 1798869058,
+      "source": "auto",
+      "fetchedCount": 2102,
+      "matchedCount": 67,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "f6d0b2de-594b-475c-b226-022ca0314afa",
       "timestamp": 1798868914,
@@ -5350,16 +5362,6 @@
       "timestamp": 1798857399,
       "source": "auto",
       "fetchedCount": 2133,
-      "matchedCount": 69,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c9c9b8ee-c692-46ef-bf71-a2bab8e17730",
-      "timestamp": 1798857292,
-      "source": "auto",
-      "fetchedCount": 2103,
       "matchedCount": 69,
       "newMatchesCount": 0,
       "sentCount": 0,
