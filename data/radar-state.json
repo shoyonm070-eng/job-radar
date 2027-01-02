@@ -799,7 +799,8 @@
     40893233,
     40893363,
     40893506,
-    40893546
+    40893546,
+    40893560
   ],
   "sentTruelancerIds": [
     655222,
@@ -1010,6 +1011,23 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "4e0f256c-2062-476a-a48b-ccb8f17a1134",
+      "jobId": 40893560,
+      "source": "freelancer",
+      "sourceKey": "40893560",
+      "jobTitle": "Voice-Controlled Excel Expense Automation",
+      "jobUrl": "https://www.freelancer.com/projects/automation/Voice-Controlled-Excel-Expense",
+      "budgetLabel": "$10–$30 USD",
+      "matchedSkills": [
+        "Automation",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798898917,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "71efada2-1cf5-447c-8d6f-695b97b8c659",
       "jobId": 40893546,
@@ -4384,24 +4402,19 @@
       "sentAt": 1798475954,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "4b43347e-688b-48ac-92a6-96443cc5b9f0",
-      "jobId": 662504,
-      "source": "truelancer",
-      "sourceKey": "tl:662504",
-      "jobTitle": "Hiring Freelance Developers for AI & Web Projects",
-      "jobUrl": "https://www.truelancer.com/freelance-project/hiring-freelance-developers-for-ai-web-projects-662504",
-      "budgetLabel": "$10 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475953,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "1644e11b-8d57-48bb-8c88-fa1b09ea778a",
+      "timestamp": 1798898918,
+      "source": "auto",
+      "fetchedCount": 2099,
+      "matchedCount": 67,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "78257793-3006-4676-ba28-a807f56b853a",
       "timestamp": 1798898795,
@@ -5385,16 +5398,6 @@
     {
       "id": "09d1550f-ac94-432e-b0bf-4926817812bc",
       "timestamp": 1798887516,
-      "source": "auto",
-      "fetchedCount": 2104,
-      "matchedCount": 67,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3c6d19cf-96f2-41cd-8935-fad3b7e8c0f4",
-      "timestamp": 1798887396,
       "source": "auto",
       "fetchedCount": 2104,
       "matchedCount": 67,
