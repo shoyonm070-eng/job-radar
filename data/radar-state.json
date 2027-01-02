@@ -789,7 +789,8 @@
     40892973,
     40893002,
     40893044,
-    40893076
+    40893076,
+    40893081
   ],
   "sentTruelancerIds": [
     655222,
@@ -999,6 +1000,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "1bea36ce-6fa0-4abf-887c-318361c1961b",
+      "jobId": 40893081,
+      "source": "freelancer",
+      "sourceKey": "40893081",
+      "jobTitle": "Part-Time Customer Data Entry",
+      "jobUrl": "https://www.freelancer.com/projects/google-sheets/Part-Time-Customer-Data-Entry-40893081",
+      "budgetLabel": "₹400–₹750 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798871317,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "32d30dbc-f8af-4787-96a9-65a2e5da6a8e",
       "jobId": 40893076,
@@ -4350,25 +4367,19 @@
       "sentAt": 1798475835,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "77f67c00-86d8-4416-ad58-99c363f7884b",
-      "jobId": 40881342,
-      "source": "freelancer",
-      "sourceKey": "40881342",
-      "jobTitle": "I need usa only agents to generate their own inbound leads by using our proven blueprint, and fill out the provided forms and submit customer orders for cable. Internet and home phone services, including their homes or apartments. They will be paid after",
-      "jobUrl": "https://www.freelancer.com/projects/customer-service/need-usa-only-agents-generate",
-      "budgetLabel": "$1,000–$1,200 USD/hr",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475834,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "69f7368d-82c2-442f-b939-892f2a0944f3",
+      "timestamp": 1798871318,
+      "source": "auto",
+      "fetchedCount": 2106,
+      "matchedCount": 68,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c12f50eb-4b87-4746-a5fe-a0031f0f8c03",
       "timestamp": 1798871202,
@@ -5354,16 +5365,6 @@
       "timestamp": 1798859802,
       "source": "auto",
       "fetchedCount": 2132,
-      "matchedCount": 69,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "bb19c601-799e-41a0-a865-13c2ffa28672",
-      "timestamp": 1798859693,
-      "source": "auto",
-      "fetchedCount": 2062,
       "matchedCount": 69,
       "newMatchesCount": 0,
       "sentCount": 0,
