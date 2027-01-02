@@ -796,7 +796,8 @@
     40893008,
     40893178,
     40893182,
-    40893233
+    40893233,
+    40893363
   ],
   "sentTruelancerIds": [
     655222,
@@ -1006,6 +1007,23 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "3e0e91e6-2a6f-46a7-bb5c-4ba9a0faa6b7",
+      "jobId": 40893363,
+      "source": "freelancer",
+      "sourceKey": "40893363",
+      "jobTitle": "Enter Scanned Data Into Spreadsheet",
+      "jobUrl": "https://www.freelancer.com/projects/data-management/Enter-Scanned-Data-Into-Spreadsheet",
+      "budgetLabel": "$10–$11 USD",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "into spreadsheet"
+      ],
+      "sentAt": 1798888242,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "dc9fd261-472a-438d-adae-2c4c547f3dba",
       "jobId": 40893233,
@@ -4368,24 +4386,19 @@
       "sentAt": 1798475949,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "7a9a8139-5608-4710-9231-b3f1ef2c745a",
-      "jobId": 658716,
-      "source": "truelancer",
-      "sourceKey": "tl:658716",
-      "jobTitle": "AI Automation Specialist",
-      "jobUrl": "https://www.truelancer.com/freelance-project/ai-automation-specialist-658716",
-      "budgetLabel": "₹30,000 INR",
-      "matchedSkills": [
-        "Automation"
-      ],
-      "sentAt": 1798475948,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "31dff5fa-ff5a-4b98-bc07-d077877d229f",
+      "timestamp": 1798888243,
+      "source": "auto",
+      "fetchedCount": 2104,
+      "matchedCount": 68,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "c1dac733-ffed-4681-8282-684a7b0d7917",
       "timestamp": 1798888112,
@@ -5374,16 +5387,6 @@
       "matchedCount": 70,
       "newMatchesCount": 0,
       "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "0c399684-30bb-4514-8cf9-a76ecee28844",
-      "timestamp": 1798876594,
-      "source": "auto",
-      "fetchedCount": 2101,
-      "matchedCount": 70,
-      "newMatchesCount": 1,
-      "sentCount": 1,
       "status": "ok"
     }
   ]
