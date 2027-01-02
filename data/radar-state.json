@@ -791,7 +791,8 @@
     40893044,
     40893076,
     40893081,
-    40893090
+    40893090,
+    40893106
   ],
   "sentTruelancerIds": [
     655222,
@@ -1001,6 +1002,24 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "252b15a5-5975-46aa-90d6-b8b730147098",
+      "jobId": 40893106,
+      "source": "freelancer",
+      "sourceKey": "40893106",
+      "jobTitle": "Convert PDF Tables to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-annotation/Convert-PDF-Tables-Excel-40893106",
+      "budgetLabel": "₹12,500–₹37,500 INR",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "tables to excel",
+        "data entry"
+      ],
+      "sentAt": 1798872519,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "5a265831-2899-4bb4-be2a-be8d730a7aa3",
       "jobId": 40893090,
@@ -4353,26 +4372,19 @@
       "sentAt": 1798475837,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "7962e849-9fb8-4f7e-a2be-99302ed22371",
-      "jobId": 40881554,
-      "source": "freelancer",
-      "sourceKey": "40881554",
-      "jobTitle": "تطوير بوت اتصال غرفة Linux",
-      "jobUrl": "https://www.freelancer.com/projects/nodejs/Linux",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Python",
-        "Automation",
-        "python automation"
-      ],
-      "sentAt": 1798475836,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "755f2e97-05b1-4efa-8b93-f22b4d4a76b2",
+      "timestamp": 1798872520,
+      "source": "auto",
+      "fetchedCount": 2105,
+      "matchedCount": 68,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2758a8e6-dab5-426d-b700-179320462a93",
       "timestamp": 1798872393,
@@ -5358,16 +5370,6 @@
       "timestamp": 1798860999,
       "source": "auto",
       "fetchedCount": 2120,
-      "matchedCount": 69,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "550ed035-4d9f-4105-b129-5cfb07bce009",
-      "timestamp": 1798860878,
-      "source": "auto",
-      "fetchedCount": 2133,
       "matchedCount": 69,
       "newMatchesCount": 0,
       "sentCount": 0,
