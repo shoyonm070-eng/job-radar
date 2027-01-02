@@ -785,7 +785,8 @@
     40892648,
     40889086,
     40892889,
-    40892941
+    40892941,
+    40892973
   ],
   "sentTruelancerIds": [
     655222,
@@ -995,6 +996,23 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "4d44ca4b-c8df-4949-bdc5-3b50db37f0fa",
+      "jobId": 40892973,
+      "source": "freelancer",
+      "sourceKey": "40892973",
+      "jobTitle": "PDF Invoice Data Entry to Excel",
+      "jobUrl": "https://www.freelancer.com/projects/data-extraction/PDF-Invoice-Data-Entry-Excel",
+      "budgetLabel": "₹200–₹600 INR/hr",
+      "matchedSkills": [
+        "Data Extraction",
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798865443,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "449738dc-3693-4da4-be24-3250d8205a78",
       "jobId": 40892941,
@@ -4342,30 +4360,19 @@
       "sentAt": 1798475830,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "e22adb95-61a9-4bd3-8172-81531194a909",
-      "jobId": 40880127,
-      "source": "freelancer",
-      "sourceKey": "40880127",
-      "jobTitle": "Copy Product Details to Excel",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Copy-Product-Details-Excel",
-      "budgetLabel": "$15–$25 USD/hr",
-      "matchedSkills": [
-        "Web Scraping",
-        "Data Extraction",
-        "Data Entry",
-        "web scraping",
-        "data extraction",
-        "scraping",
-        "data entry"
-      ],
-      "sentAt": 1798475829,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "012f4c8d-02f9-4c8b-9a64-73bebab41ce8",
+      "timestamp": 1798865444,
+      "source": "auto",
+      "fetchedCount": 2116,
+      "matchedCount": 69,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "4fa4f671-86e8-4de3-afb8-a6a9cbbe7fae",
       "timestamp": 1798865317,
@@ -5349,16 +5356,6 @@
     {
       "id": "5532bc1f-a8bb-4dc3-8975-d696471fcbfd",
       "timestamp": 1798853800,
-      "source": "auto",
-      "fetchedCount": 2134,
-      "matchedCount": 68,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c045453c-a862-4f4c-b528-611fb78c23a4",
-      "timestamp": 1798853676,
       "source": "auto",
       "fetchedCount": 2134,
       "matchedCount": 68,
