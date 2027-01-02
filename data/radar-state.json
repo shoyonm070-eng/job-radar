@@ -795,7 +795,8 @@
     40893106,
     40893008,
     40893178,
-    40893182
+    40893182,
+    40893233
   ],
   "sentTruelancerIds": [
     655222,
@@ -1005,6 +1006,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "dc9fd261-472a-438d-adae-2c4c547f3dba",
+      "jobId": 40893233,
+      "source": "freelancer",
+      "sourceKey": "40893233",
+      "jobTitle": "Data Entry and Website Copywriting",
+      "jobUrl": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40893233",
+      "budgetLabel": "₹750–₹1,250 INR/hr",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798880195,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "e490b9b9-d7fc-4167-a40d-ecb7f3eb6747",
       "jobId": 40893182,
@@ -4366,24 +4383,19 @@
       "sentAt": 1798475948,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "171df251-d7cd-49f1-a78b-464b48eb9fd2",
-      "jobId": 40882583,
-      "source": "freelancer",
-      "sourceKey": "40882583",
-      "jobTitle": "Recreate Indian Momentum Stock Screener",
-      "jobUrl": "https://www.freelancer.com/projects/data-analysis/Recreate-Indian-Momentum-Stock-Screener",
-      "budgetLabel": "$30–$250 USD",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475841,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "50b4cd1b-4267-471c-9fa4-c67e51727ca5",
+      "timestamp": 1798880196,
+      "source": "auto",
+      "fetchedCount": 2102,
+      "matchedCount": 69,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "6e15add3-1b98-4418-879a-6a4623656e7f",
       "timestamp": 1798880079,
@@ -5370,16 +5382,6 @@
       "source": "auto",
       "fetchedCount": 2114,
       "matchedCount": 66,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "5e8e42f5-9b5f-400e-8a9c-f0166f2dd776",
-      "timestamp": 1798868312,
-      "source": "auto",
-      "fetchedCount": 2114,
-      "matchedCount": 67,
       "newMatchesCount": 0,
       "sentCount": 0,
       "status": "ok"
