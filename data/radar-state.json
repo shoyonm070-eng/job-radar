@@ -945,7 +945,8 @@
     644814,
     644821,
     671092,
-    671350
+    671350,
+    671798
   ],
   "sentExternalKeys": [
     "wk:63105837",
@@ -1008,6 +1009,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "6a3c67ca-bd97-4faf-874d-ecc90c236194",
+      "jobId": 671798,
+      "source": "truelancer",
+      "sourceKey": "tl:671798",
+      "jobTitle": "Excel Developer for Data Entry and Functional Enhancements",
+      "jobUrl": "https://www.truelancer.com/freelance-project/excel-developer-for-data-entry-and-functional-enhancements-671798",
+      "budgetLabel": "₹25,000 INR",
+      "matchedSkills": [
+        "Data Entry",
+        "data entry"
+      ],
+      "sentAt": 1798895926,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "09980565-7db2-4af6-9f37-b874d92c2184",
       "jobId": 40893506,
@@ -4373,25 +4390,19 @@
       "sentAt": 1798475952,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "66f281b2-cada-4bb2-bf0c-f0b293f1cf64",
-      "jobId": 659260,
-      "source": "truelancer",
-      "sourceKey": "tl:659260",
-      "jobTitle": "LinkedIn and Email Outreach for B2B SaaS",
-      "jobUrl": "https://www.truelancer.com/freelance-project/linkedin-and-email-outreach-for-b2b-saas-659260",
-      "budgetLabel": "₹6,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475951,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "080ca626-78da-452e-90a2-6cb678538bd3",
+      "timestamp": 1798895927,
+      "source": "auto",
+      "fetchedCount": 2092,
+      "matchedCount": 66,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "2abf3df3-36f4-44a4-a36d-f2ebe74f8e62",
       "timestamp": 1798895797,
@@ -5377,16 +5388,6 @@
       "timestamp": 1798884521,
       "source": "auto",
       "fetchedCount": 2107,
-      "matchedCount": 67,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "7e47fe92-b3ac-4065-a04f-076e356f0c2d",
-      "timestamp": 1798884415,
-      "source": "auto",
-      "fetchedCount": 2115,
       "matchedCount": 67,
       "newMatchesCount": 0,
       "sentCount": 0,
