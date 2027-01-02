@@ -798,7 +798,8 @@
     40893182,
     40893233,
     40893363,
-    40893506
+    40893506,
+    40893546
   ],
   "sentTruelancerIds": [
     655222,
@@ -1009,6 +1010,30 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "71efada2-1cf5-447c-8d6f-695b97b8c659",
+      "jobId": 40893546,
+      "source": "freelancer",
+      "sourceKey": "40893546",
+      "jobTitle": "Enhance Cloudflare Web Scraping App",
+      "jobUrl": "https://www.freelancer.com/projects/selenium/Enhance-Cloudflare-Web-Scraping-App",
+      "budgetLabel": "₹100–₹300 INR/hr",
+      "matchedSkills": [
+        "Web Scraping",
+        "Python",
+        "Automation",
+        "Selenium",
+        "web scraping",
+        "browser automation",
+        "scraping",
+        "python web scraping",
+        "python automation",
+        "extract"
+      ],
+      "sentAt": 1798897716,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "6a3c67ca-bd97-4faf-874d-ecc90c236194",
       "jobId": 671798,
@@ -4374,25 +4399,19 @@
       "sentAt": 1798475953,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "469444f6-dd03-4bbf-a31a-93d1b1f5316f",
-      "jobId": 659287,
-      "source": "truelancer",
-      "sourceKey": "tl:659287",
-      "jobTitle": "B2B Lead Generation Specialist for Advertising Agency",
-      "jobUrl": "https://www.truelancer.com/freelance-project/b2b-lead-generation-specialist-for-advertising-agency-659287",
-      "budgetLabel": "₹20,000 INR",
-      "matchedSkills": [
-        "Lead Generation",
-        "lead generation"
-      ],
-      "sentAt": 1798475952,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "3eb87aa9-0d4f-4da8-86d1-c7cb64a55511",
+      "timestamp": 1798897717,
+      "source": "auto",
+      "fetchedCount": 2099,
+      "matchedCount": 66,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "24c77155-1b41-4457-917f-0dc2cb580a0d",
       "timestamp": 1798897659,
@@ -5378,16 +5397,6 @@
       "timestamp": 1798886314,
       "source": "auto",
       "fetchedCount": 2105,
-      "matchedCount": 67,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "3c3ba035-237e-44a0-a5ac-789e498c7aa5",
-      "timestamp": 1798886193,
-      "source": "auto",
-      "fetchedCount": 2104,
       "matchedCount": 67,
       "newMatchesCount": 0,
       "sentCount": 0,
