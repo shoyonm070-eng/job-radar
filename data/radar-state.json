@@ -783,7 +783,8 @@
     40892570,
     40892622,
     40892648,
-    40889086
+    40889086,
+    40892889
   ],
   "sentTruelancerIds": [
     655222,
@@ -993,6 +994,22 @@
     "him:256232110"
   ],
   "deliveryHistory": [
+    {
+      "id": "e3cf06e1-67eb-4726-8fc4-247de34b6964",
+      "jobId": 40892889,
+      "source": "freelancer",
+      "sourceKey": "40892889",
+      "jobTitle": "Excel Grid to Print-Ready TIFF",
+      "jobUrl": "https://www.freelancer.com/projects/python/Excel-Grid-Print-Ready-TIFF",
+      "budgetLabel": "$30–$250 USD",
+      "matchedSkills": [
+        "Python",
+        "python automation"
+      ],
+      "sentAt": 1798857511,
+      "mode": "auto",
+      "status": "sent"
+    },
     {
       "id": "70eb3dbe-555c-443c-8980-f88d21ee11d6",
       "jobId": 40889086,
@@ -4347,24 +4364,19 @@
       "sentAt": 1798475828,
       "mode": "auto",
       "status": "sent"
-    },
-    {
-      "id": "ebe0700d-b984-4719-b880-caccf4936a1d",
-      "jobId": 40880075,
-      "source": "freelancer",
-      "sourceKey": "40880075",
-      "jobTitle": "URGENT: Senior marketer, automations assistant! Multiple projects",
-      "jobUrl": "https://www.freelancer.com/projects/python/URGENT-Senior-marketer-automations",
-      "budgetLabel": "$2–$8 AUD/hr",
-      "matchedSkills": [
-        "Python"
-      ],
-      "sentAt": 1798475827,
-      "mode": "auto",
-      "status": "sent"
     }
   ],
   "scanLogs": [
+    {
+      "id": "a463db4e-417b-4131-9b99-c7dd8da04db4",
+      "timestamp": 1798857512,
+      "source": "auto",
+      "fetchedCount": 2132,
+      "matchedCount": 70,
+      "newMatchesCount": 1,
+      "sentCount": 1,
+      "status": "ok"
+    },
     {
       "id": "88833e06-7724-419d-b7cb-774c90509d26",
       "timestamp": 1798857399,
@@ -5350,16 +5362,6 @@
       "timestamp": 1798845874,
       "source": "auto",
       "fetchedCount": 2134,
-      "matchedCount": 71,
-      "newMatchesCount": 0,
-      "sentCount": 0,
-      "status": "ok"
-    },
-    {
-      "id": "c7d8a687-5c8a-4668-9538-1c8485112c87",
-      "timestamp": 1798845767,
-      "source": "auto",
-      "fetchedCount": 2142,
       "matchedCount": 71,
       "newMatchesCount": 0,
       "sentCount": 0,
